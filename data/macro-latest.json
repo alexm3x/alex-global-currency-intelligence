@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:07:22.272Z",
-  "overallStatus": "degraded",
+  "generatedAt": "2026-12-04T08:06:58.878Z",
+  "overallStatus": "connected",
   "providers": {
     "worldBank": {
-      "status": "degraded",
+      "status": "ok",
       "data": {
         "provider": "World Bank — World Development Indicators",
         "homepage": "https://data.worldbank.org/",
-        "retrievedAt": "2026-12-02T03:25:22.915Z",
+        "retrievedAt": "2026-12-04T08:06:58.878Z",
         "series": {
           "inflation": "FP.CPI.TOTL.ZG",
           "growth": "NY.GDP.MKTP.KD.ZG",
@@ -103,52 +103,52 @@
           }
         }
       },
-      "error": "api.worldbank.org: This operation was aborted",
-      "usedPrevious": true
+      "error": null,
+      "usedPrevious": false
     },
     "bis": {
       "status": "ok",
       "data": {
         "provider": "Bank for International Settlements",
         "homepage": "https://data.bis.org/",
-        "retrievedAt": "2026-12-03T08:07:22.272Z",
+        "retrievedAt": "2026-12-04T08:06:58.878Z",
         "policyRates": {
           "series": "BIS,WS_CBPOL,1.0",
           "frequency": "Mensual",
           "values": {
             "CN": {
               "value": 3,
-              "period": "2026-10",
+              "period": "2026-11",
               "status": "A"
             },
             "GB": {
-              "value": 3.75,
-              "period": "2026-10",
+              "value": 4,
+              "period": "2026-11",
               "status": "A"
             },
             "JP": {
               "value": 1.25,
-              "period": "2026-10",
+              "period": "2026-11",
               "status": "A"
             },
             "MX": {
-              "value": 6.5,
-              "period": "2026-10",
+              "value": 6.25,
+              "period": "2026-11",
               "status": "A"
             },
             "US": {
               "value": 3.875,
-              "period": "2026-10",
+              "period": "2026-11",
               "status": "A"
             },
             "XM": {
               "value": 2.5,
-              "period": "2026-10",
+              "period": "2026-11",
               "status": "A"
             },
             "BR": {
               "value": 13.75,
-              "period": "2026-10",
+              "period": "2026-11",
               "status": "A"
             }
           }
@@ -162,13 +162,8 @@
               "period": "2026-10",
               "status": "A"
             },
-            "CN": {
-              "value": 92.92,
-              "period": "2026-10",
-              "status": "A"
-            },
-            "BR": {
-              "value": 118.41,
+            "JP": {
+              "value": 66.81,
               "period": "2026-10",
               "status": "A"
             },
@@ -177,18 +172,23 @@
               "period": "2026-10",
               "status": "A"
             },
-            "JP": {
-              "value": 66.81,
+            "BR": {
+              "value": 118.41,
               "period": "2026-10",
               "status": "A"
             },
-            "XM": {
-              "value": 101.82,
+            "CN": {
+              "value": 92.92,
               "period": "2026-10",
               "status": "A"
             },
             "US": {
               "value": 108.89,
+              "period": "2026-10",
+              "status": "A"
+            },
+            "XM": {
+              "value": 101.82,
               "period": "2026-10",
               "status": "A"
             }
@@ -203,14 +203,14 @@
       "data": {
         "provider": "Cboe Global Markets",
         "homepage": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-        "retrievedAt": "2026-12-03T08:07:22.272Z",
+        "retrievedAt": "2026-12-04T08:06:58.878Z",
         "series": "VIX daily close",
         "risk": {
-          "vix": 18.38,
-          "period": "2026-12-02",
-          "average20": 23.87,
-          "percentile1y": 62.7,
-          "change20d": -9.8,
+          "vix": 18.46,
+          "period": "2026-12-03",
+          "average20": 23.39,
+          "percentile1y": 64.7,
+          "change20d": -7.18,
           "regime": "normal"
         }
       },
@@ -235,8 +235,8 @@
         "period": "2025"
       },
       "policyRate": {
-        "value": 6.5,
-        "period": "2026-10",
+        "value": 6.25,
+        "period": "2026-11",
         "status": "A"
       },
       "reer": {
@@ -262,7 +262,7 @@
       },
       "policyRate": {
         "value": 3.875,
-        "period": "2026-10",
+        "period": "2026-11",
         "status": "A"
       },
       "reer": {
@@ -285,7 +285,7 @@
       "currentAccount": null,
       "policyRate": {
         "value": 2.5,
-        "period": "2026-10",
+        "period": "2026-11",
         "status": "A"
       },
       "reer": {
@@ -310,8 +310,8 @@
         "period": "2025"
       },
       "policyRate": {
-        "value": 3.75,
-        "period": "2026-10",
+        "value": 4,
+        "period": "2026-11",
         "status": "A"
       },
       "reer": {
@@ -337,7 +337,7 @@
       },
       "policyRate": {
         "value": 1.25,
-        "period": "2026-10",
+        "period": "2026-11",
         "status": "A"
       },
       "reer": {
@@ -363,7 +363,7 @@
       },
       "policyRate": {
         "value": 3,
-        "period": "2026-10",
+        "period": "2026-11",
         "status": "A"
       },
       "reer": {
@@ -389,7 +389,7 @@
       },
       "policyRate": {
         "value": 13.75,
-        "period": "2026-10",
+        "period": "2026-11",
         "status": "A"
       },
       "reer": {
@@ -400,11 +400,11 @@
     }
   },
   "risk": {
-    "vix": 18.38,
-    "period": "2026-12-02",
-    "average20": 23.87,
-    "percentile1y": 62.7,
-    "change20d": -9.8,
+    "vix": 18.46,
+    "period": "2026-12-03",
+    "average20": 23.39,
+    "percentile1y": 64.7,
+    "change20d": -7.18,
     "regime": "normal"
   }
 }
