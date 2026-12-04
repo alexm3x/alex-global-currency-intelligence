@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "timestamp": "2026-12-04T08:09:32.122Z",
+  "timestamp": "2026-12-04T21:11:50.515Z",
   "timezone": "America/Mexico_City",
   "methodology_version": "AGCI-GV-v1.2",
   "status": "greed_valuation_live",
   "market": {
-    "greed": 35,
+    "greed": 40,
     "greed_label": "Fear",
     "valuation": 88,
     "valuation_label": "Extreme Valuation",
-    "regime": "Correction",
+    "regime": "Mid Bull",
     "opportunity": null,
-    "confidence": 72,
+    "confidence": 73,
     "coverage": {
       "greed": 0.65,
       "valuation": 0.55
@@ -21,12 +21,12 @@
       "label": "Hold / Analyze",
       "severity": "neutral"
     },
-    "interpretation": "Greed 35/100 (Fear) y Valuation 88/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Correction. Señal de matriz: Hold / Analyze."
+    "interpretation": "Greed 40/100 (Fear) y Valuation 88/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Mid Bull. Señal de matriz: Hold / Analyze."
   },
   "changes": {
-    "greed_1d": -1,
-    "greed_7d": 17,
-    "greed_30d": -2,
+    "greed_1d": 4,
+    "greed_7d": 22,
+    "greed_30d": 3,
     "valuation_1d": null,
     "valuation_7d": null,
     "valuation_30d": null
@@ -34,23 +34,23 @@
   "components": {
     "momentum": {
       "label": "Market Momentum",
-      "value": 7401.26,
-      "normalized_score": 43,
+      "value": 7405.98,
+      "normalized_score": 52,
       "source": "Federal Reserve / FRED — SP500",
-      "asOf": "2026-12-02",
-      "freshness": "RECENT",
-      "freshness_score": 90,
+      "asOf": "2026-12-03",
+      "freshness": "DAILY",
+      "freshness_score": 100,
       "confidence": 90,
       "source_quality": 95
     },
     "breadth": {
       "label": "Cross-index Breadth Proxy",
       "value": null,
-      "normalized_score": 22,
+      "normalized_score": 33,
       "source": "Federal Reserve / FRED — SP500, DJIA, NASDAQCOM",
-      "asOf": "2026-12-02",
-      "freshness": "RECENT",
-      "freshness_score": 90,
+      "asOf": "2026-12-03",
+      "freshness": "DAILY",
+      "freshness_score": 100,
       "confidence": 82,
       "source_quality": 92
     },
@@ -81,9 +81,9 @@
       "value": 3.48,
       "normalized_score": 6,
       "source": "Federal Reserve / FRED — ICE BofA US High Yield OAS",
-      "asOf": "2026-12-02",
-      "freshness": "RECENT",
-      "freshness_score": 90,
+      "asOf": "2026-12-03",
+      "freshness": "DAILY",
+      "freshness_score": 100,
       "confidence": 92,
       "source_quality": 96
     }
@@ -104,13 +104,13 @@
     {
       "name": "Federal Reserve / FRED — SP500, DJIA, NASDAQCOM",
       "frequency": "DAILY",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "status": "connected"
     },
     {
       "name": "Federal Reserve / FRED — ICE BofA High Yield OAS",
       "frequency": "DAILY",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "status": "connected"
     },
     {
