@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T10:25:23.586Z",
+  "generatedAt": "2026-12-05T02:39:18.411Z",
   "status": "learning-active",
   "methodology": {
     "horizonsDays": [
@@ -29,7 +29,7 @@
       "all": {
         "observations": 778,
         "averageForwardReturnPct": 0.01,
-        "medianForwardReturnPct": 0.01,
+        "medianForwardReturnPct": 0.02,
         "directionalObservations": 389,
         "directionalHitRatePct": 51.2,
         "status": "measurable"
@@ -44,7 +44,7 @@
       },
       "cautionTerrain": {
         "observations": 389,
-        "averageForwardReturnPct": -0.06,
+        "averageForwardReturnPct": -0.08,
         "medianForwardReturnPct": 0,
         "directionalObservations": 389,
         "directionalHitRatePct": 51.2,
@@ -60,8 +60,8 @@
       },
       "contextualCaution": {
         "observations": 626,
-        "averageForwardReturnPct": 0.05,
-        "medianForwardReturnPct": 0.06,
+        "averageForwardReturnPct": 0.04,
+        "medianForwardReturnPct": 0.07,
         "directionalObservations": 299,
         "directionalHitRatePct": 49.2,
         "status": "measurable"
@@ -156,8 +156,8 @@
     "AMZN": {
       "1d": {
         "observations": 78,
-        "averageForwardReturnPct": -0.07,
-        "medianForwardReturnPct": -0.16,
+        "averageForwardReturnPct": -0.09,
+        "medianForwardReturnPct": -0.24,
         "directionalObservations": 78,
         "directionalHitRatePct": 56.4,
         "status": "measurable"
@@ -182,7 +182,7 @@
     "GE": {
       "1d": {
         "observations": 78,
-        "averageForwardReturnPct": -0.08,
+        "averageForwardReturnPct": -0.09,
         "medianForwardReturnPct": 0.01,
         "directionalObservations": 78,
         "directionalHitRatePct": 50,
@@ -208,10 +208,10 @@
     "COST": {
       "1d": {
         "observations": 78,
-        "averageForwardReturnPct": 0.19,
-        "medianForwardReturnPct": 0.13,
+        "averageForwardReturnPct": 0.2,
+        "medianForwardReturnPct": 0.16,
         "directionalObservations": 78,
-        "directionalHitRatePct": 46.2,
+        "directionalHitRatePct": 44.9,
         "status": "measurable"
       },
       "5d": {
@@ -234,7 +234,7 @@
     "MSFT": {
       "1d": {
         "observations": 78,
-        "averageForwardReturnPct": -0.09,
+        "averageForwardReturnPct": -0.14,
         "medianForwardReturnPct": -0.01,
         "directionalObservations": 78,
         "directionalHitRatePct": 52.6,
@@ -260,10 +260,10 @@
     "GOOGL": {
       "1d": {
         "observations": 77,
-        "averageForwardReturnPct": -0.24,
+        "averageForwardReturnPct": -0.27,
         "medianForwardReturnPct": 0,
         "directionalObservations": 77,
-        "directionalHitRatePct": 50.6,
+        "directionalHitRatePct": 51.9,
         "status": "measurable"
       },
       "5d": {
@@ -286,7 +286,7 @@
     "JPM": {
       "1d": {
         "observations": 78,
-        "averageForwardReturnPct": -0.14,
+        "averageForwardReturnPct": -0.15,
         "medianForwardReturnPct": 0,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
@@ -313,7 +313,7 @@
       "1d": {
         "observations": 77,
         "averageForwardReturnPct": 0.24,
-        "medianForwardReturnPct": 0.14,
+        "medianForwardReturnPct": 0.16,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
@@ -364,8 +364,8 @@
     "LLY": {
       "1d": {
         "observations": 78,
-        "averageForwardReturnPct": 0.18,
-        "medianForwardReturnPct": 0.01,
+        "averageForwardReturnPct": 0.21,
+        "medianForwardReturnPct": 0.03,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
@@ -390,8 +390,8 @@
     "XOM": {
       "1d": {
         "observations": 78,
-        "averageForwardReturnPct": 0.02,
-        "medianForwardReturnPct": 0.15,
+        "averageForwardReturnPct": 0.03,
+        "medianForwardReturnPct": 0.18,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
@@ -1124,8 +1124,8 @@
       "elapsedDays": 1,
       "horizonDays": 1,
       "originPrice": 259.085,
-      "outcomePrice": 258.78,
-      "forwardReturnPct": -0.12,
+      "outcomePrice": 254.52,
+      "forwardReturnPct": -1.76,
       "zone": "SOBREVALORACIÓN",
       "decisionScore": 69,
       "preparationScore": 90,
@@ -1140,8 +1140,8 @@
       "elapsedDays": 1,
       "horizonDays": 1,
       "originPrice": 340.495,
-      "outcomePrice": 339.54,
-      "forwardReturnPct": -0.28,
+      "outcomePrice": 336.82,
+      "forwardReturnPct": -1.08,
       "zone": "SOBREVALORACIÓN",
       "decisionScore": 60,
       "preparationScore": 73,
@@ -1156,14 +1156,14 @@
       "elapsedDays": 1,
       "horizonDays": 1,
       "originPrice": 1097.18,
-      "outcomePrice": 1095.26,
-      "forwardReturnPct": -0.17,
+      "outcomePrice": 1105.04,
+      "forwardReturnPct": 0.72,
       "zone": "SOBREVALORACIÓN",
       "decisionScore": 61,
       "preparationScore": 73,
       "contextLabel": "Cautela",
       "contextPoints": -1.5,
-      "directionalHit": true
+      "directionalHit": false
     },
     {
       "ticker": "MSFT",
@@ -1172,8 +1172,8 @@
       "elapsedDays": 1,
       "horizonDays": 1,
       "originPrice": 467.23,
-      "outcomePrice": 467.11,
-      "forwardReturnPct": -0.03,
+      "outcomePrice": 450,
+      "forwardReturnPct": -3.69,
       "zone": "SOBREVALORACIÓN",
       "decisionScore": 61,
       "preparationScore": 90,
@@ -1188,14 +1188,14 @@
       "elapsedDays": 1,
       "horizonDays": 1,
       "originPrice": 291.17,
-      "outcomePrice": 291.71,
-      "forwardReturnPct": 0.19,
+      "outcomePrice": 285.39,
+      "forwardReturnPct": -1.99,
       "zone": "SOBREVALORACIÓN",
       "decisionScore": 66,
       "preparationScore": 90,
       "contextLabel": "Cautela",
       "contextPoints": -1,
-      "directionalHit": false
+      "directionalHit": true
     },
     {
       "ticker": "JPM",
@@ -1204,8 +1204,8 @@
       "elapsedDays": 1,
       "horizonDays": 1,
       "originPrice": 321.34,
-      "outcomePrice": 320.91,
-      "forwardReturnPct": -0.13,
+      "outcomePrice": 317.85,
+      "forwardReturnPct": -1.09,
       "zone": "INFORMACIÓN INSUFICIENTE",
       "decisionScore": 73,
       "preparationScore": 49,
@@ -1220,8 +1220,8 @@
       "elapsedDays": 1,
       "horizonDays": 1,
       "originPrice": 430.03,
-      "outcomePrice": 430.33,
-      "forwardReturnPct": 0.07,
+      "outcomePrice": 430.97,
+      "forwardReturnPct": 0.22,
       "zone": "INFORMACIÓN INSUFICIENTE",
       "decisionScore": 63,
       "preparationScore": 65,
@@ -1236,8 +1236,8 @@
       "elapsedDays": 1,
       "horizonDays": 1,
       "originPrice": 417.42,
-      "outcomePrice": 419,
-      "forwardReturnPct": 0.38,
+      "outcomePrice": 421.63,
+      "forwardReturnPct": 1.01,
       "zone": "INFORMACIÓN INSUFICIENTE",
       "decisionScore": 59,
       "preparationScore": 48,
@@ -1252,8 +1252,8 @@
       "elapsedDays": 1,
       "horizonDays": 1,
       "originPrice": 1393.52,
-      "outcomePrice": 1390.95,
-      "forwardReturnPct": -0.18,
+      "outcomePrice": 1424.07,
+      "forwardReturnPct": 2.19,
       "zone": "INFORMACIÓN INSUFICIENTE",
       "decisionScore": 55,
       "preparationScore": 48,
@@ -1268,8 +1268,8 @@
       "elapsedDays": 1,
       "horizonDays": 1,
       "originPrice": 161.41,
-      "outcomePrice": 161.37,
-      "forwardReturnPct": -0.02,
+      "outcomePrice": 162.3,
+      "forwardReturnPct": 0.55,
       "zone": "INFORMACIÓN INSUFICIENTE",
       "decisionScore": 53,
       "preparationScore": 0,
