@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "timestamp": "2026-12-09T11:59:14.900Z",
+  "timestamp": "2026-12-10T03:39:38.524Z",
   "timezone": "America/Mexico_City",
   "methodology_version": "AGCI-GV-v1.2",
   "status": "greed_valuation_live",
   "market": {
-    "greed": 25,
+    "greed": 27,
     "greed_label": "Fear",
     "valuation": 88,
     "valuation_label": "Extreme Valuation",
@@ -21,12 +21,12 @@
       "label": "Hold / Analyze",
       "severity": "neutral"
     },
-    "interpretation": "Greed 25/100 (Fear) y Valuation 88/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Correction. Señal de matriz: Hold / Analyze."
+    "interpretation": "Greed 27/100 (Fear) y Valuation 88/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Correction. Señal de matriz: Hold / Analyze."
   },
   "changes": {
-    "greed_1d": 4,
-    "greed_7d": -5,
-    "greed_30d": 5,
+    "greed_1d": 2,
+    "greed_7d": -9,
+    "greed_30d": -12,
     "valuation_1d": null,
     "valuation_7d": null,
     "valuation_30d": null
@@ -34,10 +34,10 @@
   "components": {
     "momentum": {
       "label": "Market Momentum",
-      "value": 7222.54,
-      "normalized_score": 37,
+      "value": 7257.08,
+      "normalized_score": 39,
       "source": "Federal Reserve / FRED — SP500",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "freshness": "RECENT",
       "freshness_score": 90,
       "confidence": 90,
@@ -48,7 +48,7 @@
       "value": null,
       "normalized_score": 11,
       "source": "Federal Reserve / FRED — SP500, DJIA, NASDAQCOM",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "freshness": "RECENT",
       "freshness_score": 90,
       "confidence": 82,
@@ -56,10 +56,10 @@
     },
     "volatility": {
       "label": "VIX / Volatility",
-      "value": 21.83,
-      "normalized_score": 16,
+      "value": 20.73,
+      "normalized_score": 20,
       "source": "Cboe Global Markets — VIX",
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "freshness": "DAILY",
       "freshness_score": 100,
       "confidence": 90,
@@ -67,10 +67,10 @@
     },
     "options": {
       "label": "Options Term Structure",
-      "value": 0.9566,
-      "normalized_score": 61,
+      "value": 0.9389,
+      "normalized_score": 65,
       "source": "Cboe Global Markets — VIX / VIX3M",
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "freshness": "DAILY",
       "freshness_score": 100,
       "confidence": 88,
@@ -78,10 +78,10 @@
     },
     "credit": {
       "label": "Credit Spreads",
-      "value": 3.63,
+      "value": 3.6,
       "normalized_score": 4,
       "source": "Federal Reserve / FRED — ICE BofA US High Yield OAS",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "freshness": "RECENT",
       "freshness_score": 90,
       "confidence": 92,
@@ -92,25 +92,25 @@
     {
       "name": "Cboe Global Markets — VIX",
       "frequency": "DAILY",
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "status": "connected"
     },
     {
       "name": "Cboe Global Markets — VIX3M",
       "frequency": "DAILY",
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "status": "connected"
     },
     {
       "name": "Federal Reserve / FRED — SP500, DJIA, NASDAQCOM",
       "frequency": "DAILY",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "status": "connected"
     },
     {
       "name": "Federal Reserve / FRED — ICE BofA High Yield OAS",
       "frequency": "DAILY",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "status": "connected"
     },
     {
@@ -136,7 +136,7 @@
       "name": "Federal Reserve / FRED DGS10",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "frequency": "DAILY_WITH_MONTHLY_HISTORY",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "status": "connected"
     }
   ],
@@ -188,7 +188,7 @@
       "value": -1.077,
       "normalized_score": 76,
       "source": "Robert J. Shiller / ShillerData distribution + Federal Reserve / FRED DGS10",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "freshness": "MIXED",
       "freshness_score": 88,
       "confidence": 90,
@@ -199,7 +199,7 @@
       "value": -2.31,
       "normalized_score": 91,
       "source": "Robert J. Shiller / ShillerData distribution + Federal Reserve / FRED DGS10",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "freshness": "MIXED",
       "freshness_score": 88,
       "confidence": 88,
