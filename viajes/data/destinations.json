@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "2.0.0",
-    "generated_at": "2026-12-13T23:36:01.431964+00:00",
+    "generated_at": "2026-12-15T04:43:32.742926+00:00",
     "timezone": "UTC",
     "origin_airports": [
       "MEX",
@@ -19,7 +19,7 @@
     "current_fx": "live",
     "current_fx_source": "https://open.er-api.com/v6/latest/USD",
     "fallback_currencies": [],
-    "provider_updated_utc": "Sun, 13 Dec 2026 00:02:32 +0000",
+    "provider_updated_utc": "Tue, 15 Dec 2026 00:02:31 +0000",
     "historical_fx_source": "https://api.frankfurter.dev/v1",
     "history_by_currency": {
       "ARS": "unavailable",
@@ -58,9 +58,9 @@
     "budget_horizon": "One traveler, round trip from Mexico, seven nights"
   },
   "market_snapshot": {
-    "usd_mxn": 19.854526,
-    "green_destinations": 11,
-    "amber_destinations": 8,
+    "usd_mxn": 19.856593,
+    "green_destinations": 12,
+    "amber_destinations": 7,
     "red_destinations": 1
   },
   "destinations": [
@@ -88,186 +88,186 @@
       "seasonality": "Abril–mayo y septiembre–octubre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 51.232411,
-      "current_local_per_mxn": 2.58039,
-      "historical_average_local_per_usd": 46.438927,
-      "fx_advantage_pct": 10.32,
-      "fx_score": 91.3,
+      "current_local_per_usd": 51.238054,
+      "current_local_per_mxn": 2.580405,
+      "historical_average_local_per_usd": 46.487453,
+      "fx_advantage_pct": 10.22,
+      "fx_score": 90.9,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
       "volatility_annualized_pct": 1.43,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 42.923
+          "date": "2026-01-02",
+          "local_per_usd": 43.028
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 43.106
+          "date": "2026-01-13",
+          "local_per_usd": 43.156
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 43.273
+          "date": "2026-01-22",
+          "local_per_usd": 43.284
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 43.425
+          "date": "2026-02-02",
+          "local_per_usd": 43.492
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 43.589
+          "date": "2026-02-11",
+          "local_per_usd": 43.643
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 43.757
+          "date": "2026-02-20",
+          "local_per_usd": 43.846
         },
         {
-          "date": "2026-02-27",
-          "local_per_usd": 43.96
+          "date": "2026-03-03",
+          "local_per_usd": 43.978
         },
         {
-          "date": "2026-03-10",
-          "local_per_usd": 44.045
+          "date": "2026-03-12",
+          "local_per_usd": 44.109
         },
         {
-          "date": "2026-03-19",
+          "date": "2026-03-23",
           "local_per_usd": 44.321
         },
         {
-          "date": "2026-03-30",
-          "local_per_usd": 44.456
+          "date": "2026-04-01",
+          "local_per_usd": 44.467
         },
         {
-          "date": "2026-04-10",
-          "local_per_usd": 44.672
+          "date": "2026-04-14",
+          "local_per_usd": 44.725
         },
         {
-          "date": "2026-04-21",
-          "local_per_usd": 44.894
+          "date": "2026-04-23",
+          "local_per_usd": 44.925
         },
         {
-          "date": "2026-04-30",
-          "local_per_usd": 45.185
+          "date": "2026-05-05",
+          "local_per_usd": 45.22
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 45.4
+          "date": "2026-05-14",
+          "local_per_usd": 45.435
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 45.613
+          "date": "2026-05-25",
+          "local_per_usd": 45.714
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 45.894
+          "date": "2026-06-03",
+          "local_per_usd": 45.957
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 46.137
+          "date": "2026-06-12",
+          "local_per_usd": 46.264
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 46.445
+          "date": "2026-06-23",
+          "local_per_usd": 46.48
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 46.66
+          "date": "2026-07-02",
+          "local_per_usd": 46.694
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 46.822
+          "date": "2026-07-13",
+          "local_per_usd": 46.993
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 47.181
+          "date": "2026-07-22",
+          "local_per_usd": 47.218
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 47.398
+          "date": "2026-07-31",
+          "local_per_usd": 47.525
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 47.706
+          "date": "2026-08-11",
+          "local_per_usd": 47.727
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 47.912
+          "date": "2026-08-20",
+          "local_per_usd": 47.953
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 48.131
+          "date": "2026-08-31",
+          "local_per_usd": 48.262
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 48.433
+          "date": "2026-09-09",
+          "local_per_usd": 48.478
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 48.657
+          "date": "2026-09-18",
+          "local_per_usd": 48.785
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 48.933
+          "date": "2026-09-29",
+          "local_per_usd": 49.0
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 49.179
+          "date": "2026-10-08",
+          "local_per_usd": 49.215
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 49.417
+          "date": "2026-10-19",
+          "local_per_usd": 49.553
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 49.763
+          "date": "2026-10-28",
+          "local_per_usd": 49.838
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 50.022
+          "date": "2026-11-06",
+          "local_per_usd": 50.153
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 50.368
+          "date": "2026-11-17",
+          "local_per_usd": 50.413
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 50.628
+          "date": "2026-11-26",
+          "local_per_usd": 50.677
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 50.883
+          "date": "2026-12-07",
+          "local_per_usd": 51.021
         },
         {
-          "date": "2026-12-11",
-          "local_per_usd": 51.207
+          "date": "2026-12-14",
+          "local_per_usd": 51.231
         }
       ],
-      "moderate_daily_mxn": 1584,
-      "luxury_daily_mxn": 5129,
-      "economy_flight_mxn": 18862,
-      "business_flight_mxn": 71476,
-      "moderate_total_7n_mxn": 29950,
-      "business_total_7n_mxn": 107379,
+      "moderate_daily_mxn": 1585,
+      "luxury_daily_mxn": 5134,
+      "economy_flight_mxn": 18864,
+      "business_flight_mxn": 71484,
+      "moderate_total_7n_mxn": 29959,
+      "business_total_7n_mxn": 107422,
       "price_score": 94.5,
-      "roi_score": 92.5,
+      "roi_score": 92.4,
       "value_for_money": 9.2,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Estambul+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Estambul+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "istanbul-turkey-fx-2026-12-13",
-          "headline": "USD conserva una ventaja estimada de 10.3% frente a la referencia",
+          "id": "istanbul-turkey-fx-2026-12-15",
+          "headline": "USD conserva una ventaja estimada de 10.2% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "high",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.509323+00:00",
+          "published_at": "2026-12-15T04:43:42.046306+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 1.4%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -308,10 +308,10 @@
       "seasonality": "Marzo–mayo y agosto–noviembre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 1629.1393,
-      "current_local_per_mxn": 82.0538,
+      "current_local_per_usd": 1629.4082,
+      "current_local_per_mxn": 82.0588,
       "historical_average_local_per_usd": 1150.0,
-      "fx_advantage_pct": 41.66,
+      "fx_advantage_pct": 41.69,
       "fx_score": 100.0,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
@@ -320,90 +320,90 @@
       "fx_trend": [
         {
           "date": "2026-01-01",
-          "local_per_usd": 1165.355477,
+          "local_per_usd": 1165.364095,
           "modeled": true
         },
         {
           "date": "2026-02-01",
-          "local_per_usd": 1203.498201,
+          "local_per_usd": 1203.528225,
           "modeled": true
         },
         {
           "date": "2026-03-01",
-          "local_per_usd": 1226.114648,
+          "local_per_usd": 1226.157365,
           "modeled": true
         },
         {
           "date": "2026-04-01",
-          "local_per_usd": 1265.915429,
+          "local_per_usd": 1265.980482,
           "modeled": true
         },
         {
           "date": "2026-05-01",
-          "local_per_usd": 1328.769454,
+          "local_per_usd": 1328.869782,
           "modeled": true
         },
         {
           "date": "2026-06-01",
-          "local_per_usd": 1384.536775,
+          "local_per_usd": 1384.668401,
           "modeled": true
         },
         {
           "date": "2026-07-01",
-          "local_per_usd": 1414.146781,
+          "local_per_usd": 1414.295024,
           "modeled": true
         },
         {
           "date": "2026-08-01",
-          "local_per_usd": 1439.386236,
+          "local_per_usd": 1439.548644,
           "modeled": true
         },
         {
           "date": "2026-09-01",
-          "local_per_usd": 1488.868647,
+          "local_per_usd": 1489.058825,
           "modeled": true
         },
         {
           "date": "2026-10-01",
-          "local_per_usd": 1553.340348,
+          "local_per_usd": 1553.566709,
           "modeled": true
         },
         {
           "date": "2026-11-01",
-          "local_per_usd": 1600.134602,
+          "local_per_usd": 1600.387224,
           "modeled": true
         },
         {
           "date": "2026-12-01",
-          "local_per_usd": 1629.1393,
+          "local_per_usd": 1629.4082,
           "modeled": true
         }
       ],
       "moderate_daily_mxn": 1065,
       "luxury_daily_mxn": 3714,
-      "economy_flight_mxn": 16876,
-      "business_flight_mxn": 63534,
-      "moderate_total_7n_mxn": 24331,
-      "business_total_7n_mxn": 89532,
+      "economy_flight_mxn": 16878,
+      "business_flight_mxn": 63541,
+      "moderate_total_7n_mxn": 24333,
+      "business_total_7n_mxn": 89539,
       "price_score": 100.0,
       "roi_score": 88.2,
       "value_for_money": 8.8,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Buenos+Aires+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Buenos+Aires+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "buenos-aires-argentina-fx-2026-12-13",
+          "id": "buenos-aires-argentina-fx-2026-12-15",
           "headline": "USD conserva una ventaja estimada de 41.7% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "high",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.509394+00:00",
+          "published_at": "2026-12-15T04:43:42.046407+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 35.0%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -444,188 +444,188 @@
       "seasonality": "Abril–mayo y septiembre–octubre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 22.686295,
-      "current_local_per_mxn": 1.142626,
-      "historical_average_local_per_usd": 21.123185,
-      "fx_advantage_pct": 7.4,
-      "fx_score": 79.6,
+      "current_local_per_usd": 22.800812,
+      "current_local_per_mxn": 1.148274,
+      "historical_average_local_per_usd": 21.131849,
+      "fx_advantage_pct": 7.9,
+      "fx_score": 81.6,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
-      "volatility_annualized_pct": 6.61,
+      "volatility_annualized_pct": 6.65,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 20.63
+          "date": "2026-01-02",
+          "local_per_usd": 20.627
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 20.904
+          "date": "2026-01-13",
+          "local_per_usd": 20.811
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 20.748
+          "date": "2026-01-22",
+          "local_per_usd": 20.767
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 20.333
+          "date": "2026-02-02",
+          "local_per_usd": 20.528
         },
         {
-          "date": "2026-02-09",
+          "date": "2026-02-11",
           "local_per_usd": 20.374
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 20.478
+          "date": "2026-02-20",
+          "local_per_usd": 20.601
         },
         {
-          "date": "2026-02-27",
-          "local_per_usd": 20.537
+          "date": "2026-03-03",
+          "local_per_usd": 21.005
         },
         {
-          "date": "2026-03-10",
-          "local_per_usd": 20.943
+          "date": "2026-03-12",
+          "local_per_usd": 21.136
         },
         {
-          "date": "2026-03-19",
-          "local_per_usd": 21.34
+          "date": "2026-03-23",
+          "local_per_usd": 21.075
         },
         {
-          "date": "2026-03-30",
-          "local_per_usd": 21.382
+          "date": "2026-04-01",
+          "local_per_usd": 21.125
         },
         {
-          "date": "2026-04-10",
-          "local_per_usd": 20.805
+          "date": "2026-04-14",
+          "local_per_usd": 20.647
         },
         {
-          "date": "2026-04-21",
-          "local_per_usd": 20.652
+          "date": "2026-04-23",
+          "local_per_usd": 20.825
         },
         {
-          "date": "2026-04-30",
-          "local_per_usd": 20.822
+          "date": "2026-05-05",
+          "local_per_usd": 20.863
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 20.722
+          "date": "2026-05-14",
+          "local_per_usd": 20.767
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 20.943
+          "date": "2026-05-25",
+          "local_per_usd": 20.836
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 20.853
+          "date": "2026-06-03",
+          "local_per_usd": 20.827
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 20.966
+          "date": "2026-06-12",
+          "local_per_usd": 20.897
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 21.128
+          "date": "2026-06-23",
+          "local_per_usd": 21.248
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 21.288
+          "date": "2026-07-02",
+          "local_per_usd": 21.244
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 21.21
+          "date": "2026-07-13",
+          "local_per_usd": 21.238
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 21.171
+          "date": "2026-07-22",
+          "local_per_usd": 21.183
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 21.257
+          "date": "2026-07-31",
+          "local_per_usd": 21.081
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 21.033
+          "date": "2026-08-11",
+          "local_per_usd": 21.008
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 20.887
+          "date": "2026-08-20",
+          "local_per_usd": 20.677
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 20.729
+          "date": "2026-08-31",
+          "local_per_usd": 20.802
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 20.82
+          "date": "2026-09-09",
+          "local_per_usd": 20.809
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 21.074
+          "date": "2026-09-18",
+          "local_per_usd": 21.238
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 21.35
+          "date": "2026-09-29",
+          "local_per_usd": 21.498
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 21.657
+          "date": "2026-10-08",
+          "local_per_usd": 21.816
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 21.728
+          "date": "2026-10-19",
+          "local_per_usd": 21.686
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 21.781
+          "date": "2026-10-28",
+          "local_per_usd": 21.887
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 21.575
+          "date": "2026-11-06",
+          "local_per_usd": 21.809
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 22.099
+          "date": "2026-11-17",
+          "local_per_usd": 22.192
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 22.282
+          "date": "2026-11-26",
+          "local_per_usd": 22.281
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 22.473
+          "date": "2026-12-07",
+          "local_per_usd": 22.445
         },
         {
-          "date": "2026-12-11",
-          "local_per_usd": 22.639
+          "date": "2026-12-14",
+          "local_per_usd": 22.796
         }
       ],
-      "moderate_daily_mxn": 2126,
-      "luxury_daily_mxn": 6378,
-      "economy_flight_mxn": 19855,
-      "business_flight_mxn": 77433,
-      "moderate_total_7n_mxn": 34737,
-      "business_total_7n_mxn": 122079,
-      "price_score": 89.2,
-      "roi_score": 85.6,
+      "moderate_daily_mxn": 2116,
+      "luxury_daily_mxn": 6349,
+      "economy_flight_mxn": 19857,
+      "business_flight_mxn": 77441,
+      "moderate_total_7n_mxn": 34669,
+      "business_total_7n_mxn": 121884,
+      "price_score": 89.3,
+      "roi_score": 86.1,
       "value_for_money": 8.6,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+PRG+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+PRG+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Praga+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+PRG+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+PRG+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Praga+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "prague-czechia-fx-2026-12-13",
-          "headline": "USD conserva una ventaja estimada de 7.4% frente a la referencia",
+          "id": "prague-czechia-fx-2026-12-15",
+          "headline": "USD conserva una ventaja estimada de 7.9% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.510722+00:00",
+          "published_at": "2026-12-15T04:43:42.048154+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo green; volatilidad anualizada estimada 6.6%. La señal no confirma una tarifa aérea u hotelera."
+          "summary": "Semáforo green; volatilidad anualizada estimada 6.7%. La señal no confirma una tarifa aérea u hotelera."
         },
         {
           "id": "prague-czechia-context-1",
@@ -664,188 +664,188 @@
       "seasonality": "Marzo–mayo y octubre–noviembre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 0.926458,
-      "current_local_per_mxn": 0.046662,
-      "historical_average_local_per_usd": 0.869084,
-      "fx_advantage_pct": 6.6,
-      "fx_score": 76.4,
+      "current_local_per_usd": 0.929898,
+      "current_local_per_mxn": 0.046831,
+      "historical_average_local_per_usd": 0.869401,
+      "fx_advantage_pct": 6.96,
+      "fx_score": 77.8,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
-      "volatility_annualized_pct": 5.55,
+      "volatility_annualized_pct": 5.59,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 0.85056
+          "date": "2026-01-02",
+          "local_per_usd": 0.85317
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 0.85896
+          "date": "2026-01-13",
+          "local_per_usd": 0.85807
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 0.85266
+          "date": "2026-01-22",
+          "local_per_usd": 0.85426
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 0.83556
+          "date": "2026-02-02",
+          "local_per_usd": 0.84459
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 0.84133
+          "date": "2026-02-11",
+          "local_per_usd": 0.84034
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 0.84424
-        },
-        {
-          "date": "2026-02-27",
-          "local_per_usd": 0.8471
-        },
-        {
-          "date": "2026-03-10",
-          "local_per_usd": 0.85903
-        },
-        {
-          "date": "2026-03-19",
-          "local_per_usd": 0.8704
-        },
-        {
-          "date": "2026-03-30",
-          "local_per_usd": 0.87078
-        },
-        {
-          "date": "2026-04-10",
-          "local_per_usd": 0.8539
-        },
-        {
-          "date": "2026-04-21",
+          "date": "2026-02-20",
           "local_per_usd": 0.84983
         },
         {
-          "date": "2026-04-30",
+          "date": "2026-03-03",
+          "local_per_usd": 0.86162
+        },
+        {
+          "date": "2026-03-12",
+          "local_per_usd": 0.86603
+        },
+        {
+          "date": "2026-03-23",
+          "local_per_usd": 0.86237
+        },
+        {
+          "date": "2026-04-01",
+          "local_per_usd": 0.8617
+        },
+        {
+          "date": "2026-04-14",
+          "local_per_usd": 0.84796
+        },
+        {
+          "date": "2026-04-23",
+          "local_per_usd": 0.85514
+        },
+        {
+          "date": "2026-05-05",
+          "local_per_usd": 0.85572
+        },
+        {
+          "date": "2026-05-14",
           "local_per_usd": 0.85455
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 0.85193
+          "date": "2026-05-25",
+          "local_per_usd": 0.85889
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 0.86214
+          "date": "2026-06-03",
+          "local_per_usd": 0.86103
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 0.85866
+          "date": "2026-06-12",
+          "local_per_usd": 0.86453
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 0.86663
+          "date": "2026-06-23",
+          "local_per_usd": 0.87781
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 0.87207
+          "date": "2026-07-02",
+          "local_per_usd": 0.87727
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 0.87765
+          "date": "2026-07-13",
+          "local_per_usd": 0.87535
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 0.87451
+          "date": "2026-07-22",
+          "local_per_usd": 0.87658
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 0.8752
+          "date": "2026-07-31",
+          "local_per_usd": 0.8707
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 0.87873
+          "date": "2026-08-11",
+          "local_per_usd": 0.86655
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 0.86693
+          "date": "2026-08-20",
+          "local_per_usd": 0.85609
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 0.86386
+          "date": "2026-08-31",
+          "local_per_usd": 0.86237
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 0.85874
+          "date": "2026-09-09",
+          "local_per_usd": 0.85822
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 0.86044
+          "date": "2026-09-18",
+          "local_per_usd": 0.8726
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 0.86678
+          "date": "2026-09-29",
+          "local_per_usd": 0.88067
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 0.87696
+          "date": "2026-10-08",
+          "local_per_usd": 0.89397
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 0.88739
+          "date": "2026-10-19",
+          "local_per_usd": 0.89087
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 0.89222
+          "date": "2026-10-28",
+          "local_per_usd": 0.89823
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 0.89381
+          "date": "2026-11-06",
+          "local_per_usd": 0.89566
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 0.88755
+          "date": "2026-11-17",
+          "local_per_usd": 0.91
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 0.90481
+          "date": "2026-11-26",
+          "local_per_usd": 0.91116
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 0.91216
+          "date": "2026-12-07",
+          "local_per_usd": 0.92039
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 0.92362
-        },
-        {
-          "date": "2026-12-11",
-          "local_per_usd": 0.92421
+          "date": "2026-12-14",
+          "local_per_usd": 0.92989
         }
       ],
-      "moderate_daily_mxn": 2458,
-      "luxury_daily_mxn": 7357,
-      "economy_flight_mxn": 18862,
-      "business_flight_mxn": 71476,
-      "moderate_total_7n_mxn": 36068,
-      "business_total_7n_mxn": 122975,
-      "price_score": 87.7,
-      "roi_score": 85.3,
-      "value_for_money": 8.5,
+      "moderate_daily_mxn": 2451,
+      "luxury_daily_mxn": 7333,
+      "economy_flight_mxn": 18864,
+      "business_flight_mxn": 71484,
+      "moderate_total_7n_mxn": 36021,
+      "business_total_7n_mxn": 122815,
+      "price_score": 87.8,
+      "roi_score": 85.7,
+      "value_for_money": 8.6,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+LIS+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+LIS+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Lisboa+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+LIS+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+LIS+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Lisboa+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "lisbon-portugal-fx-2026-12-13",
-          "headline": "USD conserva una ventaja estimada de 6.6% frente a la referencia",
+          "id": "lisbon-portugal-fx-2026-12-15",
+          "headline": "USD conserva una ventaja estimada de 7.0% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.511419+00:00",
+          "published_at": "2026-12-15T04:43:42.049000+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo green; volatilidad anualizada estimada 5.5%. La señal no confirma una tarifa aérea u hotelera."
+          "summary": "Semáforo green; volatilidad anualizada estimada 5.6%. La señal no confirma una tarifa aérea u hotelera."
         },
         {
           "id": "lisbon-portugal-context-1",
@@ -859,142 +859,6 @@
         }
       ],
       "rank": 4
-    },
-    {
-      "id": "cairo-egypt",
-      "city": "El Cairo",
-      "country": "Egipto",
-      "currency": "EGP",
-      "airport": "CAI",
-      "kind": "urban",
-      "tags": [
-        "historia",
-        "arqueología",
-        "lujo"
-      ],
-      "quality_score": 89,
-      "connectivity_score": 73,
-      "proximity_score": 53,
-      "moderate_daily_usd": 70,
-      "luxury_daily_usd": 235,
-      "economy_flight_usd": 1050,
-      "business_flight_usd": 4000,
-      "route_summary": "MEX–CAI con 1 escala",
-      "why_value": "Patrimonio irrepetible y estructura hotelera atractiva.",
-      "seasonality": "Octubre–abril; septiembre puede ofrecer valor adicional.",
-      "cruise_provider": null,
-      "cruise_route": null,
-      "current_local_per_usd": 54.242194,
-      "current_local_per_mxn": 2.731981,
-      "historical_average_local_per_usd": 49.0,
-      "fx_advantage_pct": 10.7,
-      "fx_score": 90.0,
-      "traffic_light": "green",
-      "traffic_label": "Oportunidad cambiaria",
-      "volatility_annualized_pct": 18.0,
-      "history_status": "unavailable",
-      "fx_trend": [
-        {
-          "date": "2026-01-01",
-          "local_per_usd": 49.10033,
-          "modeled": true
-        },
-        {
-          "date": "2026-02-01",
-          "local_per_usd": 49.648422,
-          "modeled": true
-        },
-        {
-          "date": "2026-03-01",
-          "local_per_usd": 49.928072,
-          "modeled": true
-        },
-        {
-          "date": "2026-04-01",
-          "local_per_usd": 50.246857,
-          "modeled": true
-        },
-        {
-          "date": "2026-05-01",
-          "local_per_usd": 50.851223,
-          "modeled": true
-        },
-        {
-          "date": "2026-06-01",
-          "local_per_usd": 51.541545,
-          "modeled": true
-        },
-        {
-          "date": "2026-07-01",
-          "local_per_usd": 51.983933,
-          "modeled": true
-        },
-        {
-          "date": "2026-08-01",
-          "local_per_usd": 52.231769,
-          "modeled": true
-        },
-        {
-          "date": "2026-09-01",
-          "local_per_usd": 52.642321,
-          "modeled": true
-        },
-        {
-          "date": "2026-10-01",
-          "local_per_usd": 53.318698,
-          "modeled": true
-        },
-        {
-          "date": "2026-11-01",
-          "local_per_usd": 53.948793,
-          "modeled": true
-        },
-        {
-          "date": "2026-12-01",
-          "local_per_usd": 54.242194,
-          "modeled": true
-        }
-      ],
-      "moderate_daily_mxn": 1255,
-      "luxury_daily_mxn": 4215,
-      "economy_flight_mxn": 20847,
-      "business_flight_mxn": 79418,
-      "moderate_total_7n_mxn": 29632,
-      "business_total_7n_mxn": 108923,
-      "price_score": 94.9,
-      "roi_score": 85.2,
-      "value_for_money": 8.5,
-      "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CAI+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CAI+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+El+Cairo+2027-03-13+through+2027-03-20"
-      },
-      "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
-      "news": [
-        {
-          "id": "cairo-egypt-fx-2026-12-13",
-          "headline": "USD conserva una ventaja estimada de 10.7% frente a la referencia",
-          "source": "Viajes ASC FX Monitor",
-          "impact": "high",
-          "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.509979+00:00",
-          "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo green; volatilidad anualizada estimada 18.0%. La señal no confirma una tarifa aérea u hotelera."
-        },
-        {
-          "id": "cairo-egypt-context-1",
-          "headline": "Riesgo geopolítico en Hormuz mantiene presión sobre energía y rutas aéreas",
-          "source": "Reuters",
-          "impact": "high",
-          "category": "Geopolítica / Energía",
-          "published_at": "2026-08-06T06:00:00Z",
-          "url": "https://www.reuters.com/world/asia-pacific/yen-dollar-drift-iran-deal-concerns-payroll-jitters-2026-08-06/",
-          "summary": "Combustible, escalas y seguros pueden encarecer itinerarios hacia Egipto aunque la libra local siga ofreciendo valor."
-        }
-      ],
-      "rank": 5
     },
     {
       "id": "athens-greece",
@@ -1020,188 +884,188 @@
       "seasonality": "Abril–junio y septiembre–octubre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 0.926458,
-      "current_local_per_mxn": 0.046662,
-      "historical_average_local_per_usd": 0.869084,
-      "fx_advantage_pct": 6.6,
-      "fx_score": 76.4,
+      "current_local_per_usd": 0.929898,
+      "current_local_per_mxn": 0.046831,
+      "historical_average_local_per_usd": 0.869401,
+      "fx_advantage_pct": 6.96,
+      "fx_score": 77.8,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
-      "volatility_annualized_pct": 5.55,
+      "volatility_annualized_pct": 5.59,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 0.85056
+          "date": "2026-01-02",
+          "local_per_usd": 0.85317
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 0.85896
+          "date": "2026-01-13",
+          "local_per_usd": 0.85807
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 0.85266
+          "date": "2026-01-22",
+          "local_per_usd": 0.85426
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 0.83556
+          "date": "2026-02-02",
+          "local_per_usd": 0.84459
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 0.84133
+          "date": "2026-02-11",
+          "local_per_usd": 0.84034
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 0.84424
-        },
-        {
-          "date": "2026-02-27",
-          "local_per_usd": 0.8471
-        },
-        {
-          "date": "2026-03-10",
-          "local_per_usd": 0.85903
-        },
-        {
-          "date": "2026-03-19",
-          "local_per_usd": 0.8704
-        },
-        {
-          "date": "2026-03-30",
-          "local_per_usd": 0.87078
-        },
-        {
-          "date": "2026-04-10",
-          "local_per_usd": 0.8539
-        },
-        {
-          "date": "2026-04-21",
+          "date": "2026-02-20",
           "local_per_usd": 0.84983
         },
         {
-          "date": "2026-04-30",
+          "date": "2026-03-03",
+          "local_per_usd": 0.86162
+        },
+        {
+          "date": "2026-03-12",
+          "local_per_usd": 0.86603
+        },
+        {
+          "date": "2026-03-23",
+          "local_per_usd": 0.86237
+        },
+        {
+          "date": "2026-04-01",
+          "local_per_usd": 0.8617
+        },
+        {
+          "date": "2026-04-14",
+          "local_per_usd": 0.84796
+        },
+        {
+          "date": "2026-04-23",
+          "local_per_usd": 0.85514
+        },
+        {
+          "date": "2026-05-05",
+          "local_per_usd": 0.85572
+        },
+        {
+          "date": "2026-05-14",
           "local_per_usd": 0.85455
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 0.85193
+          "date": "2026-05-25",
+          "local_per_usd": 0.85889
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 0.86214
+          "date": "2026-06-03",
+          "local_per_usd": 0.86103
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 0.85866
+          "date": "2026-06-12",
+          "local_per_usd": 0.86453
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 0.86663
+          "date": "2026-06-23",
+          "local_per_usd": 0.87781
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 0.87207
+          "date": "2026-07-02",
+          "local_per_usd": 0.87727
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 0.87765
+          "date": "2026-07-13",
+          "local_per_usd": 0.87535
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 0.87451
+          "date": "2026-07-22",
+          "local_per_usd": 0.87658
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 0.8752
+          "date": "2026-07-31",
+          "local_per_usd": 0.8707
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 0.87873
+          "date": "2026-08-11",
+          "local_per_usd": 0.86655
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 0.86693
+          "date": "2026-08-20",
+          "local_per_usd": 0.85609
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 0.86386
+          "date": "2026-08-31",
+          "local_per_usd": 0.86237
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 0.85874
+          "date": "2026-09-09",
+          "local_per_usd": 0.85822
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 0.86044
+          "date": "2026-09-18",
+          "local_per_usd": 0.8726
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 0.86678
+          "date": "2026-09-29",
+          "local_per_usd": 0.88067
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 0.87696
+          "date": "2026-10-08",
+          "local_per_usd": 0.89397
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 0.88739
+          "date": "2026-10-19",
+          "local_per_usd": 0.89087
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 0.89222
+          "date": "2026-10-28",
+          "local_per_usd": 0.89823
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 0.89381
+          "date": "2026-11-06",
+          "local_per_usd": 0.89566
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 0.88755
+          "date": "2026-11-17",
+          "local_per_usd": 0.91
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 0.90481
+          "date": "2026-11-26",
+          "local_per_usd": 0.91116
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 0.91216
+          "date": "2026-12-07",
+          "local_per_usd": 0.92039
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 0.92362
-        },
-        {
-          "date": "2026-12-11",
-          "local_per_usd": 0.92421
+          "date": "2026-12-14",
+          "local_per_usd": 0.92989
         }
       ],
-      "moderate_daily_mxn": 2347,
-      "luxury_daily_mxn": 7171,
-      "economy_flight_mxn": 19855,
-      "business_flight_mxn": 73462,
-      "moderate_total_7n_mxn": 36284,
-      "business_total_7n_mxn": 123659,
+      "moderate_daily_mxn": 2339,
+      "luxury_daily_mxn": 7147,
+      "economy_flight_mxn": 19857,
+      "business_flight_mxn": 73469,
+      "moderate_total_7n_mxn": 36230,
+      "business_total_7n_mxn": 123498,
       "price_score": 87.5,
-      "roi_score": 85.1,
-      "value_for_money": 8.5,
+      "roi_score": 85.5,
+      "value_for_money": 8.6,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Atenas+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Atenas+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "athens-greece-fx-2026-12-13",
-          "headline": "USD conserva una ventaja estimada de 6.6% frente a la referencia",
+          "id": "athens-greece-fx-2026-12-15",
+          "headline": "USD conserva una ventaja estimada de 7.0% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.511631+00:00",
+          "published_at": "2026-12-15T04:43:42.049313+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo green; volatilidad anualizada estimada 5.5%. La señal no confirma una tarifa aérea u hotelera."
+          "summary": "Semáforo green; volatilidad anualizada estimada 5.6%. La señal no confirma una tarifa aérea u hotelera."
         },
         {
           "id": "athens-greece-context-1",
@@ -1212,6 +1076,142 @@
           "published_at": "2026-08-01T10:00:00Z",
           "url": "https://www.bankofgreece.gr/en/main-tasks/monetary-policy",
           "summary": "Cabinas y hoteles de embarque pueden subir en ventanas de alta ocupación."
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "cairo-egypt",
+      "city": "El Cairo",
+      "country": "Egipto",
+      "currency": "EGP",
+      "airport": "CAI",
+      "kind": "urban",
+      "tags": [
+        "historia",
+        "arqueología",
+        "lujo"
+      ],
+      "quality_score": 89,
+      "connectivity_score": 73,
+      "proximity_score": 53,
+      "moderate_daily_usd": 70,
+      "luxury_daily_usd": 235,
+      "economy_flight_usd": 1050,
+      "business_flight_usd": 4000,
+      "route_summary": "MEX–CAI con 1 escala",
+      "why_value": "Patrimonio irrepetible y estructura hotelera atractiva.",
+      "seasonality": "Octubre–abril; septiembre puede ofrecer valor adicional.",
+      "cruise_provider": null,
+      "cruise_route": null,
+      "current_local_per_usd": 54.257702,
+      "current_local_per_mxn": 2.732478,
+      "historical_average_local_per_usd": 49.0,
+      "fx_advantage_pct": 10.73,
+      "fx_score": 90.1,
+      "traffic_light": "green",
+      "traffic_label": "Oportunidad cambiaria",
+      "volatility_annualized_pct": 18.0,
+      "history_status": "unavailable",
+      "fx_trend": [
+        {
+          "date": "2026-01-01",
+          "local_per_usd": 49.100627,
+          "modeled": true
+        },
+        {
+          "date": "2026-02-01",
+          "local_per_usd": 49.65034,
+          "modeled": true
+        },
+        {
+          "date": "2026-03-01",
+          "local_per_usd": 49.930818,
+          "modeled": true
+        },
+        {
+          "date": "2026-04-01",
+          "local_per_usd": 50.250545,
+          "modeled": true
+        },
+        {
+          "date": "2026-05-01",
+          "local_per_usd": 50.8567,
+          "modeled": true
+        },
+        {
+          "date": "2026-06-01",
+          "local_per_usd": 51.549063,
+          "modeled": true
+        },
+        {
+          "date": "2026-07-01",
+          "local_per_usd": 51.992761,
+          "modeled": true
+        },
+        {
+          "date": "2026-08-01",
+          "local_per_usd": 52.24133,
+          "modeled": true
+        },
+        {
+          "date": "2026-09-01",
+          "local_per_usd": 52.653096,
+          "modeled": true
+        },
+        {
+          "date": "2026-10-01",
+          "local_per_usd": 53.331474,
+          "modeled": true
+        },
+        {
+          "date": "2026-11-01",
+          "local_per_usd": 53.963433,
+          "modeled": true
+        },
+        {
+          "date": "2026-12-01",
+          "local_per_usd": 54.257702,
+          "modeled": true
+        }
+      ],
+      "moderate_daily_mxn": 1255,
+      "luxury_daily_mxn": 4214,
+      "economy_flight_mxn": 20849,
+      "business_flight_mxn": 79426,
+      "moderate_total_7n_mxn": 29634,
+      "business_total_7n_mxn": 108924,
+      "price_score": 94.9,
+      "roi_score": 85.2,
+      "value_for_money": 8.5,
+      "google_travel": {
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CAI+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CAI+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+El+Cairo+2027-03-15+through+2027-03-22"
+      },
+      "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
+      "news": [
+        {
+          "id": "cairo-egypt-fx-2026-12-15",
+          "headline": "USD conserva una ventaja estimada de 10.7% frente a la referencia",
+          "source": "Viajes ASC FX Monitor",
+          "impact": "high",
+          "category": "Mercado cambiario",
+          "published_at": "2026-12-15T04:43:42.047199+00:00",
+          "url": "https://open.er-api.com/v6/latest/USD",
+          "summary": "Semáforo green; volatilidad anualizada estimada 18.0%. La señal no confirma una tarifa aérea u hotelera."
+        },
+        {
+          "id": "cairo-egypt-context-1",
+          "headline": "Riesgo geopolítico en Hormuz mantiene presión sobre energía y rutas aéreas",
+          "source": "Reuters",
+          "impact": "high",
+          "category": "Geopolítica / Energía",
+          "published_at": "2026-08-06T06:00:00Z",
+          "url": "https://www.reuters.com/world/asia-pacific/yen-dollar-drift-iran-deal-concerns-payroll-jitters-2026-08-06/",
+          "summary": "Combustible, escalas y seguros pueden encarecer itinerarios hacia Egipto aunque la libra local siga ofreciendo valor."
         }
       ],
       "rank": 6
@@ -1240,10 +1240,10 @@
       "seasonality": "Noviembre–marzo.",
       "cruise_provider": "Celebrity / regional premium",
       "cruise_route": "Buenos Aires–Montevideo–Patagonia",
-      "current_local_per_usd": 1629.1393,
-      "current_local_per_mxn": 82.0538,
+      "current_local_per_usd": 1629.4082,
+      "current_local_per_mxn": 82.0588,
       "historical_average_local_per_usd": 1150.0,
-      "fx_advantage_pct": 41.66,
+      "fx_advantage_pct": 41.69,
       "fx_score": 100.0,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
@@ -1252,91 +1252,91 @@
       "fx_trend": [
         {
           "date": "2026-01-01",
-          "local_per_usd": 1165.355477,
+          "local_per_usd": 1165.364095,
           "modeled": true
         },
         {
           "date": "2026-02-01",
-          "local_per_usd": 1203.498201,
+          "local_per_usd": 1203.528225,
           "modeled": true
         },
         {
           "date": "2026-03-01",
-          "local_per_usd": 1226.114648,
+          "local_per_usd": 1226.157365,
           "modeled": true
         },
         {
           "date": "2026-04-01",
-          "local_per_usd": 1265.915429,
+          "local_per_usd": 1265.980482,
           "modeled": true
         },
         {
           "date": "2026-05-01",
-          "local_per_usd": 1328.769454,
+          "local_per_usd": 1328.869782,
           "modeled": true
         },
         {
           "date": "2026-06-01",
-          "local_per_usd": 1384.536775,
+          "local_per_usd": 1384.668401,
           "modeled": true
         },
         {
           "date": "2026-07-01",
-          "local_per_usd": 1414.146781,
+          "local_per_usd": 1414.295024,
           "modeled": true
         },
         {
           "date": "2026-08-01",
-          "local_per_usd": 1439.386236,
+          "local_per_usd": 1439.548644,
           "modeled": true
         },
         {
           "date": "2026-09-01",
-          "local_per_usd": 1488.868647,
+          "local_per_usd": 1489.058825,
           "modeled": true
         },
         {
           "date": "2026-10-01",
-          "local_per_usd": 1553.340348,
+          "local_per_usd": 1553.566709,
           "modeled": true
         },
         {
           "date": "2026-11-01",
-          "local_per_usd": 1600.134602,
+          "local_per_usd": 1600.387224,
           "modeled": true
         },
         {
           "date": "2026-12-01",
-          "local_per_usd": 1629.1393,
+          "local_per_usd": 1629.4082,
           "modeled": true
         }
       ],
       "moderate_daily_mxn": 3153,
-      "luxury_daily_mxn": 7849,
-      "economy_flight_mxn": 16876,
-      "business_flight_mxn": 65520,
-      "moderate_total_7n_mxn": 38947,
+      "luxury_daily_mxn": 7848,
+      "economy_flight_mxn": 16878,
+      "business_flight_mxn": 65527,
+      "moderate_total_7n_mxn": 38949,
       "business_total_7n_mxn": 120463,
       "price_score": 84.5,
       "roi_score": 85.0,
       "value_for_money": 8.5,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Cono+Sur+y+Patagonia+2027-03-13+through+2027-03-20",
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Cono+Sur+y+Patagonia+2027-03-15+through+2027-03-22",
         "cruise_search": "https://www.google.com/search?q=Celebrity+%2F+regional+premium+Crucero+Cono+Sur+y+Patagonia+2026+cruise"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cruise-south-america-fx-2026-12-13",
+          "id": "cruise-south-america-fx-2026-12-15",
           "headline": "USD conserva una ventaja estimada de 41.7% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "high",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.512589+00:00",
+          "published_at": "2026-12-15T04:43:42.050604+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 35.0%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -1377,189 +1377,189 @@
       "seasonality": "Abril–junio y septiembre–octubre.",
       "cruise_provider": "Royal Caribbean / Celebrity",
       "cruise_route": "Atenas–Santorini–Mykonos–Estambul",
-      "current_local_per_usd": 0.926458,
-      "current_local_per_mxn": 0.046662,
-      "historical_average_local_per_usd": 0.869084,
-      "fx_advantage_pct": 6.6,
-      "fx_score": 76.4,
+      "current_local_per_usd": 0.929898,
+      "current_local_per_mxn": 0.046831,
+      "historical_average_local_per_usd": 0.869401,
+      "fx_advantage_pct": 6.96,
+      "fx_score": 77.8,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
-      "volatility_annualized_pct": 5.55,
+      "volatility_annualized_pct": 5.59,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 0.85056
+          "date": "2026-01-02",
+          "local_per_usd": 0.85317
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 0.85896
+          "date": "2026-01-13",
+          "local_per_usd": 0.85807
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 0.85266
+          "date": "2026-01-22",
+          "local_per_usd": 0.85426
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 0.83556
+          "date": "2026-02-02",
+          "local_per_usd": 0.84459
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 0.84133
+          "date": "2026-02-11",
+          "local_per_usd": 0.84034
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 0.84424
-        },
-        {
-          "date": "2026-02-27",
-          "local_per_usd": 0.8471
-        },
-        {
-          "date": "2026-03-10",
-          "local_per_usd": 0.85903
-        },
-        {
-          "date": "2026-03-19",
-          "local_per_usd": 0.8704
-        },
-        {
-          "date": "2026-03-30",
-          "local_per_usd": 0.87078
-        },
-        {
-          "date": "2026-04-10",
-          "local_per_usd": 0.8539
-        },
-        {
-          "date": "2026-04-21",
+          "date": "2026-02-20",
           "local_per_usd": 0.84983
         },
         {
-          "date": "2026-04-30",
+          "date": "2026-03-03",
+          "local_per_usd": 0.86162
+        },
+        {
+          "date": "2026-03-12",
+          "local_per_usd": 0.86603
+        },
+        {
+          "date": "2026-03-23",
+          "local_per_usd": 0.86237
+        },
+        {
+          "date": "2026-04-01",
+          "local_per_usd": 0.8617
+        },
+        {
+          "date": "2026-04-14",
+          "local_per_usd": 0.84796
+        },
+        {
+          "date": "2026-04-23",
+          "local_per_usd": 0.85514
+        },
+        {
+          "date": "2026-05-05",
+          "local_per_usd": 0.85572
+        },
+        {
+          "date": "2026-05-14",
           "local_per_usd": 0.85455
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 0.85193
+          "date": "2026-05-25",
+          "local_per_usd": 0.85889
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 0.86214
+          "date": "2026-06-03",
+          "local_per_usd": 0.86103
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 0.85866
+          "date": "2026-06-12",
+          "local_per_usd": 0.86453
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 0.86663
+          "date": "2026-06-23",
+          "local_per_usd": 0.87781
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 0.87207
+          "date": "2026-07-02",
+          "local_per_usd": 0.87727
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 0.87765
+          "date": "2026-07-13",
+          "local_per_usd": 0.87535
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 0.87451
+          "date": "2026-07-22",
+          "local_per_usd": 0.87658
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 0.8752
+          "date": "2026-07-31",
+          "local_per_usd": 0.8707
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 0.87873
+          "date": "2026-08-11",
+          "local_per_usd": 0.86655
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 0.86693
+          "date": "2026-08-20",
+          "local_per_usd": 0.85609
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 0.86386
+          "date": "2026-08-31",
+          "local_per_usd": 0.86237
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 0.85874
+          "date": "2026-09-09",
+          "local_per_usd": 0.85822
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 0.86044
+          "date": "2026-09-18",
+          "local_per_usd": 0.8726
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 0.86678
+          "date": "2026-09-29",
+          "local_per_usd": 0.88067
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 0.87696
+          "date": "2026-10-08",
+          "local_per_usd": 0.89397
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 0.88739
+          "date": "2026-10-19",
+          "local_per_usd": 0.89087
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 0.89222
+          "date": "2026-10-28",
+          "local_per_usd": 0.89823
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 0.89381
+          "date": "2026-11-06",
+          "local_per_usd": 0.89566
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 0.88755
+          "date": "2026-11-17",
+          "local_per_usd": 0.91
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 0.90481
+          "date": "2026-11-26",
+          "local_per_usd": 0.91116
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 0.91216
+          "date": "2026-12-07",
+          "local_per_usd": 0.92039
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 0.92362
-        },
-        {
-          "date": "2026-12-11",
-          "local_per_usd": 0.92421
+          "date": "2026-12-14",
+          "local_per_usd": 0.92989
         }
       ],
-      "moderate_daily_mxn": 3911,
-      "luxury_daily_mxn": 10057,
-      "economy_flight_mxn": 19855,
-      "business_flight_mxn": 77433,
-      "moderate_total_7n_mxn": 47232,
-      "business_total_7n_mxn": 147832,
-      "price_score": 75.3,
-      "roi_score": 83.4,
-      "value_for_money": 8.3,
+      "moderate_daily_mxn": 3899,
+      "luxury_daily_mxn": 10025,
+      "economy_flight_mxn": 19857,
+      "business_flight_mxn": 77441,
+      "moderate_total_7n_mxn": 47150,
+      "business_total_7n_mxn": 147616,
+      "price_score": 75.4,
+      "roi_score": 83.8,
+      "value_for_money": 8.4,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Mediterr%C3%A1neo+Oriental+2027-03-13+through+2027-03-20",
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Mediterr%C3%A1neo+Oriental+2027-03-15+through+2027-03-22",
         "cruise_search": "https://www.google.com/search?q=Royal+Caribbean+%2F+Celebrity+Crucero+Mediterr%C3%A1neo+Oriental+2026+cruise"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cruise-eastern-med-fx-2026-12-13",
-          "headline": "USD conserva una ventaja estimada de 6.6% frente a la referencia",
+          "id": "cruise-eastern-med-fx-2026-12-15",
+          "headline": "USD conserva una ventaja estimada de 7.0% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.512083+00:00",
+          "published_at": "2026-12-15T04:43:42.049916+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo green; volatilidad anualizada estimada 5.5%. La señal no confirma una tarifa aérea u hotelera."
+          "summary": "Semáforo green; volatilidad anualizada estimada 5.6%. La señal no confirma una tarifa aérea u hotelera."
         },
         {
           "id": "cruise-eastern-med-context-1",
@@ -1573,226 +1573,6 @@
         }
       ],
       "rank": 8
-    },
-    {
-      "id": "tokyo-japan",
-      "city": "Tokio",
-      "country": "Japón",
-      "currency": "JPY",
-      "airport": "NRT",
-      "kind": "urban",
-      "tags": [
-        "cultura",
-        "gastronomía",
-        "tecnología"
-      ],
-      "quality_score": 99,
-      "connectivity_score": 94,
-      "proximity_score": 52,
-      "moderate_daily_usd": 135,
-      "luxury_daily_usd": 430,
-      "economy_flight_usd": 1100,
-      "business_flight_usd": 4200,
-      "route_summary": "MEX–NRT directo o HND con conexión",
-      "why_value": "Yen históricamente competitivo y calidad urbana excepcional.",
-      "seasonality": "Primavera y otoño ofrecen la mejor combinación de clima y experiencia.",
-      "cruise_provider": null,
-      "cruise_route": null,
-      "current_local_per_usd": 161.323582,
-      "current_local_per_mxn": 8.12528,
-      "historical_average_local_per_usd": 158.447568,
-      "fx_advantage_pct": 1.82,
-      "fx_score": 57.3,
-      "traffic_light": "amber",
-      "traffic_label": "Neutral / vigilar",
-      "volatility_annualized_pct": 7.47,
-      "history_status": "live_frankfurter",
-      "fx_trend": [
-        {
-          "date": "2025-12-30",
-          "local_per_usd": 156.06
-        },
-        {
-          "date": "2026-01-09",
-          "local_per_usd": 157.64
-        },
-        {
-          "date": "2026-01-20",
-          "local_per_usd": 157.9
-        },
-        {
-          "date": "2026-01-29",
-          "local_per_usd": 153.31
-        },
-        {
-          "date": "2026-02-09",
-          "local_per_usd": 156.19
-        },
-        {
-          "date": "2026-02-18",
-          "local_per_usd": 153.64
-        },
-        {
-          "date": "2026-02-27",
-          "local_per_usd": 155.98
-        },
-        {
-          "date": "2026-03-10",
-          "local_per_usd": 157.78
-        },
-        {
-          "date": "2026-03-19",
-          "local_per_usd": 158.81
-        },
-        {
-          "date": "2026-03-30",
-          "local_per_usd": 159.46
-        },
-        {
-          "date": "2026-04-10",
-          "local_per_usd": 159.19
-        },
-        {
-          "date": "2026-04-21",
-          "local_per_usd": 159.04
-        },
-        {
-          "date": "2026-04-30",
-          "local_per_usd": 156.56
-        },
-        {
-          "date": "2026-05-12",
-          "local_per_usd": 157.59
-        },
-        {
-          "date": "2026-05-21",
-          "local_per_usd": 159.14
-        },
-        {
-          "date": "2026-06-01",
-          "local_per_usd": 159.49
-        },
-        {
-          "date": "2026-06-10",
-          "local_per_usd": 160.49
-        },
-        {
-          "date": "2026-06-19",
-          "local_per_usd": 161.23
-        },
-        {
-          "date": "2026-06-30",
-          "local_per_usd": 162.44
-        },
-        {
-          "date": "2026-07-09",
-          "local_per_usd": 162.41
-        },
-        {
-          "date": "2026-07-20",
-          "local_per_usd": 162.38
-        },
-        {
-          "date": "2026-07-29",
-          "local_per_usd": 163.68
-        },
-        {
-          "date": "2026-08-07",
-          "local_per_usd": 158.34
-        },
-        {
-          "date": "2026-08-18",
-          "local_per_usd": 159.7
-        },
-        {
-          "date": "2026-08-27",
-          "local_per_usd": 159.39
-        },
-        {
-          "date": "2026-09-07",
-          "local_per_usd": 154.75
-        },
-        {
-          "date": "2026-09-16",
-          "local_per_usd": 155.05
-        },
-        {
-          "date": "2026-09-25",
-          "local_per_usd": 157.59
-        },
-        {
-          "date": "2026-10-06",
-          "local_per_usd": 158.09
-        },
-        {
-          "date": "2026-10-15",
-          "local_per_usd": 157.98
-        },
-        {
-          "date": "2026-10-26",
-          "local_per_usd": 157.45
-        },
-        {
-          "date": "2026-11-04",
-          "local_per_usd": 158.25
-        },
-        {
-          "date": "2026-11-13",
-          "local_per_usd": 160.0
-        },
-        {
-          "date": "2026-11-24",
-          "local_per_usd": 159.07
-        },
-        {
-          "date": "2026-12-03",
-          "local_per_usd": 160.35
-        },
-        {
-          "date": "2026-12-11",
-          "local_per_usd": 161.2
-        }
-      ],
-      "moderate_daily_mxn": 2633,
-      "luxury_daily_mxn": 8385,
-      "economy_flight_mxn": 21840,
-      "business_flight_mxn": 83389,
-      "moderate_total_7n_mxn": 40271,
-      "business_total_7n_mxn": 142084,
-      "price_score": 83.0,
-      "roi_score": 83.1,
-      "value_for_money": 8.3,
-      "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Tokio+2027-03-13+through+2027-03-20"
-      },
-      "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
-      "news": [
-        {
-          "id": "tokyo-japan-fx-2026-12-13",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+1.8%)",
-          "source": "Viajes ASC FX Monitor",
-          "impact": "low",
-          "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.509017+00:00",
-          "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo amber; volatilidad anualizada estimada 7.5%. La señal no confirma una tarifa aérea u hotelera."
-        },
-        {
-          "id": "tokyo-japan-context-1",
-          "headline": "Intervención cambiaria apoya al yen, pero el mercado duda de su duración",
-          "source": "Reuters",
-          "impact": "high",
-          "category": "FX / Banco central",
-          "published_at": "2026-08-05T12:00:00Z",
-          "url": "https://www.reuters.com/world/asia-pacific/us-dollar-retain-strength-yen-intervention-no-game-changer-2026-08-05/",
-          "summary": "La intervención puede reducir temporalmente la ventaja del dólar; la brecha de tasas sigue siendo el factor dominante."
-        }
-      ],
-      "rank": 9
     },
     {
       "id": "budapest-hungary",
@@ -1818,186 +1598,186 @@
       "seasonality": "Abril–junio y septiembre–octubre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 340.771271,
-      "current_local_per_mxn": 17.163405,
-      "historical_average_local_per_usd": 321.105483,
-      "fx_advantage_pct": 6.12,
-      "fx_score": 73.8,
+      "current_local_per_usd": 342.487385,
+      "current_local_per_mxn": 17.248044,
+      "historical_average_local_per_usd": 321.124186,
+      "fx_advantage_pct": 6.65,
+      "fx_score": 75.9,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
-      "volatility_annualized_pct": 12.1,
+      "volatility_annualized_pct": 12.13,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 328.27
+          "date": "2026-01-02",
+          "local_per_usd": 327.26
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 331.58
+          "date": "2026-01-13",
+          "local_per_usd": 331.86
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 329.0
+          "date": "2026-01-22",
+          "local_per_usd": 326.93
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 318.12
+          "date": "2026-02-02",
+          "local_per_usd": 321.96
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 317.25
+          "date": "2026-02-11",
+          "local_per_usd": 318.51
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 319.32
+          "date": "2026-02-20",
+          "local_per_usd": 322.64
         },
         {
-          "date": "2026-02-27",
-          "local_per_usd": 319.04
+          "date": "2026-03-03",
+          "local_per_usd": 334.22
         },
         {
-          "date": "2026-03-10",
-          "local_per_usd": 331.44
+          "date": "2026-03-12",
+          "local_per_usd": 335.62
         },
         {
-          "date": "2026-03-19",
-          "local_per_usd": 343.2
+          "date": "2026-03-23",
+          "local_per_usd": 334.99
         },
         {
-          "date": "2026-03-30",
-          "local_per_usd": 339.19
+          "date": "2026-04-01",
+          "local_per_usd": 329.08
         },
         {
-          "date": "2026-04-10",
-          "local_per_usd": 322.09
+          "date": "2026-04-14",
+          "local_per_usd": 308.53
         },
         {
-          "date": "2026-04-21",
-          "local_per_usd": 307.77
+          "date": "2026-04-23",
+          "local_per_usd": 312.03
         },
         {
-          "date": "2026-04-30",
-          "local_per_usd": 311.78
+          "date": "2026-05-05",
+          "local_per_usd": 310.48
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 304.34
+          "date": "2026-05-14",
+          "local_per_usd": 305.44
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 310.83
+          "date": "2026-05-25",
+          "local_per_usd": 306.06
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 304.65
+          "date": "2026-06-03",
+          "local_per_usd": 305.54
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 309.02
+          "date": "2026-06-12",
+          "local_per_usd": 305.07
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 307.56
+          "date": "2026-06-23",
+          "local_per_usd": 311.25
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 312.71
+          "date": "2026-07-02",
+          "local_per_usd": 312.29
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 312.9
+          "date": "2026-07-13",
+          "local_per_usd": 312.31
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 316.25
+          "date": "2026-07-22",
+          "local_per_usd": 318.99
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 318.26
+          "date": "2026-07-31",
+          "local_per_usd": 317.15
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 315.99
+          "date": "2026-08-11",
+          "local_per_usd": 315.81
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 314.7
+          "date": "2026-08-20",
+          "local_per_usd": 312.56
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 312.54
+          "date": "2026-08-31",
+          "local_per_usd": 314.2
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 312.51
+          "date": "2026-09-09",
+          "local_per_usd": 312.35
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 315.9
+          "date": "2026-09-18",
+          "local_per_usd": 317.87
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 320.34
+          "date": "2026-09-29",
+          "local_per_usd": 322.66
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 323.85
+          "date": "2026-10-08",
+          "local_per_usd": 327.42
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 324.41
+          "date": "2026-10-19",
+          "local_per_usd": 323.74
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 328.43
+          "date": "2026-10-28",
+          "local_per_usd": 329.54
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 322.21
+          "date": "2026-11-06",
+          "local_per_usd": 325.93
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 330.8
+          "date": "2026-11-17",
+          "local_per_usd": 332.09
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 337.23
+          "date": "2026-11-26",
+          "local_per_usd": 339.16
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 341.26
+          "date": "2026-12-07",
+          "local_per_usd": 339.94
         },
         {
-          "date": "2026-12-11",
-          "local_per_usd": 340.51
+          "date": "2026-12-14",
+          "local_per_usd": 342.34
         }
       ],
-      "moderate_daily_mxn": 1796,
-      "luxury_daily_mxn": 5706,
-      "economy_flight_mxn": 19855,
-      "business_flight_mxn": 77433,
-      "moderate_total_7n_mxn": 32427,
-      "business_total_7n_mxn": 117375,
-      "price_score": 91.7,
-      "roi_score": 82.8,
+      "moderate_daily_mxn": 1787,
+      "luxury_daily_mxn": 5678,
+      "economy_flight_mxn": 19857,
+      "business_flight_mxn": 77441,
+      "moderate_total_7n_mxn": 32366,
+      "business_total_7n_mxn": 117187,
+      "price_score": 91.8,
+      "roi_score": 83.4,
       "value_for_money": 8.3,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BUD+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BUD+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Budapest+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BUD+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BUD+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Budapest+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "budapest-hungary-fx-2026-12-13",
-          "headline": "USD conserva una ventaja estimada de 6.1% frente a la referencia",
+          "id": "budapest-hungary-fx-2026-12-15",
+          "headline": "USD conserva una ventaja estimada de 6.7% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.510499+00:00",
+          "published_at": "2026-12-15T04:43:42.047850+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 12.1%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -2010,6 +1790,226 @@
           "published_at": "2026-07-29T10:00:00Z",
           "url": "https://www.mnb.hu/en/monetary-policy",
           "summary": "Cambios de tasas o energía pueden alterar rápidamente la ventaja relativa frente al euro."
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "id": "tokyo-japan",
+      "city": "Tokio",
+      "country": "Japón",
+      "currency": "JPY",
+      "airport": "NRT",
+      "kind": "urban",
+      "tags": [
+        "cultura",
+        "gastronomía",
+        "tecnología"
+      ],
+      "quality_score": 99,
+      "connectivity_score": 94,
+      "proximity_score": 52,
+      "moderate_daily_usd": 135,
+      "luxury_daily_usd": 430,
+      "economy_flight_usd": 1100,
+      "business_flight_usd": 4200,
+      "route_summary": "MEX–NRT directo o HND con conexión",
+      "why_value": "Yen históricamente competitivo y calidad urbana excepcional.",
+      "seasonality": "Primavera y otoño ofrecen la mejor combinación de clima y experiencia.",
+      "cruise_provider": null,
+      "cruise_route": null,
+      "current_local_per_usd": 161.759058,
+      "current_local_per_mxn": 8.146365,
+      "historical_average_local_per_usd": 158.480155,
+      "fx_advantage_pct": 2.07,
+      "fx_score": 58.3,
+      "traffic_light": "amber",
+      "traffic_label": "Neutral / vigilar",
+      "volatility_annualized_pct": 7.47,
+      "history_status": "live_frankfurter",
+      "fx_trend": [
+        {
+          "date": "2026-01-02",
+          "local_per_usd": 156.93
+        },
+        {
+          "date": "2026-01-13",
+          "local_per_usd": 158.85
+        },
+        {
+          "date": "2026-01-22",
+          "local_per_usd": 158.79
+        },
+        {
+          "date": "2026-02-02",
+          "local_per_usd": 155.06
+        },
+        {
+          "date": "2026-02-11",
+          "local_per_usd": 153.61
+        },
+        {
+          "date": "2026-02-20",
+          "local_per_usd": 155.21
+        },
+        {
+          "date": "2026-03-03",
+          "local_per_usd": 157.66
+        },
+        {
+          "date": "2026-03-12",
+          "local_per_usd": 158.86
+        },
+        {
+          "date": "2026-03-23",
+          "local_per_usd": 158.55
+        },
+        {
+          "date": "2026-04-01",
+          "local_per_usd": 158.32
+        },
+        {
+          "date": "2026-04-14",
+          "local_per_usd": 158.85
+        },
+        {
+          "date": "2026-04-23",
+          "local_per_usd": 159.48
+        },
+        {
+          "date": "2026-05-05",
+          "local_per_usd": 157.81
+        },
+        {
+          "date": "2026-05-14",
+          "local_per_usd": 157.95
+        },
+        {
+          "date": "2026-05-25",
+          "local_per_usd": 158.93
+        },
+        {
+          "date": "2026-06-03",
+          "local_per_usd": 159.86
+        },
+        {
+          "date": "2026-06-12",
+          "local_per_usd": 160.2
+        },
+        {
+          "date": "2026-06-23",
+          "local_per_usd": 161.53
+        },
+        {
+          "date": "2026-07-02",
+          "local_per_usd": 161.58
+        },
+        {
+          "date": "2026-07-13",
+          "local_per_usd": 162.14
+        },
+        {
+          "date": "2026-07-22",
+          "local_per_usd": 163.07
+        },
+        {
+          "date": "2026-07-31",
+          "local_per_usd": 160.24
+        },
+        {
+          "date": "2026-08-11",
+          "local_per_usd": 159.2
+        },
+        {
+          "date": "2026-08-20",
+          "local_per_usd": 158.76
+        },
+        {
+          "date": "2026-08-31",
+          "local_per_usd": 159.73
+        },
+        {
+          "date": "2026-09-09",
+          "local_per_usd": 153.27
+        },
+        {
+          "date": "2026-09-18",
+          "local_per_usd": 157.89
+        },
+        {
+          "date": "2026-09-29",
+          "local_per_usd": 157.12
+        },
+        {
+          "date": "2026-10-08",
+          "local_per_usd": 158.28
+        },
+        {
+          "date": "2026-10-19",
+          "local_per_usd": 158.24
+        },
+        {
+          "date": "2026-10-28",
+          "local_per_usd": 157.96
+        },
+        {
+          "date": "2026-11-06",
+          "local_per_usd": 158.33
+        },
+        {
+          "date": "2026-11-17",
+          "local_per_usd": 159.3
+        },
+        {
+          "date": "2026-11-26",
+          "local_per_usd": 159.26
+        },
+        {
+          "date": "2026-12-07",
+          "local_per_usd": 160.43
+        },
+        {
+          "date": "2026-12-14",
+          "local_per_usd": 161.87
+        }
+      ],
+      "moderate_daily_mxn": 2626,
+      "luxury_daily_mxn": 8365,
+      "economy_flight_mxn": 21842,
+      "business_flight_mxn": 83398,
+      "moderate_total_7n_mxn": 40224,
+      "business_total_7n_mxn": 141953,
+      "price_score": 83.1,
+      "roi_score": 83.3,
+      "value_for_money": 8.3,
+      "google_travel": {
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Tokio+2027-03-15+through+2027-03-22"
+      },
+      "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
+      "news": [
+        {
+          "id": "tokyo-japan-fx-2026-12-15",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+2.1%)",
+          "source": "Viajes ASC FX Monitor",
+          "impact": "low",
+          "category": "Mercado cambiario",
+          "published_at": "2026-12-15T04:43:42.045935+00:00",
+          "url": "https://open.er-api.com/v6/latest/USD",
+          "summary": "Semáforo amber; volatilidad anualizada estimada 7.5%. La señal no confirma una tarifa aérea u hotelera."
+        },
+        {
+          "id": "tokyo-japan-context-1",
+          "headline": "Intervención cambiaria apoya al yen, pero el mercado duda de su duración",
+          "source": "Reuters",
+          "impact": "high",
+          "category": "FX / Banco central",
+          "published_at": "2026-08-05T12:00:00Z",
+          "url": "https://www.reuters.com/world/asia-pacific/us-dollar-retain-strength-yen-intervention-no-game-changer-2026-08-05/",
+          "summary": "La intervención puede reducir temporalmente la ventaja del dólar; la brecha de tasas sigue siendo el factor dominante."
         }
       ],
       "rank": 10
@@ -2038,186 +2038,186 @@
       "seasonality": "Noviembre–febrero; septiembre es más barato pero lluvioso.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 33.964674,
-      "current_local_per_mxn": 1.710677,
-      "historical_average_local_per_usd": 32.686622,
-      "fx_advantage_pct": 3.91,
-      "fx_score": 65.6,
+      "current_local_per_usd": 34.062425,
+      "current_local_per_mxn": 1.715421,
+      "historical_average_local_per_usd": 32.698411,
+      "fx_advantage_pct": 4.17,
+      "fx_score": 66.7,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
-      "volatility_annualized_pct": 7.59,
+      "volatility_annualized_pct": 7.61,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 31.415
+          "date": "2026-01-02",
+          "local_per_usd": 31.39
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 31.465
+          "date": "2026-01-13",
+          "local_per_usd": 31.475
         },
         {
-          "date": "2026-01-20",
+          "date": "2026-01-22",
+          "local_per_usd": 31.33
+        },
+        {
+          "date": "2026-02-02",
+          "local_per_usd": 31.615
+        },
+        {
+          "date": "2026-02-11",
           "local_per_usd": 31.085
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 31.2
+          "date": "2026-02-20",
+          "local_per_usd": 31.205
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 31.175
+          "date": "2026-03-03",
+          "local_per_usd": 31.76
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 31.25
+          "date": "2026-03-12",
+          "local_per_usd": 31.935
         },
         {
-          "date": "2026-02-27",
-          "local_per_usd": 31.085
+          "date": "2026-03-23",
+          "local_per_usd": 32.255
         },
         {
-          "date": "2026-03-10",
-          "local_per_usd": 31.625
+          "date": "2026-04-01",
+          "local_per_usd": 32.51
         },
         {
-          "date": "2026-03-19",
-          "local_per_usd": 32.905
+          "date": "2026-04-14",
+          "local_per_usd": 32.045
         },
         {
-          "date": "2026-03-30",
-          "local_per_usd": 32.855
+          "date": "2026-04-23",
+          "local_per_usd": 32.355
         },
         {
-          "date": "2026-04-10",
-          "local_per_usd": 32.1
+          "date": "2026-05-05",
+          "local_per_usd": 32.64
         },
         {
-          "date": "2026-04-21",
-          "local_per_usd": 32.035
+          "date": "2026-05-14",
+          "local_per_usd": 32.315
         },
         {
-          "date": "2026-04-30",
-          "local_per_usd": 32.545
+          "date": "2026-05-25",
+          "local_per_usd": 32.48
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 32.42
+          "date": "2026-06-03",
+          "local_per_usd": 32.725
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 32.685
+          "date": "2026-06-12",
+          "local_per_usd": 32.745
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 32.555
+          "date": "2026-06-23",
+          "local_per_usd": 33.2
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 32.955
+          "date": "2026-07-02",
+          "local_per_usd": 33.315
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 32.86
+          "date": "2026-07-13",
+          "local_per_usd": 33.385
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 33.23
+          "date": "2026-07-22",
+          "local_per_usd": 33.81
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 33.445
+          "date": "2026-07-31",
+          "local_per_usd": 33.465
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 33.625
+          "date": "2026-08-11",
+          "local_per_usd": 33.105
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 33.53
+          "date": "2026-08-20",
+          "local_per_usd": 32.915
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 33.055
+          "date": "2026-08-31",
+          "local_per_usd": 33.165
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 33.06
+          "date": "2026-09-09",
+          "local_per_usd": 32.875
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 32.855
+          "date": "2026-09-18",
+          "local_per_usd": 33.355
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 32.895
+          "date": "2026-09-29",
+          "local_per_usd": 33.515
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 33.25
+          "date": "2026-10-08",
+          "local_per_usd": 33.685
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 33.345
+          "date": "2026-10-19",
+          "local_per_usd": 33.555
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 33.575
+          "date": "2026-10-28",
+          "local_per_usd": 33.775
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 33.54
+          "date": "2026-11-06",
+          "local_per_usd": 33.55
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 33.805
+          "date": "2026-11-17",
+          "local_per_usd": 33.84
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 33.64
+          "date": "2026-11-26",
+          "local_per_usd": 34.065
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 33.915
+          "date": "2026-12-07",
+          "local_per_usd": 33.855
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 33.93
-        },
-        {
-          "date": "2026-12-03",
-          "local_per_usd": 33.815
-        },
-        {
-          "date": "2026-12-11",
-          "local_per_usd": 33.96
+          "date": "2026-12-14",
+          "local_per_usd": 34.06
         }
       ],
-      "moderate_daily_mxn": 1376,
-      "luxury_daily_mxn": 4872,
-      "economy_flight_mxn": 23825,
-      "business_flight_mxn": 89345,
-      "moderate_total_7n_mxn": 33457,
-      "business_total_7n_mxn": 123449,
+      "moderate_daily_mxn": 1372,
+      "luxury_daily_mxn": 4861,
+      "economy_flight_mxn": 23828,
+      "business_flight_mxn": 89355,
+      "moderate_total_7n_mxn": 33432,
+      "business_total_7n_mxn": 123382,
       "price_score": 90.6,
-      "roi_score": 82.6,
+      "roi_score": 82.9,
       "value_for_money": 8.3,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BKK+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BKK+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Bangkok+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BKK+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BKK+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Bangkok+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "bangkok-thailand-fx-2026-12-13",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+3.9%)",
+          "id": "bangkok-thailand-fx-2026-12-15",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+4.2%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.509705+00:00",
+          "published_at": "2026-12-15T04:43:42.046822+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 7.6%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -2258,188 +2258,188 @@
       "seasonality": "Septiembre–abril.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 17.467607,
-      "current_local_per_mxn": 0.87978,
-      "historical_average_local_per_usd": 16.495138,
-      "fx_advantage_pct": 5.9,
-      "fx_score": 73.1,
+      "current_local_per_usd": 17.611786,
+      "current_local_per_mxn": 0.886949,
+      "historical_average_local_per_usd": 16.495265,
+      "fx_advantage_pct": 6.77,
+      "fx_score": 76.6,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
-      "volatility_annualized_pct": 11.35,
+      "volatility_annualized_pct": 11.37,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 16.6344
+          "date": "2026-01-02",
+          "local_per_usd": 16.514
         },
         {
-          "date": "2026-01-09",
+          "date": "2026-01-13",
+          "local_per_usd": 16.454
+        },
+        {
+          "date": "2026-01-22",
+          "local_per_usd": 16.2186
+        },
+        {
+          "date": "2026-02-02",
+          "local_per_usd": 16.0282
+        },
+        {
+          "date": "2026-02-11",
+          "local_per_usd": 15.8814
+        },
+        {
+          "date": "2026-02-20",
+          "local_per_usd": 16.0973
+        },
+        {
+          "date": "2026-03-03",
+          "local_per_usd": 16.3934
+        },
+        {
+          "date": "2026-03-12",
+          "local_per_usd": 16.5417
+        },
+        {
+          "date": "2026-03-23",
+          "local_per_usd": 16.8109
+        },
+        {
+          "date": "2026-04-01",
+          "local_per_usd": 16.7811
+        },
+        {
+          "date": "2026-04-14",
+          "local_per_usd": 16.3525
+        },
+        {
+          "date": "2026-04-23",
+          "local_per_usd": 16.4679
+        },
+        {
+          "date": "2026-05-05",
+          "local_per_usd": 16.6904
+        },
+        {
+          "date": "2026-05-14",
+          "local_per_usd": 16.4069
+        },
+        {
+          "date": "2026-05-25",
+          "local_per_usd": 16.3292
+        },
+        {
+          "date": "2026-06-03",
+          "local_per_usd": 16.2703
+        },
+        {
+          "date": "2026-06-12",
+          "local_per_usd": 16.3025
+        },
+        {
+          "date": "2026-06-23",
+          "local_per_usd": 16.4839
+        },
+        {
+          "date": "2026-07-02",
+          "local_per_usd": 16.3775
+        },
+        {
+          "date": "2026-07-13",
+          "local_per_usd": 16.3636
+        },
+        {
+          "date": "2026-07-22",
+          "local_per_usd": 16.4755
+        },
+        {
+          "date": "2026-07-31",
           "local_per_usd": 16.575
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 16.4411
+          "date": "2026-08-11",
+          "local_per_usd": 16.179
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 15.6738
+          "date": "2026-08-20",
+          "local_per_usd": 16.174
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 15.9753
+          "date": "2026-08-31",
+          "local_per_usd": 16.1163
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 16.0231
+          "date": "2026-09-09",
+          "local_per_usd": 16.0398
         },
         {
-          "date": "2026-02-27",
-          "local_per_usd": 15.9405
+          "date": "2026-09-18",
+          "local_per_usd": 16.2724
         },
         {
-          "date": "2026-03-10",
-          "local_per_usd": 16.2888
+          "date": "2026-09-29",
+          "local_per_usd": 16.3705
         },
         {
-          "date": "2026-03-19",
-          "local_per_usd": 17.0689
+          "date": "2026-10-08",
+          "local_per_usd": 16.6505
         },
         {
-          "date": "2026-03-30",
-          "local_per_usd": 17.1845
+          "date": "2026-10-19",
+          "local_per_usd": 16.4338
         },
         {
-          "date": "2026-04-10",
-          "local_per_usd": 16.4281
+          "date": "2026-10-28",
+          "local_per_usd": 16.6477
         },
         {
-          "date": "2026-04-21",
-          "local_per_usd": 16.3695
+          "date": "2026-11-06",
+          "local_per_usd": 16.5382
         },
         {
-          "date": "2026-04-30",
-          "local_per_usd": 16.7903
+          "date": "2026-11-17",
+          "local_per_usd": 16.9327
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 16.5267
+          "date": "2026-11-26",
+          "local_per_usd": 17.5532
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 16.5539
+          "date": "2026-12-07",
+          "local_per_usd": 17.396
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 16.2536
-        },
-        {
-          "date": "2026-06-10",
-          "local_per_usd": 16.6018
-        },
-        {
-          "date": "2026-06-19",
-          "local_per_usd": 16.474
-        },
-        {
-          "date": "2026-06-30",
-          "local_per_usd": 16.3721
-        },
-        {
-          "date": "2026-07-09",
-          "local_per_usd": 16.3719
-        },
-        {
-          "date": "2026-07-20",
-          "local_per_usd": 16.4898
-        },
-        {
-          "date": "2026-07-29",
-          "local_per_usd": 16.7499
-        },
-        {
-          "date": "2026-08-07",
-          "local_per_usd": 16.2233
-        },
-        {
-          "date": "2026-08-18",
-          "local_per_usd": 16.2196
-        },
-        {
-          "date": "2026-08-27",
-          "local_per_usd": 15.9858
-        },
-        {
-          "date": "2026-09-07",
-          "local_per_usd": 15.9917
-        },
-        {
-          "date": "2026-09-16",
-          "local_per_usd": 16.268
-        },
-        {
-          "date": "2026-09-25",
-          "local_per_usd": 16.2938
-        },
-        {
-          "date": "2026-10-06",
-          "local_per_usd": 16.4903
-        },
-        {
-          "date": "2026-10-15",
-          "local_per_usd": 16.5568
-        },
-        {
-          "date": "2026-10-26",
-          "local_per_usd": 16.6291
-        },
-        {
-          "date": "2026-11-04",
-          "local_per_usd": 16.4555
-        },
-        {
-          "date": "2026-11-13",
-          "local_per_usd": 16.9635
-        },
-        {
-          "date": "2026-11-24",
-          "local_per_usd": 17.5438
-        },
-        {
-          "date": "2026-12-03",
-          "local_per_usd": 17.3461
-        },
-        {
-          "date": "2026-12-11",
-          "local_per_usd": 17.473
+          "date": "2026-12-14",
+          "local_per_usd": 17.5733
         }
       ],
-      "moderate_daily_mxn": 2100,
-      "luxury_daily_mxn": 6843,
-      "economy_flight_mxn": 25811,
-      "business_flight_mxn": 95302,
-      "moderate_total_7n_mxn": 40511,
-      "business_total_7n_mxn": 143203,
-      "price_score": 82.8,
-      "roi_score": 80.7,
-      "value_for_money": 8.1,
+      "moderate_daily_mxn": 2083,
+      "luxury_daily_mxn": 6788,
+      "economy_flight_mxn": 25814,
+      "business_flight_mxn": 95312,
+      "moderate_total_7n_mxn": 40395,
+      "business_total_7n_mxn": 142828,
+      "price_score": 82.9,
+      "roi_score": 81.6,
+      "value_for_money": 8.2,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CPT+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CPT+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Ciudad+del+Cabo+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CPT+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CPT+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Ciudad+del+Cabo+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cape-town-south-africa-fx-2026-12-13",
-          "headline": "USD conserva una ventaja estimada de 5.9% frente a la referencia",
+          "id": "cape-town-south-africa-fx-2026-12-15",
+          "headline": "USD conserva una ventaja estimada de 6.8% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.510216+00:00",
+          "published_at": "2026-12-15T04:43:42.047491+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo green; volatilidad anualizada estimada 11.3%. La señal no confirma una tarifa aérea u hotelera."
+          "summary": "Semáforo green; volatilidad anualizada estimada 11.4%. La señal no confirma una tarifa aérea u hotelera."
         },
         {
           "id": "cape-town-south-africa-context-1",
@@ -2478,188 +2478,188 @@
       "seasonality": "Mayo–septiembre; hombros de temporada para mejor precio.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 18408.228629,
-      "current_local_per_mxn": 927.155281,
-      "historical_average_local_per_usd": 17533.760618,
-      "fx_advantage_pct": 4.99,
-      "fx_score": 69.9,
-      "traffic_light": "amber",
-      "traffic_label": "Neutral / vigilar",
-      "volatility_annualized_pct": 4.92,
+      "current_local_per_usd": 18434.148331,
+      "current_local_per_mxn": 928.364112,
+      "historical_average_local_per_usd": 17543.775194,
+      "fx_advantage_pct": 5.08,
+      "fx_score": 70.3,
+      "traffic_light": "green",
+      "traffic_label": "Oportunidad cambiaria",
+      "volatility_annualized_pct": 4.93,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 16765.0
+          "date": "2026-01-02",
+          "local_per_usd": 16716.0
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 16860.0
+          "date": "2026-01-13",
+          "local_per_usd": 16864.0
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 16946.0
+          "date": "2026-01-22",
+          "local_per_usd": 16875.0
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 16782.0
+          "date": "2026-02-02",
+          "local_per_usd": 16799.0
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 16827.0
+          "date": "2026-02-11",
+          "local_per_usd": 16800.0
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 16885.0
+          "date": "2026-02-20",
+          "local_per_usd": 16889.0
         },
         {
-          "date": "2026-02-27",
-          "local_per_usd": 16801.0
+          "date": "2026-03-03",
+          "local_per_usd": 16895.0
         },
         {
-          "date": "2026-03-10",
-          "local_per_usd": 16866.0
+          "date": "2026-03-12",
+          "local_per_usd": 16886.0
         },
         {
-          "date": "2026-03-19",
-          "local_per_usd": 16961.0
+          "date": "2026-03-23",
+          "local_per_usd": 16896.0
         },
         {
-          "date": "2026-03-30",
-          "local_per_usd": 17018.0
+          "date": "2026-04-01",
+          "local_per_usd": 16914.0
         },
         {
-          "date": "2026-04-10",
-          "local_per_usd": 17095.0
+          "date": "2026-04-14",
+          "local_per_usd": 17131.0
         },
         {
-          "date": "2026-04-21",
-          "local_per_usd": 17128.0
+          "date": "2026-04-23",
+          "local_per_usd": 17276.0
         },
         {
-          "date": "2026-04-30",
-          "local_per_usd": 17346.0
+          "date": "2026-05-05",
+          "local_per_usd": 17453.0
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 17497.0
+          "date": "2026-05-14",
+          "local_per_usd": 17465.0
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 17677.0
+          "date": "2026-05-25",
+          "local_per_usd": 17734.0
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 17835.0
+          "date": "2026-06-03",
+          "local_per_usd": 17962.0
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 17910.0
+          "date": "2026-06-12",
+          "local_per_usd": 17788.0
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 17808.0
+          "date": "2026-06-23",
+          "local_per_usd": 17921.0
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 17903.0
+          "date": "2026-07-02",
+          "local_per_usd": 18021.0
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 18106.0
+          "date": "2026-07-13",
+          "local_per_usd": 18048.0
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 17950.0
+          "date": "2026-07-22",
+          "local_per_usd": 17919.0
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 18072.0
+          "date": "2026-07-31",
+          "local_per_usd": 18052.0
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 17846.0
+          "date": "2026-08-11",
+          "local_per_usd": 17838.0
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 17862.0
+          "date": "2026-08-20",
+          "local_per_usd": 17797.0
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 17737.0
+          "date": "2026-08-31",
+          "local_per_usd": 17710.0
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 17647.0
+          "date": "2026-09-09",
+          "local_per_usd": 17476.0
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 17670.0
+          "date": "2026-09-18",
+          "local_per_usd": 17823.0
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 17914.0
+          "date": "2026-09-29",
+          "local_per_usd": 17922.0
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 17841.0
+          "date": "2026-10-08",
+          "local_per_usd": 17920.0
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 17944.0
+          "date": "2026-10-19",
+          "local_per_usd": 18043.0
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 18162.0
+          "date": "2026-10-28",
+          "local_per_usd": 18177.0
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 18129.0
+          "date": "2026-11-06",
+          "local_per_usd": 18100.0
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 18245.0
+          "date": "2026-11-17",
+          "local_per_usd": 18271.0
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 18229.0
+          "date": "2026-11-26",
+          "local_per_usd": 18394.0
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 18405.0
+          "date": "2026-12-07",
+          "local_per_usd": 18375.0
         },
         {
-          "date": "2026-12-11",
-          "local_per_usd": 18391.0
+          "date": "2026-12-14",
+          "local_per_usd": 18417.0
         }
       ],
-      "moderate_daily_mxn": 1740,
-      "luxury_daily_mxn": 6146,
-      "economy_flight_mxn": 25811,
-      "business_flight_mxn": 95302,
-      "moderate_total_7n_mxn": 37991,
-      "business_total_7n_mxn": 138324,
+      "moderate_daily_mxn": 1739,
+      "luxury_daily_mxn": 6142,
+      "economy_flight_mxn": 25814,
+      "business_flight_mxn": 95312,
+      "moderate_total_7n_mxn": 37987,
+      "business_total_7n_mxn": 138306,
       "price_score": 85.6,
-      "roi_score": 80.7,
+      "roi_score": 80.8,
       "value_for_money": 8.1,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+DPS+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+DPS+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Bali+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+DPS+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+DPS+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Bali+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "bali-indonesia-fx-2026-12-13",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+5.0%)",
+          "id": "bali-indonesia-fx-2026-12-15",
+          "headline": "USD conserva una ventaja estimada de 5.1% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
-          "impact": "low",
+          "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.511190+00:00",
+          "published_at": "2026-12-15T04:43:42.048715+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo amber; volatilidad anualizada estimada 4.9%. La señal no confirma una tarifa aérea u hotelera."
+          "summary": "Semáforo green; volatilidad anualizada estimada 4.9%. La señal no confirma una tarifa aérea u hotelera."
         },
         {
           "id": "bali-indonesia-context-1",
@@ -2698,11 +2698,11 @@
       "seasonality": "Octubre–abril; evitar picos de lluvia regional.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 26075.178322,
-      "current_local_per_mxn": 1313.31155,
+      "current_local_per_usd": 26005.159955,
+      "current_local_per_mxn": 1309.648637,
       "historical_average_local_per_usd": 25500.0,
-      "fx_advantage_pct": 2.26,
-      "fx_score": 59.0,
+      "fx_advantage_pct": 1.98,
+      "fx_score": 57.9,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
       "volatility_annualized_pct": 2.5,
@@ -2715,85 +2715,85 @@
         },
         {
           "date": "2026-02-01",
-          "local_per_usd": 25603.269034,
+          "local_per_usd": 25596.903728,
           "modeled": true
         },
         {
           "date": "2026-03-01",
-          "local_per_usd": 25617.132984,
+          "local_per_usd": 25604.402372,
           "modeled": true
         },
         {
           "date": "2026-04-01",
-          "local_per_usd": 25611.386024,
+          "local_per_usd": 25592.290106,
           "modeled": true
         },
         {
           "date": "2026-05-01",
-          "local_per_usd": 25676.679451,
+          "local_per_usd": 25651.218227,
           "modeled": true
         },
         {
           "date": "2026-06-01",
-          "local_per_usd": 25792.700428,
+          "local_per_usd": 25760.873898,
           "modeled": true
         },
         {
           "date": "2026-07-01",
-          "local_per_usd": 25859.900363,
+          "local_per_usd": 25821.708527,
           "modeled": true
         },
         {
           "date": "2026-08-01",
-          "local_per_usd": 25854.988479,
+          "local_per_usd": 25810.431336,
           "modeled": true
         },
         {
           "date": "2026-09-01",
-          "local_per_usd": 25867.311695,
+          "local_per_usd": 25816.389246,
           "modeled": true
         },
         {
           "date": "2026-10-01",
-          "local_per_usd": 25959.295935,
+          "local_per_usd": 25902.008181,
           "modeled": true
         },
         {
           "date": "2026-11-01",
-          "local_per_usd": 26068.937669,
+          "local_per_usd": 26005.284608,
           "modeled": true
         },
         {
           "date": "2026-12-01",
-          "local_per_usd": 26075.178322,
+          "local_per_usd": 26005.159955,
           "modeled": true
         }
       ],
-      "moderate_daily_mxn": 1281,
-      "luxury_daily_mxn": 4369,
-      "economy_flight_mxn": 24818,
-      "business_flight_mxn": 91331,
-      "moderate_total_7n_mxn": 33785,
-      "business_total_7n_mxn": 121914,
+      "moderate_daily_mxn": 1285,
+      "luxury_daily_mxn": 4381,
+      "economy_flight_mxn": 24821,
+      "business_flight_mxn": 91340,
+      "moderate_total_7n_mxn": 33816,
+      "business_total_7n_mxn": 122007,
       "price_score": 90.2,
-      "roi_score": 79.8,
+      "roi_score": 79.5,
       "value_for_money": 8.0,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+HAN+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+HAN+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Han%C3%B3i+y+Vietnam+Central+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+HAN+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+HAN+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Han%C3%B3i+y+Vietnam+Central+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "hanoi-vietnam-fx-2026-12-13",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+2.3%)",
+          "id": "hanoi-vietnam-fx-2026-12-15",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+2.0%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.509472+00:00",
+          "published_at": "2026-12-15T04:43:42.046508+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 2.5%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -2809,226 +2809,6 @@
         }
       ],
       "rank": 14
-    },
-    {
-      "id": "kuala-lumpur-malaysia",
-      "city": "Kuala Lumpur",
-      "country": "Malasia",
-      "currency": "MYR",
-      "airport": "KUL",
-      "kind": "urban",
-      "tags": [
-        "gastronomía",
-        "compras",
-        "lujo"
-      ],
-      "quality_score": 88,
-      "connectivity_score": 68,
-      "proximity_score": 32,
-      "moderate_daily_usd": 76,
-      "luxury_daily_usd": 245,
-      "economy_flight_usd": 1250,
-      "business_flight_usd": 4500,
-      "route_summary": "MEX–KUL con 1–2 escalas",
-      "why_value": "Hotelería cinco estrellas excepcionalmente competitiva.",
-      "seasonality": "Febrero–agosto, según patrón de lluvias.",
-      "cruise_provider": null,
-      "cruise_route": null,
-      "current_local_per_usd": 4.168077,
-      "current_local_per_mxn": 0.209931,
-      "historical_average_local_per_usd": 4.034888,
-      "fx_advantage_pct": 3.3,
-      "fx_score": 63.2,
-      "traffic_light": "amber",
-      "traffic_label": "Neutral / vigilar",
-      "volatility_annualized_pct": 5.22,
-      "history_status": "live_frankfurter",
-      "fx_trend": [
-        {
-          "date": "2025-12-30",
-          "local_per_usd": 4.047
-        },
-        {
-          "date": "2026-01-09",
-          "local_per_usd": 4.0735
-        },
-        {
-          "date": "2026-01-20",
-          "local_per_usd": 4.0545
-        },
-        {
-          "date": "2026-01-29",
-          "local_per_usd": 3.9275
-        },
-        {
-          "date": "2026-02-09",
-          "local_per_usd": 3.9345
-        },
-        {
-          "date": "2026-02-18",
-          "local_per_usd": 3.9
-        },
-        {
-          "date": "2026-02-27",
-          "local_per_usd": 3.891
-        },
-        {
-          "date": "2026-03-10",
-          "local_per_usd": 3.925
-        },
-        {
-          "date": "2026-03-19",
-          "local_per_usd": 3.9393
-        },
-        {
-          "date": "2026-03-30",
-          "local_per_usd": 4.028
-        },
-        {
-          "date": "2026-04-10",
-          "local_per_usd": 3.965
-        },
-        {
-          "date": "2026-04-21",
-          "local_per_usd": 3.951
-        },
-        {
-          "date": "2026-04-30",
-          "local_per_usd": 3.97
-        },
-        {
-          "date": "2026-05-12",
-          "local_per_usd": 3.934
-        },
-        {
-          "date": "2026-05-21",
-          "local_per_usd": 3.9625
-        },
-        {
-          "date": "2026-06-01",
-          "local_per_usd": 3.965
-        },
-        {
-          "date": "2026-06-10",
-          "local_per_usd": 4.07
-        },
-        {
-          "date": "2026-06-19",
-          "local_per_usd": 4.137
-        },
-        {
-          "date": "2026-06-30",
-          "local_per_usd": 4.085
-        },
-        {
-          "date": "2026-07-09",
-          "local_per_usd": 4.077
-        },
-        {
-          "date": "2026-07-20",
-          "local_per_usd": 4.0925
-        },
-        {
-          "date": "2026-07-29",
-          "local_per_usd": 4.0895
-        },
-        {
-          "date": "2026-08-07",
-          "local_per_usd": 4.091
-        },
-        {
-          "date": "2026-08-18",
-          "local_per_usd": 4.059
-        },
-        {
-          "date": "2026-08-27",
-          "local_per_usd": 4.033
-        },
-        {
-          "date": "2026-09-07",
-          "local_per_usd": 4.046
-        },
-        {
-          "date": "2026-09-16",
-          "local_per_usd": 4.087
-        },
-        {
-          "date": "2026-09-25",
-          "local_per_usd": 4.074
-        },
-        {
-          "date": "2026-10-06",
-          "local_per_usd": 4.085
-        },
-        {
-          "date": "2026-10-15",
-          "local_per_usd": 4.0825
-        },
-        {
-          "date": "2026-10-26",
-          "local_per_usd": 4.0875
-        },
-        {
-          "date": "2026-11-04",
-          "local_per_usd": 4.064
-        },
-        {
-          "date": "2026-11-13",
-          "local_per_usd": 4.0875
-        },
-        {
-          "date": "2026-11-24",
-          "local_per_usd": 4.1155
-        },
-        {
-          "date": "2026-12-03",
-          "local_per_usd": 4.1685
-        },
-        {
-          "date": "2026-12-11",
-          "local_per_usd": 4.173
-        }
-      ],
-      "moderate_daily_mxn": 1461,
-      "luxury_daily_mxn": 4709,
-      "economy_flight_mxn": 24818,
-      "business_flight_mxn": 89345,
-      "moderate_total_7n_mxn": 35045,
-      "business_total_7n_mxn": 122308,
-      "price_score": 88.8,
-      "roi_score": 79.0,
-      "value_for_money": 7.9,
-      "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+KUL+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+KUL+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Kuala+Lumpur+2027-03-13+through+2027-03-20"
-      },
-      "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
-      "news": [
-        {
-          "id": "kuala-lumpur-malaysia-fx-2026-12-13",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+3.3%)",
-          "source": "Viajes ASC FX Monitor",
-          "impact": "low",
-          "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.510947+00:00",
-          "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo amber; volatilidad anualizada estimada 5.2%. La señal no confirma una tarifa aérea u hotelera."
-        },
-        {
-          "id": "kuala-lumpur-malaysia-context-1",
-          "headline": "El ringgit se beneficia de flujos regionales, reduciendo parte del arbitraje",
-          "source": "Bank Negara Malaysia",
-          "impact": "medium",
-          "category": "FX / Asia",
-          "published_at": "2026-07-31T10:00:00Z",
-          "url": "https://www.bnm.gov.my/monetary-stability",
-          "summary": "La hotelería conserva valor, pero una moneda más firme eleva el gasto local en USD."
-        }
-      ],
-      "rank": 15
     },
     {
       "id": "marrakech-morocco",
@@ -3054,11 +2834,11 @@
       "seasonality": "Marzo–mayo y septiembre–noviembre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 10.183155,
-      "current_local_per_mxn": 0.512888,
+      "current_local_per_usd": 10.222393,
+      "current_local_per_mxn": 0.514811,
       "historical_average_local_per_usd": 10.0,
-      "fx_advantage_pct": 1.83,
-      "fx_score": 57.3,
+      "fx_advantage_pct": 2.22,
+      "fx_score": 58.9,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
       "volatility_annualized_pct": 4.0,
@@ -3071,85 +2851,85 @@
         },
         {
           "date": "2026-02-01",
-          "local_per_usd": 10.036165,
+          "local_per_usd": 10.039732,
           "modeled": true
         },
         {
           "date": "2026-03-01",
-          "local_per_usd": 10.041849,
+          "local_per_usd": 10.048983,
           "modeled": true
         },
         {
           "date": "2026-04-01",
-          "local_per_usd": 10.034181,
+          "local_per_usd": 10.044882,
           "modeled": true
         },
         {
           "date": "2026-05-01",
-          "local_per_usd": 10.051147,
+          "local_per_usd": 10.065415,
           "modeled": true
         },
         {
           "date": "2026-06-01",
-          "local_per_usd": 10.092253,
+          "local_per_usd": 10.110089,
           "modeled": true
         },
         {
           "date": "2026-07-01",
-          "local_per_usd": 10.119301,
+          "local_per_usd": 10.140703,
           "modeled": true
         },
         {
           "date": "2026-08-01",
-          "local_per_usd": 10.116049,
+          "local_per_usd": 10.141018,
           "modeled": true
         },
         {
           "date": "2026-09-01",
-          "local_per_usd": 10.113585,
+          "local_per_usd": 10.142122,
           "modeled": true
         },
         {
           "date": "2026-10-01",
-          "local_per_usd": 10.141765,
+          "local_per_usd": 10.173869,
           "modeled": true
         },
         {
           "date": "2026-11-01",
-          "local_per_usd": 10.18258,
+          "local_per_usd": 10.218251,
           "modeled": true
         },
         {
           "date": "2026-12-01",
-          "local_per_usd": 10.183155,
+          "local_per_usd": 10.222393,
           "modeled": true
         }
       ],
-      "moderate_daily_mxn": 1872,
-      "luxury_daily_mxn": 6532,
-      "economy_flight_mxn": 22833,
-      "business_flight_mxn": 83389,
-      "moderate_total_7n_mxn": 35937,
-      "business_total_7n_mxn": 129113,
-      "price_score": 87.8,
-      "roi_score": 78.8,
+      "moderate_daily_mxn": 1865,
+      "luxury_daily_mxn": 6507,
+      "economy_flight_mxn": 22835,
+      "business_flight_mxn": 83398,
+      "moderate_total_7n_mxn": 35890,
+      "business_total_7n_mxn": 128947,
+      "price_score": 87.9,
+      "roi_score": 79.2,
       "value_for_money": 7.9,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+RAK+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+RAK+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Marrakech+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+RAK+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+RAK+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Marrakech+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "marrakech-morocco-fx-2026-12-13",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+1.8%)",
+          "id": "marrakech-morocco-fx-2026-12-15",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+2.2%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.510263+00:00",
+          "published_at": "2026-12-15T04:43:42.047551+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 4.0%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -3162,6 +2942,226 @@
           "published_at": "2026-07-30T10:00:00Z",
           "url": "https://www.bkam.ma/en/Monetary-policy",
           "summary": "El riesgo cambiario es menor, pero los hoteles premium mantienen precios internacionales."
+        }
+      ],
+      "rank": 15
+    },
+    {
+      "id": "kuala-lumpur-malaysia",
+      "city": "Kuala Lumpur",
+      "country": "Malasia",
+      "currency": "MYR",
+      "airport": "KUL",
+      "kind": "urban",
+      "tags": [
+        "gastronomía",
+        "compras",
+        "lujo"
+      ],
+      "quality_score": 88,
+      "connectivity_score": 68,
+      "proximity_score": 32,
+      "moderate_daily_usd": 76,
+      "luxury_daily_usd": 245,
+      "economy_flight_usd": 1250,
+      "business_flight_usd": 4500,
+      "route_summary": "MEX–KUL con 1–2 escalas",
+      "why_value": "Hotelería cinco estrellas excepcionalmente competitiva.",
+      "seasonality": "Febrero–agosto, según patrón de lluvias.",
+      "cruise_provider": null,
+      "cruise_route": null,
+      "current_local_per_usd": 4.173667,
+      "current_local_per_mxn": 0.21019,
+      "historical_average_local_per_usd": 4.034814,
+      "fx_advantage_pct": 3.44,
+      "fx_score": 63.8,
+      "traffic_light": "amber",
+      "traffic_label": "Neutral / vigilar",
+      "volatility_annualized_pct": 5.23,
+      "history_status": "live_frankfurter",
+      "fx_trend": [
+        {
+          "date": "2026-01-02",
+          "local_per_usd": 4.054
+        },
+        {
+          "date": "2026-01-13",
+          "local_per_usd": 4.0575
+        },
+        {
+          "date": "2026-01-22",
+          "local_per_usd": 4.04
+        },
+        {
+          "date": "2026-02-02",
+          "local_per_usd": 3.942
+        },
+        {
+          "date": "2026-02-11",
+          "local_per_usd": 3.915
+        },
+        {
+          "date": "2026-02-20",
+          "local_per_usd": 3.903
+        },
+        {
+          "date": "2026-03-03",
+          "local_per_usd": 3.946
+        },
+        {
+          "date": "2026-03-12",
+          "local_per_usd": 3.927
+        },
+        {
+          "date": "2026-03-23",
+          "local_per_usd": 3.9395
+        },
+        {
+          "date": "2026-04-01",
+          "local_per_usd": 4.027
+        },
+        {
+          "date": "2026-04-14",
+          "local_per_usd": 3.951
+        },
+        {
+          "date": "2026-04-23",
+          "local_per_usd": 3.9635
+        },
+        {
+          "date": "2026-05-05",
+          "local_per_usd": 3.9625
+        },
+        {
+          "date": "2026-05-14",
+          "local_per_usd": 3.9315
+        },
+        {
+          "date": "2026-05-25",
+          "local_per_usd": 3.9525
+        },
+        {
+          "date": "2026-06-03",
+          "local_per_usd": 3.9945
+        },
+        {
+          "date": "2026-06-12",
+          "local_per_usd": 4.0575
+        },
+        {
+          "date": "2026-06-23",
+          "local_per_usd": 4.1405
+        },
+        {
+          "date": "2026-07-02",
+          "local_per_usd": 4.08
+        },
+        {
+          "date": "2026-07-13",
+          "local_per_usd": 4.071
+        },
+        {
+          "date": "2026-07-22",
+          "local_per_usd": 4.087
+        },
+        {
+          "date": "2026-07-31",
+          "local_per_usd": 4.0865
+        },
+        {
+          "date": "2026-08-11",
+          "local_per_usd": 4.0925
+        },
+        {
+          "date": "2026-08-20",
+          "local_per_usd": 4.044
+        },
+        {
+          "date": "2026-08-31",
+          "local_per_usd": 4.026
+        },
+        {
+          "date": "2026-09-09",
+          "local_per_usd": 4.07
+        },
+        {
+          "date": "2026-09-18",
+          "local_per_usd": 4.0805
+        },
+        {
+          "date": "2026-09-29",
+          "local_per_usd": 4.081
+        },
+        {
+          "date": "2026-10-08",
+          "local_per_usd": 4.0915
+        },
+        {
+          "date": "2026-10-19",
+          "local_per_usd": 4.0825
+        },
+        {
+          "date": "2026-10-28",
+          "local_per_usd": 4.077
+        },
+        {
+          "date": "2026-11-06",
+          "local_per_usd": 4.059
+        },
+        {
+          "date": "2026-11-17",
+          "local_per_usd": 4.0935
+        },
+        {
+          "date": "2026-11-26",
+          "local_per_usd": 4.1175
+        },
+        {
+          "date": "2026-12-07",
+          "local_per_usd": 4.163
+        },
+        {
+          "date": "2026-12-14",
+          "local_per_usd": 4.174
+        }
+      ],
+      "moderate_daily_mxn": 1459,
+      "luxury_daily_mxn": 4703,
+      "economy_flight_mxn": 24821,
+      "business_flight_mxn": 89355,
+      "moderate_total_7n_mxn": 35034,
+      "business_total_7n_mxn": 122276,
+      "price_score": 88.9,
+      "roi_score": 79.2,
+      "value_for_money": 7.9,
+      "google_travel": {
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+KUL+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+KUL+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Kuala+Lumpur+2027-03-15+through+2027-03-22"
+      },
+      "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
+      "news": [
+        {
+          "id": "kuala-lumpur-malaysia-fx-2026-12-15",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+3.4%)",
+          "source": "Viajes ASC FX Monitor",
+          "impact": "low",
+          "category": "Mercado cambiario",
+          "published_at": "2026-12-15T04:43:42.048439+00:00",
+          "url": "https://open.er-api.com/v6/latest/USD",
+          "summary": "Semáforo amber; volatilidad anualizada estimada 5.2%. La señal no confirma una tarifa aérea u hotelera."
+        },
+        {
+          "id": "kuala-lumpur-malaysia-context-1",
+          "headline": "El ringgit se beneficia de flujos regionales, reduciendo parte del arbitraje",
+          "source": "Bank Negara Malaysia",
+          "impact": "medium",
+          "category": "FX / Asia",
+          "published_at": "2026-07-31T10:00:00Z",
+          "url": "https://www.bnm.gov.my/monetary-stability",
+          "summary": "La hotelería conserva valor, pero una moneda más firme eleva el gasto local en USD."
         }
       ],
       "rank": 16
@@ -3190,187 +3190,187 @@
       "seasonality": "Abril–mayo y septiembre–noviembre.",
       "cruise_provider": "Celebrity / Royal Caribbean",
       "cruise_route": "Yokohama–Busan–Nagasaki",
-      "current_local_per_usd": 161.323582,
-      "current_local_per_mxn": 8.12528,
-      "historical_average_local_per_usd": 158.447568,
-      "fx_advantage_pct": 1.82,
-      "fx_score": 57.3,
+      "current_local_per_usd": 161.759058,
+      "current_local_per_mxn": 8.146365,
+      "historical_average_local_per_usd": 158.480155,
+      "fx_advantage_pct": 2.07,
+      "fx_score": 58.3,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
       "volatility_annualized_pct": 7.47,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 156.06
+          "date": "2026-01-02",
+          "local_per_usd": 156.93
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 157.64
+          "date": "2026-01-13",
+          "local_per_usd": 158.85
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 157.9
+          "date": "2026-01-22",
+          "local_per_usd": 158.79
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 153.31
+          "date": "2026-02-02",
+          "local_per_usd": 155.06
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 156.19
+          "date": "2026-02-11",
+          "local_per_usd": 153.61
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 153.64
+          "date": "2026-02-20",
+          "local_per_usd": 155.21
         },
         {
-          "date": "2026-02-27",
-          "local_per_usd": 155.98
+          "date": "2026-03-03",
+          "local_per_usd": 157.66
         },
         {
-          "date": "2026-03-10",
-          "local_per_usd": 157.78
+          "date": "2026-03-12",
+          "local_per_usd": 158.86
         },
         {
-          "date": "2026-03-19",
-          "local_per_usd": 158.81
+          "date": "2026-03-23",
+          "local_per_usd": 158.55
         },
         {
-          "date": "2026-03-30",
-          "local_per_usd": 159.46
+          "date": "2026-04-01",
+          "local_per_usd": 158.32
         },
         {
-          "date": "2026-04-10",
-          "local_per_usd": 159.19
+          "date": "2026-04-14",
+          "local_per_usd": 158.85
         },
         {
-          "date": "2026-04-21",
-          "local_per_usd": 159.04
+          "date": "2026-04-23",
+          "local_per_usd": 159.48
         },
         {
-          "date": "2026-04-30",
-          "local_per_usd": 156.56
+          "date": "2026-05-05",
+          "local_per_usd": 157.81
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 157.59
+          "date": "2026-05-14",
+          "local_per_usd": 157.95
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 159.14
+          "date": "2026-05-25",
+          "local_per_usd": 158.93
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 159.49
+          "date": "2026-06-03",
+          "local_per_usd": 159.86
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 160.49
+          "date": "2026-06-12",
+          "local_per_usd": 160.2
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 161.23
+          "date": "2026-06-23",
+          "local_per_usd": 161.53
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 162.44
+          "date": "2026-07-02",
+          "local_per_usd": 161.58
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 162.41
+          "date": "2026-07-13",
+          "local_per_usd": 162.14
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 162.38
+          "date": "2026-07-22",
+          "local_per_usd": 163.07
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 163.68
+          "date": "2026-07-31",
+          "local_per_usd": 160.24
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 158.34
+          "date": "2026-08-11",
+          "local_per_usd": 159.2
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 159.7
+          "date": "2026-08-20",
+          "local_per_usd": 158.76
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 159.39
+          "date": "2026-08-31",
+          "local_per_usd": 159.73
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 154.75
+          "date": "2026-09-09",
+          "local_per_usd": 153.27
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 155.05
+          "date": "2026-09-18",
+          "local_per_usd": 157.89
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 157.59
+          "date": "2026-09-29",
+          "local_per_usd": 157.12
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 158.09
+          "date": "2026-10-08",
+          "local_per_usd": 158.28
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 157.98
+          "date": "2026-10-19",
+          "local_per_usd": 158.24
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 157.45
+          "date": "2026-10-28",
+          "local_per_usd": 157.96
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 158.25
+          "date": "2026-11-06",
+          "local_per_usd": 158.33
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 160.0
+          "date": "2026-11-17",
+          "local_per_usd": 159.3
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 159.07
+          "date": "2026-11-26",
+          "local_per_usd": 159.26
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 160.35
+          "date": "2026-12-07",
+          "local_per_usd": 160.43
         },
         {
-          "date": "2026-12-11",
-          "local_per_usd": 161.2
+          "date": "2026-12-14",
+          "local_per_usd": 161.87
         }
       ],
-      "moderate_daily_mxn": 4290,
-      "luxury_daily_mxn": 11115,
-      "economy_flight_mxn": 21840,
-      "business_flight_mxn": 85374,
-      "moderate_total_7n_mxn": 51870,
-      "business_total_7n_mxn": 163179,
-      "price_score": 70.1,
-      "roi_score": 78.4,
-      "value_for_money": 7.8,
+      "moderate_daily_mxn": 4280,
+      "luxury_daily_mxn": 11089,
+      "economy_flight_mxn": 21842,
+      "business_flight_mxn": 85383,
+      "moderate_total_7n_mxn": 51802,
+      "business_total_7n_mxn": 163006,
+      "price_score": 70.2,
+      "roi_score": 78.7,
+      "value_for_money": 7.9,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Jap%C3%B3n+y+Corea+2027-03-13+through+2027-03-20",
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Jap%C3%B3n+y+Corea+2027-03-15+through+2027-03-22",
         "cruise_search": "https://www.google.com/search?q=Celebrity+%2F+Royal+Caribbean+Crucero+Jap%C3%B3n+y+Corea+2026+cruise"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cruise-japan-korea-fx-2026-12-13",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+1.8%)",
+          "id": "cruise-japan-korea-fx-2026-12-15",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+2.1%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.512316+00:00",
+          "published_at": "2026-12-15T04:43:42.050233+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 7.5%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -3411,189 +3411,189 @@
       "seasonality": "Mayo–octubre.",
       "cruise_provider": "Explora Journeys",
       "cruise_route": "Estambul–Atenas–Dubrovnik",
-      "current_local_per_usd": 0.926458,
-      "current_local_per_mxn": 0.046662,
-      "historical_average_local_per_usd": 0.869084,
-      "fx_advantage_pct": 6.6,
-      "fx_score": 76.4,
+      "current_local_per_usd": 0.929898,
+      "current_local_per_mxn": 0.046831,
+      "historical_average_local_per_usd": 0.869401,
+      "fx_advantage_pct": 6.96,
+      "fx_score": 77.8,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
-      "volatility_annualized_pct": 5.55,
+      "volatility_annualized_pct": 5.59,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 0.85056
+          "date": "2026-01-02",
+          "local_per_usd": 0.85317
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 0.85896
+          "date": "2026-01-13",
+          "local_per_usd": 0.85807
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 0.85266
+          "date": "2026-01-22",
+          "local_per_usd": 0.85426
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 0.83556
+          "date": "2026-02-02",
+          "local_per_usd": 0.84459
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 0.84133
+          "date": "2026-02-11",
+          "local_per_usd": 0.84034
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 0.84424
-        },
-        {
-          "date": "2026-02-27",
-          "local_per_usd": 0.8471
-        },
-        {
-          "date": "2026-03-10",
-          "local_per_usd": 0.85903
-        },
-        {
-          "date": "2026-03-19",
-          "local_per_usd": 0.8704
-        },
-        {
-          "date": "2026-03-30",
-          "local_per_usd": 0.87078
-        },
-        {
-          "date": "2026-04-10",
-          "local_per_usd": 0.8539
-        },
-        {
-          "date": "2026-04-21",
+          "date": "2026-02-20",
           "local_per_usd": 0.84983
         },
         {
-          "date": "2026-04-30",
+          "date": "2026-03-03",
+          "local_per_usd": 0.86162
+        },
+        {
+          "date": "2026-03-12",
+          "local_per_usd": 0.86603
+        },
+        {
+          "date": "2026-03-23",
+          "local_per_usd": 0.86237
+        },
+        {
+          "date": "2026-04-01",
+          "local_per_usd": 0.8617
+        },
+        {
+          "date": "2026-04-14",
+          "local_per_usd": 0.84796
+        },
+        {
+          "date": "2026-04-23",
+          "local_per_usd": 0.85514
+        },
+        {
+          "date": "2026-05-05",
+          "local_per_usd": 0.85572
+        },
+        {
+          "date": "2026-05-14",
           "local_per_usd": 0.85455
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 0.85193
+          "date": "2026-05-25",
+          "local_per_usd": 0.85889
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 0.86214
+          "date": "2026-06-03",
+          "local_per_usd": 0.86103
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 0.85866
+          "date": "2026-06-12",
+          "local_per_usd": 0.86453
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 0.86663
+          "date": "2026-06-23",
+          "local_per_usd": 0.87781
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 0.87207
+          "date": "2026-07-02",
+          "local_per_usd": 0.87727
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 0.87765
+          "date": "2026-07-13",
+          "local_per_usd": 0.87535
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 0.87451
+          "date": "2026-07-22",
+          "local_per_usd": 0.87658
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 0.8752
+          "date": "2026-07-31",
+          "local_per_usd": 0.8707
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 0.87873
+          "date": "2026-08-11",
+          "local_per_usd": 0.86655
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 0.86693
+          "date": "2026-08-20",
+          "local_per_usd": 0.85609
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 0.86386
+          "date": "2026-08-31",
+          "local_per_usd": 0.86237
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 0.85874
+          "date": "2026-09-09",
+          "local_per_usd": 0.85822
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 0.86044
+          "date": "2026-09-18",
+          "local_per_usd": 0.8726
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 0.86678
+          "date": "2026-09-29",
+          "local_per_usd": 0.88067
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 0.87696
+          "date": "2026-10-08",
+          "local_per_usd": 0.89397
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 0.88739
+          "date": "2026-10-19",
+          "local_per_usd": 0.89087
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 0.89222
+          "date": "2026-10-28",
+          "local_per_usd": 0.89823
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 0.89381
+          "date": "2026-11-06",
+          "local_per_usd": 0.89566
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 0.88755
+          "date": "2026-11-17",
+          "local_per_usd": 0.91
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 0.90481
+          "date": "2026-11-26",
+          "local_per_usd": 0.91116
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 0.91216
+          "date": "2026-12-07",
+          "local_per_usd": 0.92039
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 0.92362
-        },
-        {
-          "date": "2026-12-11",
-          "local_per_usd": 0.92421
+          "date": "2026-12-14",
+          "local_per_usd": 0.92989
         }
       ],
-      "moderate_daily_mxn": 7264,
-      "luxury_daily_mxn": 17135,
-      "economy_flight_mxn": 20847,
-      "business_flight_mxn": 77433,
-      "moderate_total_7n_mxn": 71695,
-      "business_total_7n_mxn": 197378,
-      "price_score": 48.1,
-      "roi_score": 78.2,
+      "moderate_daily_mxn": 7240,
+      "luxury_daily_mxn": 17080,
+      "economy_flight_mxn": 20849,
+      "business_flight_mxn": 77441,
+      "moderate_total_7n_mxn": 71529,
+      "business_total_7n_mxn": 197001,
+      "price_score": 48.3,
+      "roi_score": 78.5,
       "value_for_money": 7.8,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Explora+I+Mediterr%C3%A1neo+Oriental+2027-03-13+through+2027-03-20",
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Explora+I+Mediterr%C3%A1neo+Oriental+2027-03-15+through+2027-03-22",
         "cruise_search": "https://www.google.com/search?q=Explora+Journeys+Explora+I+Mediterr%C3%A1neo+Oriental+2026+cruise"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cruise-explora-east-med-fx-2026-12-13",
-          "headline": "USD conserva una ventaja estimada de 6.6% frente a la referencia",
+          "id": "cruise-explora-east-med-fx-2026-12-15",
+          "headline": "USD conserva una ventaja estimada de 7.0% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.512538+00:00",
+          "published_at": "2026-12-15T04:43:42.050532+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo green; volatilidad anualizada estimada 5.5%. La señal no confirma una tarifa aérea u hotelera."
+          "summary": "Semáforo green; volatilidad anualizada estimada 5.6%. La señal no confirma una tarifa aérea u hotelera."
         },
         {
           "id": "cruise-explora-east-med-context-1",
@@ -3632,187 +3632,187 @@
       "seasonality": "Noviembre–marzo.",
       "cruise_provider": "Royal Caribbean / Celebrity",
       "cruise_route": "Singapur–Penang–Phuket–Vietnam",
-      "current_local_per_usd": 1.296333,
-      "current_local_per_mxn": 0.065292,
-      "historical_average_local_per_usd": 1.28064,
-      "fx_advantage_pct": 1.23,
-      "fx_score": 54.9,
+      "current_local_per_usd": 1.298935,
+      "current_local_per_mxn": 0.065416,
+      "historical_average_local_per_usd": 1.280588,
+      "fx_advantage_pct": 1.43,
+      "fx_score": 55.7,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
-      "volatility_annualized_pct": 3.4,
+      "volatility_annualized_pct": 3.42,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 1.2839
+          "date": "2026-01-02",
+          "local_per_usd": 1.2863
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 1.2871
+          "date": "2026-01-13",
+          "local_per_usd": 1.2876
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 1.2828
+          "date": "2026-01-22",
+          "local_per_usd": 1.2836
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 1.264
+          "date": "2026-02-02",
+          "local_per_usd": 1.2715
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 1.2676
+          "date": "2026-02-11",
+          "local_per_usd": 1.2628
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 1.2639
+          "date": "2026-02-20",
+          "local_per_usd": 1.2689
         },
         {
-          "date": "2026-02-27",
-          "local_per_usd": 1.2657
+          "date": "2026-03-03",
+          "local_per_usd": 1.278
         },
         {
-          "date": "2026-03-10",
-          "local_per_usd": 1.2722
+          "date": "2026-03-12",
+          "local_per_usd": 1.2753
         },
         {
-          "date": "2026-03-19",
-          "local_per_usd": 1.2833
+          "date": "2026-03-23",
+          "local_per_usd": 1.2755
         },
         {
-          "date": "2026-03-30",
-          "local_per_usd": 1.2898
+          "date": "2026-04-01",
+          "local_per_usd": 1.2818
         },
         {
-          "date": "2026-04-10",
-          "local_per_usd": 1.2739
-        },
-        {
-          "date": "2026-04-21",
-          "local_per_usd": 1.2714
-        },
-        {
-          "date": "2026-04-30",
-          "local_per_usd": 1.2762
-        },
-        {
-          "date": "2026-05-12",
-          "local_per_usd": 1.2725
-        },
-        {
-          "date": "2026-05-21",
-          "local_per_usd": 1.2801
-        },
-        {
-          "date": "2026-06-01",
-          "local_per_usd": 1.2778
-        },
-        {
-          "date": "2026-06-10",
-          "local_per_usd": 1.2883
-        },
-        {
-          "date": "2026-06-19",
-          "local_per_usd": 1.291
-        },
-        {
-          "date": "2026-06-30",
-          "local_per_usd": 1.2949
-        },
-        {
-          "date": "2026-07-09",
-          "local_per_usd": 1.2929
-        },
-        {
-          "date": "2026-07-20",
-          "local_per_usd": 1.2908
-        },
-        {
-          "date": "2026-07-29",
-          "local_per_usd": 1.2926
-        },
-        {
-          "date": "2026-08-07",
-          "local_per_usd": 1.2809
-        },
-        {
-          "date": "2026-08-18",
-          "local_per_usd": 1.2777
-        },
-        {
-          "date": "2026-08-27",
+          "date": "2026-04-14",
           "local_per_usd": 1.2713
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 1.2662
+          "date": "2026-04-23",
+          "local_per_usd": 1.2758
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 1.2733
+          "date": "2026-05-05",
+          "local_per_usd": 1.2772
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 1.2771
+          "date": "2026-05-14",
+          "local_per_usd": 1.2734
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 1.2771
+          "date": "2026-05-25",
+          "local_per_usd": 1.2774
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 1.2829
+          "date": "2026-06-03",
+          "local_per_usd": 1.2821
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 1.2806
+          "date": "2026-06-12",
+          "local_per_usd": 1.2842
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 1.2779
+          "date": "2026-06-23",
+          "local_per_usd": 1.2959
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 1.2881
+          "date": "2026-07-02",
+          "local_per_usd": 1.2945
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 1.2899
+          "date": "2026-07-13",
+          "local_per_usd": 1.2925
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 1.2937
+          "date": "2026-07-22",
+          "local_per_usd": 1.2912
         },
         {
-          "date": "2026-12-11",
-          "local_per_usd": 1.2961
+          "date": "2026-07-31",
+          "local_per_usd": 1.2849
+        },
+        {
+          "date": "2026-08-11",
+          "local_per_usd": 1.2802
+        },
+        {
+          "date": "2026-08-20",
+          "local_per_usd": 1.2722
+        },
+        {
+          "date": "2026-08-31",
+          "local_per_usd": 1.2727
+        },
+        {
+          "date": "2026-09-09",
+          "local_per_usd": 1.2634
+        },
+        {
+          "date": "2026-09-18",
+          "local_per_usd": 1.2784
+        },
+        {
+          "date": "2026-09-29",
+          "local_per_usd": 1.2773
+        },
+        {
+          "date": "2026-10-08",
+          "local_per_usd": 1.282
+        },
+        {
+          "date": "2026-10-19",
+          "local_per_usd": 1.279
+        },
+        {
+          "date": "2026-10-28",
+          "local_per_usd": 1.2821
+        },
+        {
+          "date": "2026-11-06",
+          "local_per_usd": 1.2816
+        },
+        {
+          "date": "2026-11-17",
+          "local_per_usd": 1.2888
+        },
+        {
+          "date": "2026-11-26",
+          "local_per_usd": 1.2905
+        },
+        {
+          "date": "2026-12-07",
+          "local_per_usd": 1.2932
+        },
+        {
+          "date": "2026-12-14",
+          "local_per_usd": 1.2989
         }
       ],
-      "moderate_daily_mxn": 3825,
-      "luxury_daily_mxn": 9415,
-      "economy_flight_mxn": 24818,
-      "business_flight_mxn": 91331,
-      "moderate_total_7n_mxn": 51593,
-      "business_total_7n_mxn": 157236,
+      "moderate_daily_mxn": 3817,
+      "luxury_daily_mxn": 9397,
+      "economy_flight_mxn": 24821,
+      "business_flight_mxn": 91340,
+      "moderate_total_7n_mxn": 51540,
+      "business_total_7n_mxn": 157119,
       "price_score": 70.5,
-      "roi_score": 75.2,
+      "roi_score": 75.4,
       "value_for_money": 7.5,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+SIN+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+SIN+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Sudeste+Asi%C3%A1tico+2027-03-13+through+2027-03-20",
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+SIN+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+SIN+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Sudeste+Asi%C3%A1tico+2027-03-15+through+2027-03-22",
         "cruise_search": "https://www.google.com/search?q=Royal+Caribbean+%2F+Celebrity+Crucero+Sudeste+Asi%C3%A1tico+2026+cruise"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cruise-southeast-asia-fx-2026-12-13",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+1.2%)",
+          "id": "cruise-southeast-asia-fx-2026-12-15",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+1.4%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.511857+00:00",
+          "published_at": "2026-12-15T04:43:42.049622+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 3.4%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -3853,186 +3853,186 @@
       "seasonality": "Abril–mayo y septiembre–noviembre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 1325.551385,
-      "current_local_per_mxn": 66.763185,
-      "historical_average_local_per_usd": 1436.348803,
-      "fx_advantage_pct": -7.71,
+      "current_local_per_usd": 1324.770718,
+      "current_local_per_mxn": 66.71692,
+      "historical_average_local_per_usd": 1435.678372,
+      "fx_advantage_pct": -7.73,
       "fx_score": 19.1,
       "traffic_light": "red",
       "traffic_label": "Moneda local fuerte",
-      "volatility_annualized_pct": 9.27,
+      "volatility_annualized_pct": 9.28,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
-          "date": "2025-12-30",
-          "local_per_usd": 1443.95
+          "date": "2026-01-02",
+          "local_per_usd": 1444.87
         },
         {
-          "date": "2026-01-09",
-          "local_per_usd": 1459.84
+          "date": "2026-01-13",
+          "local_per_usd": 1474.08
         },
         {
-          "date": "2026-01-20",
-          "local_per_usd": 1476.8
+          "date": "2026-01-22",
+          "local_per_usd": 1467.72
         },
         {
-          "date": "2026-01-29",
-          "local_per_usd": 1430.83
+          "date": "2026-02-02",
+          "local_per_usd": 1452.48
         },
         {
-          "date": "2026-02-09",
-          "local_per_usd": 1462.05
+          "date": "2026-02-11",
+          "local_per_usd": 1451.97
         },
         {
-          "date": "2026-02-18",
-          "local_per_usd": 1445.89
+          "date": "2026-02-20",
+          "local_per_usd": 1449.66
         },
         {
-          "date": "2026-02-27",
-          "local_per_usd": 1441.97
+          "date": "2026-03-03",
+          "local_per_usd": 1478.5
         },
         {
-          "date": "2026-03-10",
-          "local_per_usd": 1470.12
+          "date": "2026-03-12",
+          "local_per_usd": 1480.84
         },
         {
-          "date": "2026-03-19",
-          "local_per_usd": 1501.61
+          "date": "2026-03-23",
+          "local_per_usd": 1487.52
         },
         {
-          "date": "2026-03-30",
-          "local_per_usd": 1517.7
+          "date": "2026-04-01",
+          "local_per_usd": 1504.81
         },
         {
-          "date": "2026-04-10",
-          "local_per_usd": 1483.27
+          "date": "2026-04-14",
+          "local_per_usd": 1470.52
         },
         {
-          "date": "2026-04-21",
-          "local_per_usd": 1469.85
+          "date": "2026-04-23",
+          "local_per_usd": 1479.36
         },
         {
-          "date": "2026-04-30",
-          "local_per_usd": 1477.0
+          "date": "2026-05-05",
+          "local_per_usd": 1472.95
         },
         {
-          "date": "2026-05-12",
-          "local_per_usd": 1488.87
+          "date": "2026-05-14",
+          "local_per_usd": 1491.73
         },
         {
-          "date": "2026-05-21",
-          "local_per_usd": 1508.74
+          "date": "2026-05-25",
+          "local_per_usd": 1513.75
         },
         {
-          "date": "2026-06-01",
-          "local_per_usd": 1508.64
+          "date": "2026-06-03",
+          "local_per_usd": 1530.99
         },
         {
-          "date": "2026-06-10",
-          "local_per_usd": 1524.5
+          "date": "2026-06-12",
+          "local_per_usd": 1520.21
         },
         {
-          "date": "2026-06-19",
-          "local_per_usd": 1532.31
+          "date": "2026-06-23",
+          "local_per_usd": 1536.15
         },
         {
-          "date": "2026-06-30",
-          "local_per_usd": 1550.89
+          "date": "2026-07-02",
+          "local_per_usd": 1548.85
         },
         {
-          "date": "2026-07-09",
-          "local_per_usd": 1512.45
+          "date": "2026-07-13",
+          "local_per_usd": 1494.09
         },
         {
-          "date": "2026-07-20",
-          "local_per_usd": 1481.18
+          "date": "2026-07-22",
+          "local_per_usd": 1480.35
         },
         {
-          "date": "2026-07-29",
-          "local_per_usd": 1452.35
+          "date": "2026-07-31",
+          "local_per_usd": 1443.61
         },
         {
-          "date": "2026-08-07",
-          "local_per_usd": 1415.95
+          "date": "2026-08-11",
+          "local_per_usd": 1412.17
         },
         {
-          "date": "2026-08-18",
-          "local_per_usd": 1410.07
+          "date": "2026-08-20",
+          "local_per_usd": 1396.35
         },
         {
-          "date": "2026-08-27",
-          "local_per_usd": 1380.38
+          "date": "2026-08-31",
+          "local_per_usd": 1368.03
         },
         {
-          "date": "2026-09-07",
-          "local_per_usd": 1347.93
+          "date": "2026-09-09",
+          "local_per_usd": 1336.2
         },
         {
-          "date": "2026-09-16",
-          "local_per_usd": 1367.8
+          "date": "2026-09-18",
+          "local_per_usd": 1388.1
         },
         {
-          "date": "2026-09-25",
-          "local_per_usd": 1355.05
+          "date": "2026-09-29",
+          "local_per_usd": 1353.36
         },
         {
-          "date": "2026-10-06",
-          "local_per_usd": 1338.78
+          "date": "2026-10-08",
+          "local_per_usd": 1343.46
         },
         {
-          "date": "2026-10-15",
-          "local_per_usd": 1345.9
+          "date": "2026-10-19",
+          "local_per_usd": 1329.49
         },
         {
-          "date": "2026-10-26",
-          "local_per_usd": 1325.28
+          "date": "2026-10-28",
+          "local_per_usd": 1340.47
         },
         {
-          "date": "2026-11-04",
-          "local_per_usd": 1338.58
+          "date": "2026-11-06",
+          "local_per_usd": 1358.73
         },
         {
-          "date": "2026-11-13",
-          "local_per_usd": 1337.13
+          "date": "2026-11-17",
+          "local_per_usd": 1336.21
         },
         {
-          "date": "2026-11-24",
-          "local_per_usd": 1344.51
+          "date": "2026-11-26",
+          "local_per_usd": 1344.65
         },
         {
-          "date": "2026-12-03",
-          "local_per_usd": 1321.5
+          "date": "2026-12-07",
+          "local_per_usd": 1312.32
         },
         {
-          "date": "2026-12-11",
-          "local_per_usd": 1325.5
+          "date": "2026-12-14",
+          "local_per_usd": 1325.38
         }
       ],
-      "moderate_daily_mxn": 2194,
-      "luxury_daily_mxn": 6992,
-      "economy_flight_mxn": 21840,
-      "business_flight_mxn": 85374,
-      "moderate_total_7n_mxn": 37198,
-      "business_total_7n_mxn": 134318,
+      "moderate_daily_mxn": 2195,
+      "luxury_daily_mxn": 6994,
+      "economy_flight_mxn": 21842,
+      "business_flight_mxn": 85383,
+      "moderate_total_7n_mxn": 37207,
+      "business_total_7n_mxn": 134341,
       "price_score": 86.4,
       "roi_score": 73.2,
       "value_for_money": 7.3,
       "google_travel": {
-        "default_start": "2027-03-13",
-        "default_end": "2027-03-20",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ICN+2027-03-13+through+2027-03-20+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ICN+2027-03-13+through+2027-03-20+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Se%C3%BAl+2027-03-13+through+2027-03-20"
+        "default_start": "2027-03-15",
+        "default_end": "2027-03-22",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ICN+2027-03-15+through+2027-03-22+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ICN+2027-03-15+through+2027-03-22+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Se%C3%BAl+2027-03-15+through+2027-03-22"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "seoul-korea-fx-2026-12-13",
+          "id": "seoul-korea-fx-2026-12-15",
           "headline": "La moneda local cotiza 7.7% más fuerte que la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-13T23:37:13.509930+00:00",
+          "published_at": "2026-12-15T04:43:42.047130+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo red; volatilidad anualizada estimada 9.3%. La señal no confirma una tarifa aérea u hotelera."
         },
