@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T15:06:20.501Z",
+  "generatedAt": "2026-12-16T09:19:51.669Z",
   "status": "learning-active",
   "methodology": {
     "horizonsDays": [
@@ -13,11 +13,11 @@
     "directionalRule": "Buy-zone observations are directional hits when forward return is positive; wait/overvaluation observations are hits when forward return is non-positive. Observe-zone decisions are not scored as binary hits."
   },
   "history": {
-    "snapshots": 85,
+    "snapshots": 86,
     "firstDate": "2026-08-10",
-    "lastDate": "2026-12-15",
-    "calendarSpanDays": 127,
-    "forwardObservations": 2364,
+    "lastDate": "2026-12-16",
+    "calendarSpanDays": 128,
+    "forwardObservations": 2394,
     "measurableHorizons": [
       "1d",
       "5d",
@@ -27,11 +27,11 @@
   "byHorizon": {
     "1d": {
       "all": {
-        "observations": 828,
-        "averageForwardReturnPct": -0.05,
+        "observations": 838,
+        "averageForwardReturnPct": -0.06,
         "medianForwardReturnPct": 0,
-        "directionalObservations": 414,
-        "directionalHitRatePct": 52.7,
+        "directionalObservations": 419,
+        "directionalHitRatePct": 53.2,
         "status": "measurable"
       },
       "buyTerrain": {
@@ -43,11 +43,11 @@
         "status": "insufficient-history"
       },
       "cautionTerrain": {
-        "observations": 414,
-        "averageForwardReturnPct": -0.11,
-        "medianForwardReturnPct": -0.01,
-        "directionalObservations": 414,
-        "directionalHitRatePct": 52.7,
+        "observations": 419,
+        "averageForwardReturnPct": -0.13,
+        "medianForwardReturnPct": -0.02,
+        "directionalObservations": 419,
+        "directionalHitRatePct": 53.2,
         "status": "measurable"
       },
       "contextualSupport": {
@@ -59,21 +59,21 @@
         "status": "measurable"
       },
       "contextualCaution": {
-        "observations": 676,
-        "averageForwardReturnPct": -0.03,
-        "medianForwardReturnPct": 0.01,
-        "directionalObservations": 324,
-        "directionalHitRatePct": 51.2,
+        "observations": 686,
+        "averageForwardReturnPct": -0.05,
+        "medianForwardReturnPct": 0,
+        "directionalObservations": 329,
+        "directionalHitRatePct": 52,
         "status": "measurable"
       }
     },
     "5d": {
       "all": {
-        "observations": 808,
-        "averageForwardReturnPct": 0.15,
-        "medianForwardReturnPct": 0.15,
-        "directionalObservations": 404,
-        "directionalHitRatePct": 48.5,
+        "observations": 818,
+        "averageForwardReturnPct": 0.11,
+        "medianForwardReturnPct": 0.14,
+        "directionalObservations": 409,
+        "directionalHitRatePct": 48.9,
         "status": "measurable"
       },
       "buyTerrain": {
@@ -85,11 +85,11 @@
         "status": "insufficient-history"
       },
       "cautionTerrain": {
-        "observations": 404,
-        "averageForwardReturnPct": 0.02,
-        "medianForwardReturnPct": 0.1,
-        "directionalObservations": 404,
-        "directionalHitRatePct": 48.5,
+        "observations": 409,
+        "averageForwardReturnPct": -0.01,
+        "medianForwardReturnPct": 0.07,
+        "directionalObservations": 409,
+        "directionalHitRatePct": 48.9,
         "status": "measurable"
       },
       "contextualSupport": {
@@ -101,21 +101,21 @@
         "status": "measurable"
       },
       "contextualCaution": {
-        "observations": 656,
-        "averageForwardReturnPct": 0.19,
-        "medianForwardReturnPct": 0.2,
-        "directionalObservations": 314,
-        "directionalHitRatePct": 48.4,
+        "observations": 666,
+        "averageForwardReturnPct": 0.14,
+        "medianForwardReturnPct": 0.15,
+        "directionalObservations": 319,
+        "directionalHitRatePct": 48.9,
         "status": "measurable"
       }
     },
     "20d": {
       "all": {
-        "observations": 728,
-        "averageForwardReturnPct": 0.33,
-        "medianForwardReturnPct": 0.29,
-        "directionalObservations": 364,
-        "directionalHitRatePct": 51.1,
+        "observations": 738,
+        "averageForwardReturnPct": 0.26,
+        "medianForwardReturnPct": 0.24,
+        "directionalObservations": 369,
+        "directionalHitRatePct": 51.2,
         "status": "measurable"
       },
       "buyTerrain": {
@@ -127,11 +127,11 @@
         "status": "insufficient-history"
       },
       "cautionTerrain": {
-        "observations": 364,
-        "averageForwardReturnPct": -0.43,
-        "medianForwardReturnPct": -0.07,
-        "directionalObservations": 364,
-        "directionalHitRatePct": 51.1,
+        "observations": 369,
+        "averageForwardReturnPct": -0.47,
+        "medianForwardReturnPct": -0.08,
+        "directionalObservations": 369,
+        "directionalHitRatePct": 51.2,
         "status": "measurable"
       },
       "contextualSupport": {
@@ -143,11 +143,11 @@
         "status": "measurable"
       },
       "contextualCaution": {
-        "observations": 576,
-        "averageForwardReturnPct": 0.34,
-        "medianForwardReturnPct": 0.46,
-        "directionalObservations": 274,
-        "directionalHitRatePct": 50.7,
+        "observations": 586,
+        "averageForwardReturnPct": 0.26,
+        "medianForwardReturnPct": 0.42,
+        "directionalObservations": 279,
+        "directionalHitRatePct": 50.9,
         "status": "measurable"
       }
     }
@@ -155,155 +155,155 @@
   "byTicker": {
     "AMZN": {
       "1d": {
+        "observations": 84,
+        "averageForwardReturnPct": -0.1,
+        "medianForwardReturnPct": -0.24,
+        "directionalObservations": 84,
+        "directionalHitRatePct": 56,
+        "status": "measurable"
+      },
+      "5d": {
+        "observations": 82,
+        "averageForwardReturnPct": 0.13,
+        "medianForwardReturnPct": 0.28,
+        "directionalObservations": 82,
+        "directionalHitRatePct": 47.6,
+        "status": "measurable"
+      },
+      "20d": {
+        "observations": 74,
+        "averageForwardReturnPct": -0.04,
+        "medianForwardReturnPct": -0.18,
+        "directionalObservations": 74,
+        "directionalHitRatePct": 52.7,
+        "status": "measurable"
+      }
+    },
+    "GE": {
+      "1d": {
+        "observations": 84,
+        "averageForwardReturnPct": -0.11,
+        "medianForwardReturnPct": 0,
+        "directionalObservations": 84,
+        "directionalHitRatePct": 51.2,
+        "status": "measurable"
+      },
+      "5d": {
+        "observations": 82,
+        "averageForwardReturnPct": -0.13,
+        "medianForwardReturnPct": -0.29,
+        "directionalObservations": 82,
+        "directionalHitRatePct": 53.7,
+        "status": "measurable"
+      },
+      "20d": {
+        "observations": 74,
+        "averageForwardReturnPct": -0.45,
+        "medianForwardReturnPct": -2.13,
+        "directionalObservations": 74,
+        "directionalHitRatePct": 59.5,
+        "status": "measurable"
+      }
+    },
+    "COST": {
+      "1d": {
+        "observations": 84,
+        "averageForwardReturnPct": 0.08,
+        "medianForwardReturnPct": 0.02,
+        "directionalObservations": 84,
+        "directionalHitRatePct": 48.8,
+        "status": "measurable"
+      },
+      "5d": {
+        "observations": 82,
+        "averageForwardReturnPct": 0.63,
+        "medianForwardReturnPct": 0.65,
+        "directionalObservations": 82,
+        "directionalHitRatePct": 39,
+        "status": "measurable"
+      },
+      "20d": {
+        "observations": 74,
+        "averageForwardReturnPct": 2.63,
+        "medianForwardReturnPct": 2.8,
+        "directionalObservations": 74,
+        "directionalHitRatePct": 37.8,
+        "status": "measurable"
+      }
+    },
+    "MSFT": {
+      "1d": {
+        "observations": 84,
+        "averageForwardReturnPct": -0.2,
+        "medianForwardReturnPct": -0.06,
+        "directionalObservations": 84,
+        "directionalHitRatePct": 54.8,
+        "status": "measurable"
+      },
+      "5d": {
+        "observations": 82,
+        "averageForwardReturnPct": -0.17,
+        "medianForwardReturnPct": -0.22,
+        "directionalObservations": 82,
+        "directionalHitRatePct": 53.7,
+        "status": "measurable"
+      },
+      "20d": {
+        "observations": 74,
+        "averageForwardReturnPct": -0.96,
+        "medianForwardReturnPct": 0.27,
+        "directionalObservations": 74,
+        "directionalHitRatePct": 43.2,
+        "status": "measurable"
+      }
+    },
+    "GOOGL": {
+      "1d": {
         "observations": 83,
-        "averageForwardReturnPct": -0.08,
-        "medianForwardReturnPct": -0.2,
+        "averageForwardReturnPct": -0.35,
+        "medianForwardReturnPct": -0.13,
         "directionalObservations": 83,
         "directionalHitRatePct": 55.4,
         "status": "measurable"
       },
       "5d": {
         "observations": 81,
-        "averageForwardReturnPct": 0.13,
-        "medianForwardReturnPct": 0.27,
+        "averageForwardReturnPct": -0.52,
+        "medianForwardReturnPct": -0.12,
         "directionalObservations": 81,
-        "directionalHitRatePct": 48.1,
-        "status": "measurable"
-      },
-      "20d": {
-        "observations": 73,
-        "averageForwardReturnPct": -0.08,
-        "medianForwardReturnPct": -0.36,
-        "directionalObservations": 73,
-        "directionalHitRatePct": 53.4,
-        "status": "measurable"
-      }
-    },
-    "GE": {
-      "1d": {
-        "observations": 83,
-        "averageForwardReturnPct": -0.09,
-        "medianForwardReturnPct": 0,
-        "directionalObservations": 83,
         "directionalHitRatePct": 50.6,
         "status": "measurable"
       },
-      "5d": {
-        "observations": 81,
-        "averageForwardReturnPct": -0.11,
-        "medianForwardReturnPct": -0.27,
-        "directionalObservations": 81,
-        "directionalHitRatePct": 53.1,
-        "status": "measurable"
-      },
       "20d": {
         "observations": 73,
-        "averageForwardReturnPct": -0.51,
-        "medianForwardReturnPct": -2.19,
-        "directionalObservations": 73,
-        "directionalHitRatePct": 60.3,
-        "status": "measurable"
-      }
-    },
-    "COST": {
-      "1d": {
-        "observations": 83,
-        "averageForwardReturnPct": 0.1,
-        "medianForwardReturnPct": 0.02,
-        "directionalObservations": 83,
-        "directionalHitRatePct": 48.2,
-        "status": "measurable"
-      },
-      "5d": {
-        "observations": 81,
-        "averageForwardReturnPct": 0.7,
-        "medianForwardReturnPct": 0.69,
-        "directionalObservations": 81,
-        "directionalHitRatePct": 38.3,
-        "status": "measurable"
-      },
-      "20d": {
-        "observations": 73,
-        "averageForwardReturnPct": 2.76,
-        "medianForwardReturnPct": 3.16,
-        "directionalObservations": 73,
-        "directionalHitRatePct": 37,
-        "status": "measurable"
-      }
-    },
-    "MSFT": {
-      "1d": {
-        "observations": 83,
-        "averageForwardReturnPct": -0.17,
-        "medianForwardReturnPct": -0.05,
-        "directionalObservations": 83,
-        "directionalHitRatePct": 54.2,
-        "status": "measurable"
-      },
-      "5d": {
-        "observations": 81,
-        "averageForwardReturnPct": -0.12,
-        "medianForwardReturnPct": -0.17,
-        "directionalObservations": 81,
-        "directionalHitRatePct": 53.1,
-        "status": "measurable"
-      },
-      "20d": {
-        "observations": 73,
-        "averageForwardReturnPct": -0.78,
-        "medianForwardReturnPct": 0.3,
-        "directionalObservations": 73,
-        "directionalHitRatePct": 42.5,
-        "status": "measurable"
-      }
-    },
-    "GOOGL": {
-      "1d": {
-        "observations": 82,
-        "averageForwardReturnPct": -0.33,
-        "medianForwardReturnPct": -0.11,
-        "directionalObservations": 82,
-        "directionalHitRatePct": 54.9,
-        "status": "measurable"
-      },
-      "5d": {
-        "observations": 80,
-        "averageForwardReturnPct": -0.48,
-        "medianForwardReturnPct": -0.03,
-        "directionalObservations": 80,
-        "directionalHitRatePct": 50,
-        "status": "measurable"
-      },
-      "20d": {
-        "observations": 72,
         "averageForwardReturnPct": -3.58,
-        "medianForwardReturnPct": -1.58,
-        "directionalObservations": 72,
-        "directionalHitRatePct": 62.5,
+        "medianForwardReturnPct": -1.61,
+        "directionalObservations": 73,
+        "directionalHitRatePct": 63,
         "status": "measurable"
       }
     },
     "JPM": {
       "1d": {
-        "observations": 83,
-        "averageForwardReturnPct": -0.24,
-        "medianForwardReturnPct": 0,
+        "observations": 84,
+        "averageForwardReturnPct": -0.25,
+        "medianForwardReturnPct": -0.01,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
       },
       "5d": {
-        "observations": 81,
-        "averageForwardReturnPct": -0.72,
-        "medianForwardReturnPct": -0.34,
+        "observations": 82,
+        "averageForwardReturnPct": -0.76,
+        "medianForwardReturnPct": -0.35,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
       },
       "20d": {
-        "observations": 73,
-        "averageForwardReturnPct": -2.38,
-        "medianForwardReturnPct": -1.81,
+        "observations": 74,
+        "averageForwardReturnPct": -2.46,
+        "medianForwardReturnPct": -1.83,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
@@ -311,25 +311,25 @@
     },
     "V": {
       "1d": {
-        "observations": 82,
-        "averageForwardReturnPct": 0.2,
-        "medianForwardReturnPct": 0.15,
+        "observations": 83,
+        "averageForwardReturnPct": 0.18,
+        "medianForwardReturnPct": 0.14,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
       },
       "5d": {
-        "observations": 80,
-        "averageForwardReturnPct": 1.02,
-        "medianForwardReturnPct": 0.75,
+        "observations": 81,
+        "averageForwardReturnPct": 0.97,
+        "medianForwardReturnPct": 0.69,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
       },
       "20d": {
-        "observations": 72,
-        "averageForwardReturnPct": 3.34,
-        "medianForwardReturnPct": 3.02,
+        "observations": 73,
+        "averageForwardReturnPct": 3.27,
+        "medianForwardReturnPct": 3,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
@@ -337,25 +337,25 @@
     },
     "ISRG": {
       "1d": {
-        "observations": 83,
-        "averageForwardReturnPct": 0.06,
+        "observations": 84,
+        "averageForwardReturnPct": 0.05,
         "medianForwardReturnPct": 0.01,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
       },
       "5d": {
-        "observations": 81,
-        "averageForwardReturnPct": 0.64,
-        "medianForwardReturnPct": 0.36,
+        "observations": 82,
+        "averageForwardReturnPct": 0.65,
+        "medianForwardReturnPct": 0.38,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
       },
       "20d": {
-        "observations": 73,
-        "averageForwardReturnPct": 1.75,
-        "medianForwardReturnPct": 2.16,
+        "observations": 74,
+        "averageForwardReturnPct": 1.65,
+        "medianForwardReturnPct": 1.9,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
@@ -363,25 +363,25 @@
     },
     "LLY": {
       "1d": {
-        "observations": 83,
-        "averageForwardReturnPct": 0.14,
+        "observations": 84,
+        "averageForwardReturnPct": 0.13,
         "medianForwardReturnPct": 0.01,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
       },
       "5d": {
-        "observations": 81,
-        "averageForwardReturnPct": 0.65,
-        "medianForwardReturnPct": 0.32,
+        "observations": 82,
+        "averageForwardReturnPct": 0.62,
+        "medianForwardReturnPct": 0.28,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
       },
       "20d": {
-        "observations": 73,
-        "averageForwardReturnPct": 3.06,
-        "medianForwardReturnPct": 2.01,
+        "observations": 74,
+        "averageForwardReturnPct": 2.98,
+        "medianForwardReturnPct": 1.87,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
@@ -389,25 +389,25 @@
     },
     "XOM": {
       "1d": {
-        "observations": 83,
-        "averageForwardReturnPct": -0.06,
-        "medianForwardReturnPct": 0.17,
+        "observations": 84,
+        "averageForwardReturnPct": -0.09,
+        "medianForwardReturnPct": 0.15,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
       },
       "5d": {
-        "observations": 81,
-        "averageForwardReturnPct": -0.18,
-        "medianForwardReturnPct": 0.51,
+        "observations": 82,
+        "averageForwardReturnPct": -0.28,
+        "medianForwardReturnPct": 0.46,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
       },
       "20d": {
-        "observations": 73,
-        "averageForwardReturnPct": -0.31,
-        "medianForwardReturnPct": -1.16,
+        "observations": 74,
+        "averageForwardReturnPct": -0.4,
+        "medianForwardReturnPct": -1.19,
         "directionalObservations": 0,
         "directionalHitRatePct": null,
         "status": "measurable"
@@ -477,326 +477,6 @@
     }
   },
   "recentObservations": [
-    {
-      "ticker": "JPM",
-      "originDate": "2026-12-08",
-      "outcomeDate": "2026-12-10",
-      "elapsedDays": 2,
-      "horizonDays": 1,
-      "originPrice": 311.53,
-      "outcomePrice": 312.69,
-      "forwardReturnPct": 0.37,
-      "zone": "INFORMACIÓN INSUFICIENTE",
-      "decisionScore": 72,
-      "preparationScore": 49,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": null
-    },
-    {
-      "ticker": "JPM",
-      "originDate": "2026-12-08",
-      "outcomeDate": "2026-12-15",
-      "elapsedDays": 7,
-      "horizonDays": 5,
-      "originPrice": 311.53,
-      "outcomePrice": 291.904,
-      "forwardReturnPct": -6.3,
-      "zone": "INFORMACIÓN INSUFICIENTE",
-      "decisionScore": 72,
-      "preparationScore": 49,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": null
-    },
-    {
-      "ticker": "V",
-      "originDate": "2026-12-08",
-      "outcomeDate": "2026-12-10",
-      "elapsedDays": 2,
-      "horizonDays": 1,
-      "originPrice": 437.47,
-      "outcomePrice": 439.72,
-      "forwardReturnPct": 0.51,
-      "zone": "INFORMACIÓN INSUFICIENTE",
-      "decisionScore": 63,
-      "preparationScore": 65,
-      "contextLabel": "Cautela",
-      "contextPoints": -1.5,
-      "directionalHit": null
-    },
-    {
-      "ticker": "V",
-      "originDate": "2026-12-08",
-      "outcomeDate": "2026-12-15",
-      "elapsedDays": 7,
-      "horizonDays": 5,
-      "originPrice": 437.47,
-      "outcomePrice": 423.62,
-      "forwardReturnPct": -3.17,
-      "zone": "INFORMACIÓN INSUFICIENTE",
-      "decisionScore": 63,
-      "preparationScore": 65,
-      "contextLabel": "Cautela",
-      "contextPoints": -1.5,
-      "directionalHit": null
-    },
-    {
-      "ticker": "ISRG",
-      "originDate": "2026-12-08",
-      "outcomeDate": "2026-12-10",
-      "elapsedDays": 2,
-      "horizonDays": 1,
-      "originPrice": 423.17,
-      "outcomePrice": 412.63,
-      "forwardReturnPct": -2.49,
-      "zone": "INFORMACIÓN INSUFICIENTE",
-      "decisionScore": 60,
-      "preparationScore": 48,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": null
-    },
-    {
-      "ticker": "ISRG",
-      "originDate": "2026-12-08",
-      "outcomeDate": "2026-12-15",
-      "elapsedDays": 7,
-      "horizonDays": 5,
-      "originPrice": 423.17,
-      "outcomePrice": 406.395,
-      "forwardReturnPct": -3.96,
-      "zone": "INFORMACIÓN INSUFICIENTE",
-      "decisionScore": 60,
-      "preparationScore": 48,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": null
-    },
-    {
-      "ticker": "LLY",
-      "originDate": "2026-12-08",
-      "outcomeDate": "2026-12-10",
-      "elapsedDays": 2,
-      "horizonDays": 1,
-      "originPrice": 1424.1,
-      "outcomePrice": 1407.69,
-      "forwardReturnPct": -1.15,
-      "zone": "INFORMACIÓN INSUFICIENTE",
-      "decisionScore": 56,
-      "preparationScore": 48,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": null
-    },
-    {
-      "ticker": "LLY",
-      "originDate": "2026-12-08",
-      "outcomeDate": "2026-12-15",
-      "elapsedDays": 7,
-      "horizonDays": 5,
-      "originPrice": 1424.1,
-      "outcomePrice": 1355.88,
-      "forwardReturnPct": -4.79,
-      "zone": "INFORMACIÓN INSUFICIENTE",
-      "decisionScore": 56,
-      "preparationScore": 48,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": null
-    },
-    {
-      "ticker": "XOM",
-      "originDate": "2026-12-08",
-      "outcomeDate": "2026-12-10",
-      "elapsedDays": 2,
-      "horizonDays": 1,
-      "originPrice": 162.74,
-      "outcomePrice": 163.31,
-      "forwardReturnPct": 0.35,
-      "zone": "INFORMACIÓN INSUFICIENTE",
-      "decisionScore": 53,
-      "preparationScore": 0,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": null
-    },
-    {
-      "ticker": "XOM",
-      "originDate": "2026-12-08",
-      "outcomeDate": "2026-12-15",
-      "elapsedDays": 7,
-      "horizonDays": 5,
-      "originPrice": 162.74,
-      "outcomePrice": 149.9,
-      "forwardReturnPct": -7.89,
-      "zone": "INFORMACIÓN INSUFICIENTE",
-      "decisionScore": 53,
-      "preparationScore": 0,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": null
-    },
-    {
-      "ticker": "AMZN",
-      "originDate": "2026-12-10",
-      "outcomeDate": "2026-12-11",
-      "elapsedDays": 1,
-      "horizonDays": 1,
-      "originPrice": 257.55,
-      "outcomePrice": 249.89,
-      "forwardReturnPct": -2.97,
-      "zone": "SOBREVALORACIÓN",
-      "decisionScore": 67,
-      "preparationScore": 90,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": true
-    },
-    {
-      "ticker": "AMZN",
-      "originDate": "2026-12-10",
-      "outcomeDate": "2026-12-15",
-      "elapsedDays": 5,
-      "horizonDays": 5,
-      "originPrice": 257.55,
-      "outcomePrice": 255.36,
-      "forwardReturnPct": -0.85,
-      "zone": "SOBREVALORACIÓN",
-      "decisionScore": 67,
-      "preparationScore": 90,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": true
-    },
-    {
-      "ticker": "GE",
-      "originDate": "2026-12-10",
-      "outcomeDate": "2026-12-11",
-      "elapsedDays": 1,
-      "horizonDays": 1,
-      "originPrice": 346.12,
-      "outcomePrice": 335,
-      "forwardReturnPct": -3.21,
-      "zone": "SOBREVALORACIÓN",
-      "decisionScore": 59,
-      "preparationScore": 73,
-      "contextLabel": "Cautela",
-      "contextPoints": -1.5,
-      "directionalHit": true
-    },
-    {
-      "ticker": "GE",
-      "originDate": "2026-12-10",
-      "outcomeDate": "2026-12-15",
-      "elapsedDays": 5,
-      "horizonDays": 5,
-      "originPrice": 346.12,
-      "outcomePrice": 332.9,
-      "forwardReturnPct": -3.82,
-      "zone": "SOBREVALORACIÓN",
-      "decisionScore": 59,
-      "preparationScore": 73,
-      "contextLabel": "Cautela",
-      "contextPoints": -1.5,
-      "directionalHit": true
-    },
-    {
-      "ticker": "COST",
-      "originDate": "2026-12-10",
-      "outcomeDate": "2026-12-11",
-      "elapsedDays": 1,
-      "horizonDays": 1,
-      "originPrice": 1081.25,
-      "outcomePrice": 1066.32,
-      "forwardReturnPct": -1.38,
-      "zone": "SOBREVALORACIÓN",
-      "decisionScore": 60,
-      "preparationScore": 73,
-      "contextLabel": "Cautela",
-      "contextPoints": -1.5,
-      "directionalHit": true
-    },
-    {
-      "ticker": "COST",
-      "originDate": "2026-12-10",
-      "outcomeDate": "2026-12-15",
-      "elapsedDays": 5,
-      "horizonDays": 5,
-      "originPrice": 1081.25,
-      "outcomePrice": 1031.01,
-      "forwardReturnPct": -4.65,
-      "zone": "SOBREVALORACIÓN",
-      "decisionScore": 60,
-      "preparationScore": 73,
-      "contextLabel": "Cautela",
-      "contextPoints": -1.5,
-      "directionalHit": true
-    },
-    {
-      "ticker": "MSFT",
-      "originDate": "2026-12-10",
-      "outcomeDate": "2026-12-11",
-      "elapsedDays": 1,
-      "horizonDays": 1,
-      "originPrice": 457.89,
-      "outcomePrice": 441.6,
-      "forwardReturnPct": -3.56,
-      "zone": "SOBREVALORACIÓN",
-      "decisionScore": 61,
-      "preparationScore": 90,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": true
-    },
-    {
-      "ticker": "MSFT",
-      "originDate": "2026-12-10",
-      "outcomeDate": "2026-12-15",
-      "elapsedDays": 5,
-      "horizonDays": 5,
-      "originPrice": 457.89,
-      "outcomePrice": 431.45,
-      "forwardReturnPct": -5.77,
-      "zone": "SOBREVALORACIÓN",
-      "decisionScore": 61,
-      "preparationScore": 90,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": true
-    },
-    {
-      "ticker": "GOOGL",
-      "originDate": "2026-12-10",
-      "outcomeDate": "2026-12-11",
-      "elapsedDays": 1,
-      "horizonDays": 1,
-      "originPrice": 282.54,
-      "outcomePrice": 271.98,
-      "forwardReturnPct": -3.74,
-      "zone": "SOBREVALORACIÓN",
-      "decisionScore": 64,
-      "preparationScore": 90,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": true
-    },
-    {
-      "ticker": "GOOGL",
-      "originDate": "2026-12-10",
-      "outcomeDate": "2026-12-15",
-      "elapsedDays": 5,
-      "horizonDays": 5,
-      "originPrice": 282.54,
-      "outcomePrice": 267.615,
-      "forwardReturnPct": -5.28,
-      "zone": "SOBREVALORACIÓN",
-      "decisionScore": 64,
-      "preparationScore": 90,
-      "contextLabel": "Cautela",
-      "contextPoints": -1,
-      "directionalHit": true
-    },
     {
       "ticker": "JPM",
       "originDate": "2026-12-10",
@@ -974,6 +654,22 @@
       "directionalHit": false
     },
     {
+      "ticker": "AMZN",
+      "originDate": "2026-12-11",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 5,
+      "horizonDays": 5,
+      "originPrice": 249.89,
+      "outcomePrice": 250.87,
+      "forwardReturnPct": 0.39,
+      "zone": "SOBREVALORACIÓN",
+      "decisionScore": 67,
+      "preparationScore": 90,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": false
+    },
+    {
       "ticker": "GE",
       "originDate": "2026-12-11",
       "outcomeDate": "2026-12-12",
@@ -990,6 +686,22 @@
       "directionalHit": false
     },
     {
+      "ticker": "GE",
+      "originDate": "2026-12-11",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 5,
+      "horizonDays": 5,
+      "originPrice": 335,
+      "outcomePrice": 329.15,
+      "forwardReturnPct": -1.75,
+      "zone": "SOBREVALORACIÓN",
+      "decisionScore": 58,
+      "preparationScore": 73,
+      "contextLabel": "Cautela",
+      "contextPoints": -1.5,
+      "directionalHit": true
+    },
+    {
       "ticker": "COST",
       "originDate": "2026-12-11",
       "outcomeDate": "2026-12-12",
@@ -998,6 +710,22 @@
       "originPrice": 1066.32,
       "outcomePrice": 1048.88,
       "forwardReturnPct": -1.64,
+      "zone": "SOBREVALORACIÓN",
+      "decisionScore": 60,
+      "preparationScore": 73,
+      "contextLabel": "Cautela",
+      "contextPoints": -1.5,
+      "directionalHit": true
+    },
+    {
+      "ticker": "COST",
+      "originDate": "2026-12-11",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 5,
+      "horizonDays": 5,
+      "originPrice": 1066.32,
+      "outcomePrice": 1011.81,
+      "forwardReturnPct": -5.11,
       "zone": "SOBREVALORACIÓN",
       "decisionScore": 60,
       "preparationScore": 73,
@@ -1022,6 +750,22 @@
       "directionalHit": true
     },
     {
+      "ticker": "MSFT",
+      "originDate": "2026-12-11",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 5,
+      "horizonDays": 5,
+      "originPrice": 441.6,
+      "outcomePrice": 422.28,
+      "forwardReturnPct": -4.38,
+      "zone": "SOBREVALORACIÓN",
+      "decisionScore": 61,
+      "preparationScore": 90,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": true
+    },
+    {
       "ticker": "GOOGL",
       "originDate": "2026-12-11",
       "outcomeDate": "2026-12-12",
@@ -1030,6 +774,22 @@
       "originPrice": 271.98,
       "outcomePrice": 268.85,
       "forwardReturnPct": -1.15,
+      "zone": "SOBREVALORACIÓN",
+      "decisionScore": 63,
+      "preparationScore": 90,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": true
+    },
+    {
+      "ticker": "GOOGL",
+      "originDate": "2026-12-11",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 5,
+      "horizonDays": 5,
+      "originPrice": 271.98,
+      "outcomePrice": 262.57,
+      "forwardReturnPct": -3.46,
       "zone": "SOBREVALORACIÓN",
       "decisionScore": 63,
       "preparationScore": 90,
@@ -1054,6 +814,22 @@
       "directionalHit": null
     },
     {
+      "ticker": "JPM",
+      "originDate": "2026-12-11",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 5,
+      "horizonDays": 5,
+      "originPrice": 303.18,
+      "outcomePrice": 290.41,
+      "forwardReturnPct": -4.21,
+      "zone": "INFORMACIÓN INSUFICIENTE",
+      "decisionScore": 71,
+      "preparationScore": 49,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": null
+    },
+    {
       "ticker": "V",
       "originDate": "2026-12-11",
       "outcomeDate": "2026-12-12",
@@ -1062,6 +838,22 @@
       "originPrice": 430.51,
       "outcomePrice": 429.4,
       "forwardReturnPct": -0.26,
+      "zone": "INFORMACIÓN INSUFICIENTE",
+      "decisionScore": 63,
+      "preparationScore": 65,
+      "contextLabel": "Cautela",
+      "contextPoints": -1.5,
+      "directionalHit": null
+    },
+    {
+      "ticker": "V",
+      "originDate": "2026-12-11",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 5,
+      "horizonDays": 5,
+      "originPrice": 430.51,
+      "outcomePrice": 417.06,
+      "forwardReturnPct": -3.12,
       "zone": "INFORMACIÓN INSUFICIENTE",
       "decisionScore": 63,
       "preparationScore": 65,
@@ -1086,6 +878,22 @@
       "directionalHit": null
     },
     {
+      "ticker": "ISRG",
+      "originDate": "2026-12-11",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 5,
+      "horizonDays": 5,
+      "originPrice": 395.64,
+      "outcomePrice": 401.79,
+      "forwardReturnPct": 1.55,
+      "zone": "INFORMACIÓN INSUFICIENTE",
+      "decisionScore": 58,
+      "preparationScore": 48,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": null
+    },
+    {
       "ticker": "LLY",
       "originDate": "2026-12-11",
       "outcomeDate": "2026-12-12",
@@ -1102,6 +910,22 @@
       "directionalHit": null
     },
     {
+      "ticker": "LLY",
+      "originDate": "2026-12-11",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 5,
+      "horizonDays": 5,
+      "originPrice": 1369.98,
+      "outcomePrice": 1347.48,
+      "forwardReturnPct": -1.64,
+      "zone": "INFORMACIÓN INSUFICIENTE",
+      "decisionScore": 55,
+      "preparationScore": 48,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": null
+    },
+    {
       "ticker": "XOM",
       "originDate": "2026-12-11",
       "outcomeDate": "2026-12-12",
@@ -1110,6 +934,22 @@
       "originPrice": 161.01,
       "outcomePrice": 152.54,
       "forwardReturnPct": -5.26,
+      "zone": "INFORMACIÓN INSUFICIENTE",
+      "decisionScore": 53,
+      "preparationScore": 0,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": null
+    },
+    {
+      "ticker": "XOM",
+      "originDate": "2026-12-11",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 5,
+      "horizonDays": 5,
+      "originPrice": 161.01,
+      "outcomePrice": 146.63,
+      "forwardReturnPct": -8.93,
       "zone": "INFORMACIÓN INSUFICIENTE",
       "decisionScore": 53,
       "preparationScore": 0,
@@ -1270,6 +1110,166 @@
       "originPrice": 152.54,
       "outcomePrice": 149.9,
       "forwardReturnPct": -1.73,
+      "zone": "INFORMACIÓN INSUFICIENTE",
+      "decisionScore": 51,
+      "preparationScore": 0,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": null
+    },
+    {
+      "ticker": "AMZN",
+      "originDate": "2026-12-15",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 1,
+      "horizonDays": 1,
+      "originPrice": 255.36,
+      "outcomePrice": 250.87,
+      "forwardReturnPct": -1.76,
+      "zone": "SOBREVALORACIÓN",
+      "decisionScore": 67,
+      "preparationScore": 90,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": true
+    },
+    {
+      "ticker": "GE",
+      "originDate": "2026-12-15",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 1,
+      "horizonDays": 1,
+      "originPrice": 332.9,
+      "outcomePrice": 329.15,
+      "forwardReturnPct": -1.13,
+      "zone": "SOBREVALORACIÓN",
+      "decisionScore": 58,
+      "preparationScore": 73,
+      "contextLabel": "Cautela",
+      "contextPoints": -1.5,
+      "directionalHit": true
+    },
+    {
+      "ticker": "COST",
+      "originDate": "2026-12-15",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 1,
+      "horizonDays": 1,
+      "originPrice": 1031.01,
+      "outcomePrice": 1011.81,
+      "forwardReturnPct": -1.86,
+      "zone": "SOBREVALORACIÓN",
+      "decisionScore": 59,
+      "preparationScore": 73,
+      "contextLabel": "Cautela",
+      "contextPoints": -1.5,
+      "directionalHit": true
+    },
+    {
+      "ticker": "MSFT",
+      "originDate": "2026-12-15",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 1,
+      "horizonDays": 1,
+      "originPrice": 431.45,
+      "outcomePrice": 422.28,
+      "forwardReturnPct": -2.13,
+      "zone": "SOBREVALORACIÓN",
+      "decisionScore": 59,
+      "preparationScore": 90,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": true
+    },
+    {
+      "ticker": "GOOGL",
+      "originDate": "2026-12-15",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 1,
+      "horizonDays": 1,
+      "originPrice": 267.615,
+      "outcomePrice": 262.57,
+      "forwardReturnPct": -1.89,
+      "zone": "SOBREVALORACIÓN",
+      "decisionScore": 63,
+      "preparationScore": 90,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": true
+    },
+    {
+      "ticker": "JPM",
+      "originDate": "2026-12-15",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 1,
+      "horizonDays": 1,
+      "originPrice": 291.904,
+      "outcomePrice": 290.41,
+      "forwardReturnPct": -0.51,
+      "zone": "INFORMACIÓN INSUFICIENTE",
+      "decisionScore": 71,
+      "preparationScore": 49,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": null
+    },
+    {
+      "ticker": "V",
+      "originDate": "2026-12-15",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 1,
+      "horizonDays": 1,
+      "originPrice": 423.62,
+      "outcomePrice": 417.06,
+      "forwardReturnPct": -1.55,
+      "zone": "INFORMACIÓN INSUFICIENTE",
+      "decisionScore": 62,
+      "preparationScore": 65,
+      "contextLabel": "Cautela",
+      "contextPoints": -1.5,
+      "directionalHit": null
+    },
+    {
+      "ticker": "ISRG",
+      "originDate": "2026-12-15",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 1,
+      "horizonDays": 1,
+      "originPrice": 406.395,
+      "outcomePrice": 401.79,
+      "forwardReturnPct": -1.13,
+      "zone": "INFORMACIÓN INSUFICIENTE",
+      "decisionScore": 59,
+      "preparationScore": 48,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": null
+    },
+    {
+      "ticker": "LLY",
+      "originDate": "2026-12-15",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 1,
+      "horizonDays": 1,
+      "originPrice": 1355.88,
+      "outcomePrice": 1347.48,
+      "forwardReturnPct": -0.62,
+      "zone": "INFORMACIÓN INSUFICIENTE",
+      "decisionScore": 54,
+      "preparationScore": 48,
+      "contextLabel": "Cautela",
+      "contextPoints": -1,
+      "directionalHit": null
+    },
+    {
+      "ticker": "XOM",
+      "originDate": "2026-12-15",
+      "outcomeDate": "2026-12-16",
+      "elapsedDays": 1,
+      "horizonDays": 1,
+      "originPrice": 149.9,
+      "outcomePrice": 146.63,
+      "forwardReturnPct": -2.18,
       "zone": "INFORMACIÓN INSUFICIENTE",
       "decisionScore": 51,
       "preparationScore": 0,
