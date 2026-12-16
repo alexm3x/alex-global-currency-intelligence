@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "timestamp": "2026-12-16T08:50:38.488Z",
+  "timestamp": "2026-12-16T21:24:20.976Z",
   "timezone": "America/Mexico_City",
   "methodology_version": "AGCI-GV-v1.2",
   "status": "greed_valuation_live",
   "market": {
     "greed": 18,
     "greed_label": "Extreme Fear",
-    "valuation": 87,
+    "valuation": 86,
     "valuation_label": "Extreme Valuation",
     "regime": "Bear Market",
     "opportunity": null,
@@ -21,7 +21,7 @@
       "label": "Hold / Analyze",
       "severity": "neutral"
     },
-    "interpretation": "Greed 18/100 (Extreme Fear) y Valuation 87/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Bear Market. Señal de matriz: Hold / Analyze."
+    "interpretation": "Greed 18/100 (Extreme Fear) y Valuation 86/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Bear Market. Señal de matriz: Hold / Analyze."
   },
   "changes": {
     "greed_1d": 3,
@@ -78,12 +78,12 @@
     },
     "credit": {
       "label": "Credit Spreads",
-      "value": 3.85,
+      "value": 3.91,
       "normalized_score": 2,
       "source": "Federal Reserve / FRED — ICE BofA US High Yield OAS",
-      "asOf": "2026-12-14",
-      "freshness": "RECENT",
-      "freshness_score": 90,
+      "asOf": "2026-12-15",
+      "freshness": "DAILY",
+      "freshness_score": 100,
       "confidence": 92,
       "source_quality": 96
     }
@@ -110,7 +110,7 @@
     {
       "name": "Federal Reserve / FRED — ICE BofA High Yield OAS",
       "frequency": "DAILY",
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "status": "connected"
     },
     {
@@ -136,7 +136,7 @@
       "name": "Federal Reserve / FRED DGS10",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "frequency": "DAILY_WITH_MONTHLY_HISTORY",
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "status": "connected"
     }
   ],
@@ -185,10 +185,10 @@
     },
     "earningsYieldSpread": {
       "label": "Trailing Earnings Yield − Treasury 10Y",
-      "value": -0.927,
-      "normalized_score": 74,
+      "value": -0.907,
+      "normalized_score": 73,
       "source": "Robert J. Shiller / ShillerData distribution + Federal Reserve / FRED DGS10",
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "freshness": "MIXED",
       "freshness_score": 88,
       "confidence": 90,
@@ -196,10 +196,10 @@
     },
     "equityRiskPremium": {
       "label": "CAPE Earnings Yield − Treasury 10Y",
-      "value": -2.16,
+      "value": -2.14,
       "normalized_score": 88,
       "source": "Robert J. Shiller / ShillerData distribution + Federal Reserve / FRED DGS10",
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "freshness": "MIXED",
       "freshness_score": 88,
       "confidence": 88,
