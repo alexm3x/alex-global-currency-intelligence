@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "timestamp": "2026-12-22T01:00:07.968Z",
+  "timestamp": "2026-12-22T14:38:07.268Z",
   "timezone": "America/Mexico_City",
   "methodology_version": "AGCI-GV-v1.2",
   "status": "greed_valuation_live",
   "market": {
-    "greed": 50,
+    "greed": 55,
     "greed_label": "Neutral",
     "valuation": 87,
     "valuation_label": "Extreme Valuation",
@@ -21,12 +21,12 @@
       "label": "Hold / Analyze",
       "severity": "neutral"
     },
-    "interpretation": "Greed 50/100 (Neutral) y Valuation 87/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Recovery. Señal de matriz: Hold / Analyze."
+    "interpretation": "Greed 55/100 (Neutral) y Valuation 87/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Recovery. Señal de matriz: Hold / Analyze."
   },
   "changes": {
-    "greed_1d": 26,
-    "greed_7d": 32,
-    "greed_30d": 41,
+    "greed_1d": 31,
+    "greed_7d": 37,
+    "greed_30d": 46,
     "valuation_1d": null,
     "valuation_7d": null,
     "valuation_30d": null
@@ -46,7 +46,7 @@
     "breadth": {
       "label": "Cross-index Breadth Proxy",
       "value": null,
-      "normalized_score": 44,
+      "normalized_score": 56,
       "source": "Federal Reserve / FRED — SP500, DJIA, NASDAQCOM",
       "asOf": "2026-12-18",
       "freshness": "RECENT",
@@ -56,19 +56,19 @@
     },
     "volatility": {
       "label": "VIX / Volatility",
-      "value": 17.39,
-      "normalized_score": 52,
+      "value": 17,
+      "normalized_score": 59,
       "source": "Cboe Global Markets — VIX",
-      "asOf": "2026-12-18",
-      "freshness": "RECENT",
-      "freshness_score": 90,
+      "asOf": "2026-12-21",
+      "freshness": "DAILY",
+      "freshness_score": 100,
       "confidence": 90,
       "source_quality": 95
     },
     "options": {
       "label": "Options Term Structure",
-      "value": 0.8743,
-      "normalized_score": 81,
+      "value": 0.8547,
+      "normalized_score": 86,
       "source": "Cboe Global Markets — VIX / VIX3M",
       "asOf": "2026-12-21",
       "freshness": "DAILY",
@@ -92,7 +92,7 @@
     {
       "name": "Cboe Global Markets — VIX",
       "frequency": "DAILY",
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "status": "connected"
     },
     {
