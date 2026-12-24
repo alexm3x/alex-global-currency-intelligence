@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "timestamp": "2026-12-24T14:25:03.906Z",
+  "timestamp": "2026-12-24T23:15:20.072Z",
   "timezone": "America/Mexico_City",
   "methodology_version": "AGCI-GV-v1.2",
   "status": "greed_valuation_live",
   "market": {
-    "greed": 60,
+    "greed": 61,
     "greed_label": "Greed",
     "valuation": 88,
     "valuation_label": "Extreme Valuation",
@@ -21,12 +21,12 @@
       "label": "Wait / Price discipline",
       "severity": "amber"
     },
-    "interpretation": "Greed 60/100 (Greed) y Valuation 88/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Recovery. Señal de matriz: Wait / Price discipline."
+    "interpretation": "Greed 61/100 (Greed) y Valuation 88/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Recovery. Señal de matriz: Wait / Price discipline."
   },
   "changes": {
-    "greed_1d": 13,
-    "greed_7d": 40,
-    "greed_30d": 45,
+    "greed_1d": 14,
+    "greed_7d": 41,
+    "greed_30d": 46,
     "valuation_1d": null,
     "valuation_7d": null,
     "valuation_30d": null
@@ -46,7 +46,7 @@
     "breadth": {
       "label": "Cross-index Breadth Proxy",
       "value": null,
-      "normalized_score": 56,
+      "normalized_score": 63,
       "source": "Federal Reserve / FRED — SP500, DJIA, NASDAQCOM",
       "asOf": "2026-12-23",
       "freshness": "DAILY",
@@ -67,10 +67,10 @@
     },
     "options": {
       "label": "Options Term Structure",
-      "value": 0.8184,
-      "normalized_score": 95,
+      "value": 0.8381,
+      "normalized_score": 90,
       "source": "Cboe Global Markets — VIX / VIX3M",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "freshness": "DAILY",
       "freshness_score": 100,
       "confidence": 88,
@@ -78,12 +78,12 @@
     },
     "credit": {
       "label": "Credit Spreads",
-      "value": 3.58,
+      "value": 3.55,
       "normalized_score": 6,
       "source": "Federal Reserve / FRED — ICE BofA US High Yield OAS",
-      "asOf": "2026-12-22",
-      "freshness": "RECENT",
-      "freshness_score": 90,
+      "asOf": "2026-12-23",
+      "freshness": "DAILY",
+      "freshness_score": 100,
       "confidence": 92,
       "source_quality": 96
     }
@@ -98,7 +98,7 @@
     {
       "name": "Cboe Global Markets — VIX3M",
       "frequency": "DAILY",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "status": "connected"
     },
     {
@@ -110,7 +110,7 @@
     {
       "name": "Federal Reserve / FRED — ICE BofA High Yield OAS",
       "frequency": "DAILY",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-23",
       "status": "connected"
     },
     {
