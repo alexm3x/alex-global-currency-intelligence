@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "2.0.0",
-    "generated_at": "2026-12-24T23:58:55.494884+00:00",
+    "generated_at": "2026-12-25T15:33:56.439630+00:00",
     "timezone": "UTC",
     "origin_airports": [
       "MEX",
@@ -19,7 +19,7 @@
     "current_fx": "live",
     "current_fx_source": "https://open.er-api.com/v6/latest/USD",
     "fallback_currencies": [],
-    "provider_updated_utc": "Thu, 24 Dec 2026 00:02:31 +0000",
+    "provider_updated_utc": "Fri, 25 Dec 2026 00:02:31 +0000",
     "historical_fx_source": "https://api.frankfurter.dev/v1",
     "history_by_currency": {
       "ARS": "unavailable",
@@ -58,7 +58,7 @@
     "budget_horizon": "One traveler, round trip from Mexico, seven nights"
   },
   "market_snapshot": {
-    "usd_mxn": 19.933218,
+    "usd_mxn": 19.881291,
     "green_destinations": 11,
     "amber_destinations": 8,
     "red_destinations": 1
@@ -88,11 +88,11 @@
       "seasonality": "Abril–mayo y septiembre–octubre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 51.581751,
-      "current_local_per_mxn": 2.587728,
+      "current_local_per_usd": 51.615627,
+      "current_local_per_mxn": 2.596191,
       "historical_average_local_per_usd": 46.742575,
-      "fx_advantage_pct": 10.35,
-      "fx_score": 91.4,
+      "fx_advantage_pct": 10.43,
+      "fx_score": 91.7,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
       "volatility_annualized_pct": 1.42,
@@ -243,31 +243,31 @@
           "local_per_usd": 51.604
         }
       ],
-      "moderate_daily_mxn": 1590,
-      "luxury_daily_mxn": 5148,
-      "economy_flight_mxn": 18937,
-      "business_flight_mxn": 71760,
-      "moderate_total_7n_mxn": 30067,
-      "business_total_7n_mxn": 107796,
-      "price_score": 94.4,
-      "roi_score": 92.5,
-      "value_for_money": 9.2,
+      "moderate_daily_mxn": 1584,
+      "luxury_daily_mxn": 5131,
+      "economy_flight_mxn": 18887,
+      "business_flight_mxn": 71573,
+      "moderate_total_7n_mxn": 29975,
+      "business_total_7n_mxn": 107490,
+      "price_score": 94.5,
+      "roi_score": 92.6,
+      "value_for_money": 9.3,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Estambul+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Estambul+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "istanbul-turkey-fx-2026-12-24",
-          "headline": "USD conserva una ventaja estimada de 10.3% frente a la referencia",
+          "id": "istanbul-turkey-fx-2026-12-25",
+          "headline": "USD conserva una ventaja estimada de 10.4% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "high",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.775591+00:00",
+          "published_at": "2026-12-25T15:34:02.670698+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 1.4%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -308,10 +308,10 @@
       "seasonality": "Marzo–mayo y agosto–noviembre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 1629.2208,
-      "current_local_per_mxn": 81.733958,
+      "current_local_per_usd": 1629.9277,
+      "current_local_per_mxn": 81.982991,
       "historical_average_local_per_usd": 1150.0,
-      "fx_advantage_pct": 41.67,
+      "fx_advantage_pct": 41.73,
       "fx_score": 100.0,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
@@ -320,90 +320,90 @@
       "fx_trend": [
         {
           "date": "2026-01-01",
-          "local_per_usd": 1165.358089,
+          "local_per_usd": 1165.380744,
           "modeled": true
         },
         {
           "date": "2026-02-01",
-          "local_per_usd": 1203.507301,
+          "local_per_usd": 1203.58623,
           "modeled": true
         },
         {
           "date": "2026-03-01",
-          "local_per_usd": 1226.127595,
+          "local_per_usd": 1226.239891,
           "modeled": true
         },
         {
           "date": "2026-04-01",
-          "local_per_usd": 1265.935145,
+          "local_per_usd": 1266.106162,
           "modeled": true
         },
         {
           "date": "2026-05-01",
-          "local_per_usd": 1328.799862,
+          "local_per_usd": 1329.06361,
           "modeled": true
         },
         {
           "date": "2026-06-01",
-          "local_per_usd": 1384.576669,
+          "local_per_usd": 1384.922694,
           "modeled": true
         },
         {
           "date": "2026-07-01",
-          "local_per_usd": 1414.191711,
+          "local_per_usd": 1414.581421,
           "modeled": true
         },
         {
           "date": "2026-08-01",
-          "local_per_usd": 1439.435459,
+          "local_per_usd": 1439.862407,
           "modeled": true
         },
         {
           "date": "2026-09-01",
-          "local_per_usd": 1488.926288,
+          "local_per_usd": 1489.426239,
           "modeled": true
         },
         {
           "date": "2026-10-01",
-          "local_per_usd": 1553.408955,
+          "local_per_usd": 1554.004025,
           "modeled": true
         },
         {
           "date": "2026-11-01",
-          "local_per_usd": 1600.211168,
+          "local_per_usd": 1600.875276,
           "modeled": true
         },
         {
           "date": "2026-12-01",
-          "local_per_usd": 1629.2208,
+          "local_per_usd": 1629.9277,
           "modeled": true
         }
       ],
-      "moderate_daily_mxn": 1069,
-      "luxury_daily_mxn": 3729,
-      "economy_flight_mxn": 16943,
-      "business_flight_mxn": 63786,
-      "moderate_total_7n_mxn": 24426,
-      "business_total_7n_mxn": 89889,
+      "moderate_daily_mxn": 1066,
+      "luxury_daily_mxn": 3717,
+      "economy_flight_mxn": 16899,
+      "business_flight_mxn": 63620,
+      "moderate_total_7n_mxn": 24361,
+      "business_total_7n_mxn": 89639,
       "price_score": 100.0,
       "roi_score": 88.2,
       "value_for_money": 8.8,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Buenos+Aires+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Buenos+Aires+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "buenos-aires-argentina-fx-2026-12-24",
+          "id": "buenos-aires-argentina-fx-2026-12-25",
           "headline": "USD conserva una ventaja estimada de 41.7% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "high",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.775651+00:00",
+          "published_at": "2026-12-25T15:34:02.670766+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 35.0%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -444,11 +444,11 @@
       "seasonality": "Abril–mayo y septiembre–octubre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 22.916645,
-      "current_local_per_mxn": 1.149671,
+      "current_local_per_usd": 22.889124,
+      "current_local_per_mxn": 1.15129,
       "historical_average_local_per_usd": 21.196776,
-      "fx_advantage_pct": 8.11,
-      "fx_score": 82.5,
+      "fx_advantage_pct": 7.98,
+      "fx_score": 81.9,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
       "volatility_annualized_pct": 6.58,
@@ -599,31 +599,31 @@
           "local_per_usd": 22.901
         }
       ],
-      "moderate_daily_mxn": 2120,
-      "luxury_daily_mxn": 6361,
-      "economy_flight_mxn": 19933,
-      "business_flight_mxn": 77740,
-      "moderate_total_7n_mxn": 34773,
-      "business_total_7n_mxn": 122267,
-      "price_score": 89.1,
-      "roi_score": 86.3,
+      "moderate_daily_mxn": 2117,
+      "luxury_daily_mxn": 6352,
+      "economy_flight_mxn": 19881,
+      "business_flight_mxn": 77537,
+      "moderate_total_7n_mxn": 34700,
+      "business_total_7n_mxn": 122001,
+      "price_score": 89.2,
+      "roi_score": 86.2,
       "value_for_money": 8.6,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+PRG+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+PRG+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Praga+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+PRG+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+PRG+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Praga+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "prague-czechia-fx-2026-12-24",
-          "headline": "USD conserva una ventaja estimada de 8.1% frente a la referencia",
+          "id": "prague-czechia-fx-2026-12-25",
+          "headline": "USD conserva una ventaja estimada de 8.0% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.776705+00:00",
+          "published_at": "2026-12-25T15:34:02.672092+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 6.6%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -664,11 +664,11 @@
       "seasonality": "Marzo–mayo y octubre–noviembre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 0.936496,
-      "current_local_per_mxn": 0.046982,
+      "current_local_per_usd": 0.934272,
+      "current_local_per_mxn": 0.046993,
       "historical_average_local_per_usd": 0.871845,
-      "fx_advantage_pct": 7.42,
-      "fx_score": 79.7,
+      "fx_advantage_pct": 7.16,
+      "fx_score": 78.6,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
       "volatility_annualized_pct": 5.52,
@@ -819,31 +819,31 @@
           "local_per_usd": 0.93502
         }
       ],
-      "moderate_daily_mxn": 2450,
-      "luxury_daily_mxn": 7330,
-      "economy_flight_mxn": 18937,
-      "business_flight_mxn": 71760,
-      "moderate_total_7n_mxn": 36087,
-      "business_total_7n_mxn": 123070,
+      "moderate_daily_mxn": 2449,
+      "luxury_daily_mxn": 7328,
+      "economy_flight_mxn": 18887,
+      "business_flight_mxn": 71573,
+      "moderate_total_7n_mxn": 36030,
+      "business_total_7n_mxn": 122869,
       "price_score": 87.7,
-      "roi_score": 86.1,
+      "roi_score": 85.9,
       "value_for_money": 8.6,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+LIS+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+LIS+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Lisboa+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+LIS+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+LIS+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Lisboa+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "lisbon-portugal-fx-2026-12-24",
-          "headline": "USD conserva una ventaja estimada de 7.4% frente a la referencia",
+          "id": "lisbon-portugal-fx-2026-12-25",
+          "headline": "USD conserva una ventaja estimada de 7.2% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.777234+00:00",
+          "published_at": "2026-12-25T15:34:02.672754+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 5.5%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -884,11 +884,11 @@
       "seasonality": "Abril–junio y septiembre–octubre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 0.936496,
-      "current_local_per_mxn": 0.046982,
+      "current_local_per_usd": 0.934272,
+      "current_local_per_mxn": 0.046993,
       "historical_average_local_per_usd": 0.871845,
-      "fx_advantage_pct": 7.42,
-      "fx_score": 79.7,
+      "fx_advantage_pct": 7.16,
+      "fx_score": 78.6,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
       "volatility_annualized_pct": 5.52,
@@ -1040,30 +1040,30 @@
         }
       ],
       "moderate_daily_mxn": 2338,
-      "luxury_daily_mxn": 7144,
-      "economy_flight_mxn": 19933,
-      "business_flight_mxn": 73753,
-      "moderate_total_7n_mxn": 36299,
-      "business_total_7n_mxn": 123761,
-      "price_score": 87.4,
-      "roi_score": 85.9,
+      "luxury_daily_mxn": 7143,
+      "economy_flight_mxn": 19881,
+      "business_flight_mxn": 73561,
+      "moderate_total_7n_mxn": 36247,
+      "business_total_7n_mxn": 123562,
+      "price_score": 87.5,
+      "roi_score": 85.7,
       "value_for_money": 8.6,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Atenas+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Atenas+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "athens-greece-fx-2026-12-24",
-          "headline": "USD conserva una ventaja estimada de 7.4% frente a la referencia",
+          "id": "athens-greece-fx-2026-12-25",
+          "headline": "USD conserva una ventaja estimada de 7.2% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.777400+00:00",
+          "published_at": "2026-12-25T15:34:02.672963+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 5.5%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -1104,10 +1104,10 @@
       "seasonality": "Noviembre–marzo.",
       "cruise_provider": "Celebrity / regional premium",
       "cruise_route": "Buenos Aires–Montevideo–Patagonia",
-      "current_local_per_usd": 1629.2208,
-      "current_local_per_mxn": 81.733958,
+      "current_local_per_usd": 1629.9277,
+      "current_local_per_mxn": 81.982991,
       "historical_average_local_per_usd": 1150.0,
-      "fx_advantage_pct": 41.67,
+      "fx_advantage_pct": 41.73,
       "fx_score": 100.0,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
@@ -1116,91 +1116,91 @@
       "fx_trend": [
         {
           "date": "2026-01-01",
-          "local_per_usd": 1165.358089,
+          "local_per_usd": 1165.380744,
           "modeled": true
         },
         {
           "date": "2026-02-01",
-          "local_per_usd": 1203.507301,
+          "local_per_usd": 1203.58623,
           "modeled": true
         },
         {
           "date": "2026-03-01",
-          "local_per_usd": 1226.127595,
+          "local_per_usd": 1226.239891,
           "modeled": true
         },
         {
           "date": "2026-04-01",
-          "local_per_usd": 1265.935145,
+          "local_per_usd": 1266.106162,
           "modeled": true
         },
         {
           "date": "2026-05-01",
-          "local_per_usd": 1328.799862,
+          "local_per_usd": 1329.06361,
           "modeled": true
         },
         {
           "date": "2026-06-01",
-          "local_per_usd": 1384.576669,
+          "local_per_usd": 1384.922694,
           "modeled": true
         },
         {
           "date": "2026-07-01",
-          "local_per_usd": 1414.191711,
+          "local_per_usd": 1414.581421,
           "modeled": true
         },
         {
           "date": "2026-08-01",
-          "local_per_usd": 1439.435459,
+          "local_per_usd": 1439.862407,
           "modeled": true
         },
         {
           "date": "2026-09-01",
-          "local_per_usd": 1488.926288,
+          "local_per_usd": 1489.426239,
           "modeled": true
         },
         {
           "date": "2026-10-01",
-          "local_per_usd": 1553.408955,
+          "local_per_usd": 1554.004025,
           "modeled": true
         },
         {
           "date": "2026-11-01",
-          "local_per_usd": 1600.211168,
+          "local_per_usd": 1600.875276,
           "modeled": true
         },
         {
           "date": "2026-12-01",
-          "local_per_usd": 1629.2208,
+          "local_per_usd": 1629.9277,
           "modeled": true
         }
       ],
-      "moderate_daily_mxn": 3166,
-      "luxury_daily_mxn": 7879,
-      "economy_flight_mxn": 16943,
-      "business_flight_mxn": 65780,
-      "moderate_total_7n_mxn": 39105,
-      "business_total_7n_mxn": 120933,
-      "price_score": 84.3,
+      "moderate_daily_mxn": 3156,
+      "luxury_daily_mxn": 7855,
+      "economy_flight_mxn": 16899,
+      "business_flight_mxn": 65608,
+      "moderate_total_7n_mxn": 38991,
+      "business_total_7n_mxn": 120593,
+      "price_score": 84.5,
       "roi_score": 85.0,
       "value_for_money": 8.5,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Cono+Sur+y+Patagonia+2027-03-24+through+2027-03-31",
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+EZE+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Cono+Sur+y+Patagonia+2027-03-25+through+2027-04-01",
         "cruise_search": "https://www.google.com/search?q=Celebrity+%2F+regional+premium+Crucero+Cono+Sur+y+Patagonia+2026+cruise"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cruise-south-america-fx-2026-12-24",
+          "id": "cruise-south-america-fx-2026-12-25",
           "headline": "USD conserva una ventaja estimada de 41.7% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "high",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.778158+00:00",
+          "published_at": "2026-12-25T15:34:02.673913+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 35.0%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -1241,11 +1241,11 @@
       "seasonality": "Octubre–abril; septiembre puede ofrecer valor adicional.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 53.897434,
-      "current_local_per_mxn": 2.7039,
+      "current_local_per_usd": 53.884546,
+      "current_local_per_mxn": 2.710314,
       "historical_average_local_per_usd": 49.0,
-      "fx_advantage_pct": 9.99,
-      "fx_score": 87.2,
+      "fx_advantage_pct": 9.97,
+      "fx_score": 87.1,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
       "volatility_annualized_pct": 18.0,
@@ -1253,90 +1253,90 @@
       "fx_trend": [
         {
           "date": "2026-01-01",
-          "local_per_usd": 49.093732,
+          "local_per_usd": 49.093485,
           "modeled": true
         },
         {
           "date": "2026-02-01",
-          "local_per_usd": 49.605777,
+          "local_per_usd": 49.604183,
           "modeled": true
         },
         {
           "date": "2026-03-01",
-          "local_per_usd": 49.867036,
+          "local_per_usd": 49.864755,
           "modeled": true
         },
         {
           "date": "2026-04-01",
-          "local_per_usd": 50.164855,
+          "local_per_usd": 50.16179,
           "modeled": true
         },
         {
           "date": "2026-05-01",
-          "local_per_usd": 50.729475,
+          "local_per_usd": 50.724924,
           "modeled": true
         },
         {
           "date": "2026-06-01",
-          "local_per_usd": 51.374396,
+          "local_per_usd": 51.368148,
           "modeled": true
         },
         {
           "date": "2026-07-01",
-          "local_per_usd": 51.787691,
+          "local_per_usd": 51.780355,
           "modeled": true
         },
         {
           "date": "2026-08-01",
-          "local_per_usd": 52.019227,
+          "local_per_usd": 52.011282,
           "modeled": true
         },
         {
           "date": "2026-09-01",
-          "local_per_usd": 52.402779,
+          "local_per_usd": 52.393824,
           "modeled": true
         },
         {
           "date": "2026-10-01",
-          "local_per_usd": 53.034673,
+          "local_per_usd": 53.024055,
           "modeled": true
         },
         {
           "date": "2026-11-01",
-          "local_per_usd": 53.623329,
+          "local_per_usd": 53.611162,
           "modeled": true
         },
         {
           "date": "2026-12-01",
-          "local_per_usd": 53.897434,
+          "local_per_usd": 53.884546,
           "modeled": true
         }
       ],
-      "moderate_daily_mxn": 1269,
-      "luxury_daily_mxn": 4259,
-      "economy_flight_mxn": 20930,
-      "business_flight_mxn": 79733,
-      "moderate_total_7n_mxn": 29813,
-      "business_total_7n_mxn": 109546,
+      "moderate_daily_mxn": 1266,
+      "luxury_daily_mxn": 4249,
+      "economy_flight_mxn": 20875,
+      "business_flight_mxn": 79525,
+      "moderate_total_7n_mxn": 29737,
+      "business_total_7n_mxn": 109268,
       "price_score": 94.7,
       "roi_score": 84.4,
       "value_for_money": 8.4,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CAI+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CAI+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+El+Cairo+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CAI+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CAI+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+El+Cairo+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cairo-egypt-fx-2026-12-24",
+          "id": "cairo-egypt-fx-2026-12-25",
           "headline": "USD conserva una ventaja estimada de 10.0% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.776138+00:00",
+          "published_at": "2026-12-25T15:34:02.671377+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 18.0%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -1377,11 +1377,11 @@
       "seasonality": "Abril–junio y septiembre–octubre.",
       "cruise_provider": "Royal Caribbean / Celebrity",
       "cruise_route": "Atenas–Santorini–Mykonos–Estambul",
-      "current_local_per_usd": 0.936496,
-      "current_local_per_mxn": 0.046982,
+      "current_local_per_usd": 0.934272,
+      "current_local_per_mxn": 0.046993,
       "historical_average_local_per_usd": 0.871845,
-      "fx_advantage_pct": 7.42,
-      "fx_score": 79.7,
+      "fx_advantage_pct": 7.16,
+      "fx_score": 78.6,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
       "volatility_annualized_pct": 5.52,
@@ -1532,32 +1532,32 @@
           "local_per_usd": 0.93502
         }
       ],
-      "moderate_daily_mxn": 3897,
-      "luxury_daily_mxn": 10021,
-      "economy_flight_mxn": 19933,
-      "business_flight_mxn": 77740,
-      "moderate_total_7n_mxn": 47212,
-      "business_total_7n_mxn": 147887,
-      "price_score": 75.3,
-      "roi_score": 84.3,
+      "moderate_daily_mxn": 3896,
+      "luxury_daily_mxn": 10019,
+      "economy_flight_mxn": 19881,
+      "business_flight_mxn": 77537,
+      "moderate_total_7n_mxn": 47153,
+      "business_total_7n_mxn": 147670,
+      "price_score": 75.4,
+      "roi_score": 84.0,
       "value_for_money": 8.4,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Mediterr%C3%A1neo+Oriental+2027-03-24+through+2027-03-31",
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ATH+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Mediterr%C3%A1neo+Oriental+2027-03-25+through+2027-04-01",
         "cruise_search": "https://www.google.com/search?q=Royal+Caribbean+%2F+Celebrity+Crucero+Mediterr%C3%A1neo+Oriental+2026+cruise"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cruise-eastern-med-fx-2026-12-24",
-          "headline": "USD conserva una ventaja estimada de 7.4% frente a la referencia",
+          "id": "cruise-eastern-med-fx-2026-12-25",
+          "headline": "USD conserva una ventaja estimada de 7.2% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.777766+00:00",
+          "published_at": "2026-12-25T15:34:02.673426+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 5.5%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -1573,226 +1573,6 @@
         }
       ],
       "rank": 8
-    },
-    {
-      "id": "budapest-hungary",
-      "city": "Budapest",
-      "country": "Hungría",
-      "currency": "HUF",
-      "airport": "BUD",
-      "kind": "urban",
-      "tags": [
-        "historia",
-        "termales",
-        "gastronomía"
-      ],
-      "quality_score": 90,
-      "connectivity_score": 78,
-      "proximity_score": 55,
-      "moderate_daily_usd": 96,
-      "luxury_daily_usd": 305,
-      "economy_flight_usd": 1000,
-      "business_flight_usd": 3900,
-      "route_summary": "MEX–BUD con 1 escala",
-      "why_value": "Capital europea con costo inferior a París, Londres o Viena.",
-      "seasonality": "Abril–junio y septiembre–octubre.",
-      "cruise_provider": null,
-      "cruise_route": null,
-      "current_local_per_usd": 343.320446,
-      "current_local_per_mxn": 17.223533,
-      "historical_average_local_per_usd": 321.57556,
-      "fx_advantage_pct": 6.76,
-      "fx_score": 76.3,
-      "traffic_light": "green",
-      "traffic_label": "Oportunidad cambiaria",
-      "volatility_annualized_pct": 12.06,
-      "history_status": "live_frankfurter",
-      "fx_trend": [
-        {
-          "date": "2026-01-13",
-          "local_per_usd": 331.86
-        },
-        {
-          "date": "2026-01-22",
-          "local_per_usd": 326.93
-        },
-        {
-          "date": "2026-02-02",
-          "local_per_usd": 321.96
-        },
-        {
-          "date": "2026-02-11",
-          "local_per_usd": 318.51
-        },
-        {
-          "date": "2026-02-20",
-          "local_per_usd": 322.64
-        },
-        {
-          "date": "2026-03-03",
-          "local_per_usd": 334.22
-        },
-        {
-          "date": "2026-03-12",
-          "local_per_usd": 335.62
-        },
-        {
-          "date": "2026-03-23",
-          "local_per_usd": 334.99
-        },
-        {
-          "date": "2026-04-01",
-          "local_per_usd": 329.08
-        },
-        {
-          "date": "2026-04-14",
-          "local_per_usd": 308.53
-        },
-        {
-          "date": "2026-04-23",
-          "local_per_usd": 312.03
-        },
-        {
-          "date": "2026-05-05",
-          "local_per_usd": 310.48
-        },
-        {
-          "date": "2026-05-14",
-          "local_per_usd": 305.44
-        },
-        {
-          "date": "2026-05-25",
-          "local_per_usd": 306.06
-        },
-        {
-          "date": "2026-06-03",
-          "local_per_usd": 305.54
-        },
-        {
-          "date": "2026-06-12",
-          "local_per_usd": 305.07
-        },
-        {
-          "date": "2026-06-23",
-          "local_per_usd": 311.25
-        },
-        {
-          "date": "2026-07-02",
-          "local_per_usd": 312.29
-        },
-        {
-          "date": "2026-07-13",
-          "local_per_usd": 312.31
-        },
-        {
-          "date": "2026-07-22",
-          "local_per_usd": 318.99
-        },
-        {
-          "date": "2026-07-31",
-          "local_per_usd": 317.15
-        },
-        {
-          "date": "2026-08-11",
-          "local_per_usd": 315.81
-        },
-        {
-          "date": "2026-08-20",
-          "local_per_usd": 312.56
-        },
-        {
-          "date": "2026-08-31",
-          "local_per_usd": 314.2
-        },
-        {
-          "date": "2026-09-09",
-          "local_per_usd": 312.35
-        },
-        {
-          "date": "2026-09-18",
-          "local_per_usd": 317.87
-        },
-        {
-          "date": "2026-09-29",
-          "local_per_usd": 322.66
-        },
-        {
-          "date": "2026-10-08",
-          "local_per_usd": 327.42
-        },
-        {
-          "date": "2026-10-19",
-          "local_per_usd": 323.74
-        },
-        {
-          "date": "2026-10-28",
-          "local_per_usd": 329.54
-        },
-        {
-          "date": "2026-11-06",
-          "local_per_usd": 325.93
-        },
-        {
-          "date": "2026-11-17",
-          "local_per_usd": 332.09
-        },
-        {
-          "date": "2026-11-26",
-          "local_per_usd": 339.16
-        },
-        {
-          "date": "2026-12-07",
-          "local_per_usd": 339.94
-        },
-        {
-          "date": "2026-12-16",
-          "local_per_usd": 343.31
-        },
-        {
-          "date": "2026-12-24",
-          "local_per_usd": 341.82
-        }
-      ],
-      "moderate_daily_mxn": 1792,
-      "luxury_daily_mxn": 5695,
-      "economy_flight_mxn": 19933,
-      "business_flight_mxn": 77740,
-      "moderate_total_7n_mxn": 32477,
-      "business_total_7n_mxn": 117605,
-      "price_score": 91.7,
-      "roi_score": 83.5,
-      "value_for_money": 8.3,
-      "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BUD+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BUD+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Budapest+2027-03-24+through+2027-03-31"
-      },
-      "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
-      "news": [
-        {
-          "id": "budapest-hungary-fx-2026-12-24",
-          "headline": "USD conserva una ventaja estimada de 6.8% frente a la referencia",
-          "source": "Viajes ASC FX Monitor",
-          "impact": "medium",
-          "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.776534+00:00",
-          "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo green; volatilidad anualizada estimada 12.1%. La señal no confirma una tarifa aérea u hotelera."
-        },
-        {
-          "id": "budapest-hungary-context-1",
-          "headline": "El forinto sigue sensible a inflación europea y energía",
-          "source": "Magyar Nemzeti Bank",
-          "impact": "medium",
-          "category": "Tasas / Europa",
-          "published_at": "2026-07-29T10:00:00Z",
-          "url": "https://www.mnb.hu/en/monetary-policy",
-          "summary": "Cambios de tasas o energía pueden alterar rápidamente la ventaja relativa frente al euro."
-        }
-      ],
-      "rank": 9
     },
     {
       "id": "tokyo-japan",
@@ -1818,11 +1598,11 @@
       "seasonality": "Primavera y otoño ofrecen la mejor combinación de clima y experiencia.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 161.81486,
-      "current_local_per_mxn": 8.117849,
+      "current_local_per_usd": 161.934861,
+      "current_local_per_mxn": 8.145088,
       "historical_average_local_per_usd": 158.657336,
-      "fx_advantage_pct": 1.99,
-      "fx_score": 58.0,
+      "fx_advantage_pct": 2.07,
+      "fx_score": 58.3,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
       "volatility_annualized_pct": 7.33,
@@ -1973,31 +1753,31 @@
           "local_per_usd": 161.95
         }
       ],
-      "moderate_daily_mxn": 2638,
-      "luxury_daily_mxn": 8404,
-      "economy_flight_mxn": 21927,
-      "business_flight_mxn": 83720,
-      "moderate_total_7n_mxn": 40393,
-      "business_total_7n_mxn": 142548,
-      "price_score": 82.9,
-      "roi_score": 83.3,
+      "moderate_daily_mxn": 2630,
+      "luxury_daily_mxn": 8376,
+      "economy_flight_mxn": 21869,
+      "business_flight_mxn": 83501,
+      "moderate_total_7n_mxn": 40279,
+      "business_total_7n_mxn": 142133,
+      "price_score": 83.0,
+      "roi_score": 83.4,
       "value_for_money": 8.3,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Tokio+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Tokio+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "tokyo-japan-fx-2026-12-24",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+2.0%)",
+          "id": "tokyo-japan-fx-2026-12-25",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+2.1%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.775374+00:00",
+          "published_at": "2026-12-25T15:34:02.670433+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 7.3%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -2012,227 +1792,227 @@
           "summary": "La intervención puede reducir temporalmente la ventaja del dólar; la brecha de tasas sigue siendo el factor dominante."
         }
       ],
-      "rank": 10
+      "rank": 9
     },
     {
-      "id": "bangkok-thailand",
-      "city": "Bangkok",
-      "country": "Tailandia",
-      "currency": "THB",
-      "airport": "BKK",
+      "id": "budapest-hungary",
+      "city": "Budapest",
+      "country": "Hungría",
+      "currency": "HUF",
+      "airport": "BUD",
       "kind": "urban",
       "tags": [
-        "gastronomía",
-        "bienestar",
-        "compras"
+        "historia",
+        "termales",
+        "gastronomía"
       ],
-      "quality_score": 96,
-      "connectivity_score": 73,
-      "proximity_score": 35,
-      "moderate_daily_usd": 72,
-      "luxury_daily_usd": 255,
-      "economy_flight_usd": 1200,
-      "business_flight_usd": 4500,
-      "route_summary": "MEX–BKK con 1 escala lógica",
-      "why_value": "Lujo accesible, excelente hotelería y amplia conectividad regional.",
-      "seasonality": "Noviembre–febrero; septiembre es más barato pero lluvioso.",
+      "quality_score": 90,
+      "connectivity_score": 78,
+      "proximity_score": 55,
+      "moderate_daily_usd": 96,
+      "luxury_daily_usd": 305,
+      "economy_flight_usd": 1000,
+      "business_flight_usd": 3900,
+      "route_summary": "MEX–BUD con 1 escala",
+      "why_value": "Capital europea con costo inferior a París, Londres o Viena.",
+      "seasonality": "Abril–junio y septiembre–octubre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 34.065076,
-      "current_local_per_mxn": 1.70896,
-      "historical_average_local_per_usd": 32.770444,
-      "fx_advantage_pct": 3.95,
-      "fx_score": 65.8,
-      "traffic_light": "amber",
-      "traffic_label": "Neutral / vigilar",
-      "volatility_annualized_pct": 7.59,
+      "current_local_per_usd": 341.901387,
+      "current_local_per_mxn": 17.197142,
+      "historical_average_local_per_usd": 321.57556,
+      "fx_advantage_pct": 6.32,
+      "fx_score": 74.6,
+      "traffic_light": "green",
+      "traffic_label": "Oportunidad cambiaria",
+      "volatility_annualized_pct": 12.06,
       "history_status": "live_frankfurter",
       "fx_trend": [
         {
           "date": "2026-01-13",
-          "local_per_usd": 31.475
+          "local_per_usd": 331.86
         },
         {
           "date": "2026-01-22",
-          "local_per_usd": 31.33
+          "local_per_usd": 326.93
         },
         {
           "date": "2026-02-02",
-          "local_per_usd": 31.615
+          "local_per_usd": 321.96
         },
         {
           "date": "2026-02-11",
-          "local_per_usd": 31.085
+          "local_per_usd": 318.51
         },
         {
           "date": "2026-02-20",
-          "local_per_usd": 31.205
+          "local_per_usd": 322.64
         },
         {
           "date": "2026-03-03",
-          "local_per_usd": 31.76
+          "local_per_usd": 334.22
         },
         {
           "date": "2026-03-12",
-          "local_per_usd": 31.935
+          "local_per_usd": 335.62
         },
         {
           "date": "2026-03-23",
-          "local_per_usd": 32.255
+          "local_per_usd": 334.99
         },
         {
           "date": "2026-04-01",
-          "local_per_usd": 32.51
+          "local_per_usd": 329.08
         },
         {
           "date": "2026-04-14",
-          "local_per_usd": 32.045
+          "local_per_usd": 308.53
         },
         {
           "date": "2026-04-23",
-          "local_per_usd": 32.355
+          "local_per_usd": 312.03
         },
         {
           "date": "2026-05-05",
-          "local_per_usd": 32.64
+          "local_per_usd": 310.48
         },
         {
           "date": "2026-05-14",
-          "local_per_usd": 32.315
+          "local_per_usd": 305.44
         },
         {
           "date": "2026-05-25",
-          "local_per_usd": 32.48
+          "local_per_usd": 306.06
         },
         {
           "date": "2026-06-03",
-          "local_per_usd": 32.725
+          "local_per_usd": 305.54
         },
         {
           "date": "2026-06-12",
-          "local_per_usd": 32.745
+          "local_per_usd": 305.07
         },
         {
           "date": "2026-06-23",
-          "local_per_usd": 33.2
+          "local_per_usd": 311.25
         },
         {
           "date": "2026-07-02",
-          "local_per_usd": 33.315
+          "local_per_usd": 312.29
         },
         {
           "date": "2026-07-13",
-          "local_per_usd": 33.385
+          "local_per_usd": 312.31
         },
         {
           "date": "2026-07-22",
-          "local_per_usd": 33.81
+          "local_per_usd": 318.99
         },
         {
           "date": "2026-07-31",
-          "local_per_usd": 33.465
+          "local_per_usd": 317.15
         },
         {
           "date": "2026-08-11",
-          "local_per_usd": 33.105
+          "local_per_usd": 315.81
         },
         {
           "date": "2026-08-20",
-          "local_per_usd": 32.915
+          "local_per_usd": 312.56
         },
         {
           "date": "2026-08-31",
-          "local_per_usd": 33.165
+          "local_per_usd": 314.2
         },
         {
           "date": "2026-09-09",
-          "local_per_usd": 32.875
+          "local_per_usd": 312.35
         },
         {
           "date": "2026-09-18",
-          "local_per_usd": 33.355
+          "local_per_usd": 317.87
         },
         {
           "date": "2026-09-29",
-          "local_per_usd": 33.515
+          "local_per_usd": 322.66
         },
         {
           "date": "2026-10-08",
-          "local_per_usd": 33.685
+          "local_per_usd": 327.42
         },
         {
           "date": "2026-10-19",
-          "local_per_usd": 33.555
+          "local_per_usd": 323.74
         },
         {
           "date": "2026-10-28",
-          "local_per_usd": 33.775
+          "local_per_usd": 329.54
         },
         {
           "date": "2026-11-06",
-          "local_per_usd": 33.55
+          "local_per_usd": 325.93
         },
         {
           "date": "2026-11-17",
-          "local_per_usd": 33.84
+          "local_per_usd": 332.09
         },
         {
           "date": "2026-11-26",
-          "local_per_usd": 34.065
+          "local_per_usd": 339.16
         },
         {
           "date": "2026-12-07",
-          "local_per_usd": 33.855
+          "local_per_usd": 339.94
         },
         {
           "date": "2026-12-16",
-          "local_per_usd": 33.99
+          "local_per_usd": 343.31
         },
         {
           "date": "2026-12-24",
-          "local_per_usd": 33.91
+          "local_per_usd": 341.82
         }
       ],
-      "moderate_daily_mxn": 1381,
-      "luxury_daily_mxn": 4890,
-      "economy_flight_mxn": 23920,
-      "business_flight_mxn": 89699,
-      "moderate_total_7n_mxn": 33587,
-      "business_total_7n_mxn": 123929,
-      "price_score": 90.5,
-      "roi_score": 82.6,
+      "moderate_daily_mxn": 1795,
+      "luxury_daily_mxn": 5703,
+      "economy_flight_mxn": 19881,
+      "business_flight_mxn": 77537,
+      "moderate_total_7n_mxn": 32446,
+      "business_total_7n_mxn": 117458,
+      "price_score": 91.7,
+      "roi_score": 83.0,
       "value_for_money": 8.3,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BKK+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BKK+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Bangkok+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BUD+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BUD+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Budapest+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "bangkok-thailand-fx-2026-12-24",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+4.0%)",
+          "id": "budapest-hungary-fx-2026-12-25",
+          "headline": "USD conserva una ventaja estimada de 6.3% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
-          "impact": "low",
+          "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.775922+00:00",
+          "published_at": "2026-12-25T15:34:02.671878+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo amber; volatilidad anualizada estimada 7.6%. La señal no confirma una tarifa aérea u hotelera."
+          "summary": "Semáforo green; volatilidad anualizada estimada 12.1%. La señal no confirma una tarifa aérea u hotelera."
         },
         {
-          "id": "bangkok-thailand-context-1",
-          "headline": "Tailandia revisa exenciones de visa y recuerda prueba de fondos",
-          "source": "Gobierno de Tailandia / TAT",
+          "id": "budapest-hungary-context-1",
+          "headline": "El forinto sigue sensible a inflación europea y energía",
+          "source": "Magyar Nemzeti Bank",
           "impact": "medium",
-          "category": "Regulación de viaje",
-          "published_at": "2026-07-15T00:00:00Z",
-          "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/522327",
-          "summary": "La elegibilidad y duración de estancia pueden cambiar según nacionalidad; conviene verificar antes de emitir boletos."
+          "category": "Tasas / Europa",
+          "published_at": "2026-07-29T10:00:00Z",
+          "url": "https://www.mnb.hu/en/monetary-policy",
+          "summary": "Cambios de tasas o energía pueden alterar rápidamente la ventaja relativa frente al euro."
         }
       ],
-      "rank": 11
+      "rank": 10
     },
     {
       "id": "cape-town-south-africa",
@@ -2258,11 +2038,11 @@
       "seasonality": "Septiembre–abril.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 17.792883,
-      "current_local_per_mxn": 0.892625,
+      "current_local_per_usd": 17.73559,
+      "current_local_per_mxn": 0.892074,
       "historical_average_local_per_usd": 16.523915,
-      "fx_advantage_pct": 7.68,
-      "fx_score": 80.2,
+      "fx_advantage_pct": 7.33,
+      "fx_score": 78.9,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
       "volatility_annualized_pct": 11.36,
@@ -2413,31 +2193,31 @@
           "local_per_usd": 17.7504
         }
       ],
-      "moderate_daily_mxn": 2073,
-      "luxury_daily_mxn": 6757,
-      "economy_flight_mxn": 25913,
-      "business_flight_mxn": 95679,
-      "moderate_total_7n_mxn": 40424,
-      "business_total_7n_mxn": 142978,
+      "moderate_daily_mxn": 2075,
+      "luxury_daily_mxn": 6761,
+      "economy_flight_mxn": 25846,
+      "business_flight_mxn": 95430,
+      "moderate_total_7n_mxn": 40371,
+      "business_total_7n_mxn": 142757,
       "price_score": 82.9,
-      "roi_score": 82.5,
+      "roi_score": 82.2,
       "value_for_money": 8.2,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CPT+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CPT+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Ciudad+del+Cabo+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CPT+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+CPT+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Ciudad+del+Cabo+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cape-town-south-africa-fx-2026-12-24",
-          "headline": "USD conserva una ventaja estimada de 7.7% frente a la referencia",
+          "id": "cape-town-south-africa-fx-2026-12-25",
+          "headline": "USD conserva una ventaja estimada de 7.3% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.776311+00:00",
+          "published_at": "2026-12-25T15:34:02.671603+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 11.4%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -2450,6 +2230,226 @@
           "published_at": "2026-07-31T10:00:00Z",
           "url": "https://www.resbank.co.za/en/home/what-we-do/monetary-policy",
           "summary": "Reservar gastos terrestres en ventanas favorables reduce la volatilidad del presupuesto."
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "id": "bangkok-thailand",
+      "city": "Bangkok",
+      "country": "Tailandia",
+      "currency": "THB",
+      "airport": "BKK",
+      "kind": "urban",
+      "tags": [
+        "gastronomía",
+        "bienestar",
+        "compras"
+      ],
+      "quality_score": 96,
+      "connectivity_score": 73,
+      "proximity_score": 35,
+      "moderate_daily_usd": 72,
+      "luxury_daily_usd": 255,
+      "economy_flight_usd": 1200,
+      "business_flight_usd": 4500,
+      "route_summary": "MEX–BKK con 1 escala lógica",
+      "why_value": "Lujo accesible, excelente hotelería y amplia conectividad regional.",
+      "seasonality": "Noviembre–febrero; septiembre es más barato pero lluvioso.",
+      "cruise_provider": null,
+      "cruise_route": null,
+      "current_local_per_usd": 33.898845,
+      "current_local_per_mxn": 1.705063,
+      "historical_average_local_per_usd": 32.770444,
+      "fx_advantage_pct": 3.44,
+      "fx_score": 63.8,
+      "traffic_light": "amber",
+      "traffic_label": "Neutral / vigilar",
+      "volatility_annualized_pct": 7.59,
+      "history_status": "live_frankfurter",
+      "fx_trend": [
+        {
+          "date": "2026-01-13",
+          "local_per_usd": 31.475
+        },
+        {
+          "date": "2026-01-22",
+          "local_per_usd": 31.33
+        },
+        {
+          "date": "2026-02-02",
+          "local_per_usd": 31.615
+        },
+        {
+          "date": "2026-02-11",
+          "local_per_usd": 31.085
+        },
+        {
+          "date": "2026-02-20",
+          "local_per_usd": 31.205
+        },
+        {
+          "date": "2026-03-03",
+          "local_per_usd": 31.76
+        },
+        {
+          "date": "2026-03-12",
+          "local_per_usd": 31.935
+        },
+        {
+          "date": "2026-03-23",
+          "local_per_usd": 32.255
+        },
+        {
+          "date": "2026-04-01",
+          "local_per_usd": 32.51
+        },
+        {
+          "date": "2026-04-14",
+          "local_per_usd": 32.045
+        },
+        {
+          "date": "2026-04-23",
+          "local_per_usd": 32.355
+        },
+        {
+          "date": "2026-05-05",
+          "local_per_usd": 32.64
+        },
+        {
+          "date": "2026-05-14",
+          "local_per_usd": 32.315
+        },
+        {
+          "date": "2026-05-25",
+          "local_per_usd": 32.48
+        },
+        {
+          "date": "2026-06-03",
+          "local_per_usd": 32.725
+        },
+        {
+          "date": "2026-06-12",
+          "local_per_usd": 32.745
+        },
+        {
+          "date": "2026-06-23",
+          "local_per_usd": 33.2
+        },
+        {
+          "date": "2026-07-02",
+          "local_per_usd": 33.315
+        },
+        {
+          "date": "2026-07-13",
+          "local_per_usd": 33.385
+        },
+        {
+          "date": "2026-07-22",
+          "local_per_usd": 33.81
+        },
+        {
+          "date": "2026-07-31",
+          "local_per_usd": 33.465
+        },
+        {
+          "date": "2026-08-11",
+          "local_per_usd": 33.105
+        },
+        {
+          "date": "2026-08-20",
+          "local_per_usd": 32.915
+        },
+        {
+          "date": "2026-08-31",
+          "local_per_usd": 33.165
+        },
+        {
+          "date": "2026-09-09",
+          "local_per_usd": 32.875
+        },
+        {
+          "date": "2026-09-18",
+          "local_per_usd": 33.355
+        },
+        {
+          "date": "2026-09-29",
+          "local_per_usd": 33.515
+        },
+        {
+          "date": "2026-10-08",
+          "local_per_usd": 33.685
+        },
+        {
+          "date": "2026-10-19",
+          "local_per_usd": 33.555
+        },
+        {
+          "date": "2026-10-28",
+          "local_per_usd": 33.775
+        },
+        {
+          "date": "2026-11-06",
+          "local_per_usd": 33.55
+        },
+        {
+          "date": "2026-11-17",
+          "local_per_usd": 33.84
+        },
+        {
+          "date": "2026-11-26",
+          "local_per_usd": 34.065
+        },
+        {
+          "date": "2026-12-07",
+          "local_per_usd": 33.855
+        },
+        {
+          "date": "2026-12-16",
+          "local_per_usd": 33.99
+        },
+        {
+          "date": "2026-12-24",
+          "local_per_usd": 33.91
+        }
+      ],
+      "moderate_daily_mxn": 1384,
+      "luxury_daily_mxn": 4901,
+      "economy_flight_mxn": 23858,
+      "business_flight_mxn": 89466,
+      "moderate_total_7n_mxn": 33546,
+      "business_total_7n_mxn": 123773,
+      "price_score": 90.5,
+      "roi_score": 82.1,
+      "value_for_money": 8.2,
+      "google_travel": {
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BKK+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+BKK+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Bangkok+2027-03-25+through+2027-04-01"
+      },
+      "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
+      "news": [
+        {
+          "id": "bangkok-thailand-fx-2026-12-25",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+3.4%)",
+          "source": "Viajes ASC FX Monitor",
+          "impact": "low",
+          "category": "Mercado cambiario",
+          "published_at": "2026-12-25T15:34:02.671075+00:00",
+          "url": "https://open.er-api.com/v6/latest/USD",
+          "summary": "Semáforo amber; volatilidad anualizada estimada 7.6%. La señal no confirma una tarifa aérea u hotelera."
+        },
+        {
+          "id": "bangkok-thailand-context-1",
+          "headline": "Tailandia revisa exenciones de visa y recuerda prueba de fondos",
+          "source": "Gobierno de Tailandia / TAT",
+          "impact": "medium",
+          "category": "Regulación de viaje",
+          "published_at": "2026-07-15T00:00:00Z",
+          "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/522327",
+          "summary": "La elegibilidad y duración de estancia pueden cambiar según nacionalidad; conviene verificar antes de emitir boletos."
         }
       ],
       "rank": 12
@@ -2478,11 +2478,11 @@
       "seasonality": "Mayo–septiembre; hombros de temporada para mejor precio.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 18433.156969,
-      "current_local_per_mxn": 924.745667,
+      "current_local_per_usd": 18428.689482,
+      "current_local_per_mxn": 926.936258,
       "historical_average_local_per_usd": 17594.15444,
-      "fx_advantage_pct": 4.77,
-      "fx_score": 69.1,
+      "fx_advantage_pct": 4.74,
+      "fx_score": 69.0,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
       "volatility_annualized_pct": 4.93,
@@ -2633,31 +2633,31 @@
           "local_per_usd": 18429.0
         }
       ],
-      "moderate_daily_mxn": 1750,
-      "luxury_daily_mxn": 6183,
-      "economy_flight_mxn": 25913,
-      "business_flight_mxn": 95679,
-      "moderate_total_7n_mxn": 38163,
-      "business_total_7n_mxn": 138960,
-      "price_score": 85.4,
+      "moderate_daily_mxn": 1746,
+      "luxury_daily_mxn": 6169,
+      "economy_flight_mxn": 25846,
+      "business_flight_mxn": 95430,
+      "moderate_total_7n_mxn": 38068,
+      "business_total_7n_mxn": 138613,
+      "price_score": 85.5,
       "roi_score": 80.5,
       "value_for_money": 8.1,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+DPS+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+DPS+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Bali+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+DPS+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+DPS+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Bali+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "bali-indonesia-fx-2026-12-24",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+4.8%)",
+          "id": "bali-indonesia-fx-2026-12-25",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+4.7%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.777057+00:00",
+          "published_at": "2026-12-25T15:34:02.672534+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 4.9%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -2698,11 +2698,11 @@
       "seasonality": "Marzo–mayo y septiembre–noviembre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 10.310874,
-      "current_local_per_mxn": 0.517271,
+      "current_local_per_usd": 10.287839,
+      "current_local_per_mxn": 0.517463,
       "historical_average_local_per_usd": 10.0,
-      "fx_advantage_pct": 3.11,
-      "fx_score": 62.4,
+      "fx_advantage_pct": 2.88,
+      "fx_score": 61.5,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
       "volatility_annualized_pct": 4.0,
@@ -2715,85 +2715,85 @@
         },
         {
           "date": "2026-02-01",
-          "local_per_usd": 10.047776,
+          "local_per_usd": 10.045682,
           "modeled": true
         },
         {
           "date": "2026-03-01",
-          "local_per_usd": 10.06507,
+          "local_per_usd": 10.060882,
           "modeled": true
         },
         {
           "date": "2026-04-01",
-          "local_per_usd": 10.069013,
+          "local_per_usd": 10.062731,
           "modeled": true
         },
         {
           "date": "2026-05-01",
-          "local_per_usd": 10.09759,
+          "local_per_usd": 10.089213,
           "modeled": true
         },
         {
           "date": "2026-06-01",
-          "local_per_usd": 10.150307,
+          "local_per_usd": 10.139837,
           "modeled": true
         },
         {
           "date": "2026-07-01",
-          "local_per_usd": 10.188965,
+          "local_per_usd": 10.176401,
           "modeled": true
         },
         {
           "date": "2026-08-01",
-          "local_per_usd": 10.197325,
+          "local_per_usd": 10.182666,
           "modeled": true
         },
         {
           "date": "2026-09-01",
-          "local_per_usd": 10.206471,
+          "local_per_usd": 10.189719,
           "modeled": true
         },
         {
           "date": "2026-10-01",
-          "local_per_usd": 10.246263,
+          "local_per_usd": 10.227416,
           "modeled": true
         },
         {
           "date": "2026-11-01",
-          "local_per_usd": 10.298688,
+          "local_per_usd": 10.277748,
           "modeled": true
         },
         {
           "date": "2026-12-01",
-          "local_per_usd": 10.310874,
+          "local_per_usd": 10.287839,
           "modeled": true
         }
       ],
-      "moderate_daily_mxn": 1856,
-      "luxury_daily_mxn": 6476,
-      "economy_flight_mxn": 22923,
-      "business_flight_mxn": 83720,
-      "moderate_total_7n_mxn": 35915,
-      "business_total_7n_mxn": 129052,
+      "moderate_daily_mxn": 1855,
+      "luxury_daily_mxn": 6474,
+      "economy_flight_mxn": 22863,
+      "business_flight_mxn": 83501,
+      "moderate_total_7n_mxn": 35848,
+      "business_total_7n_mxn": 128819,
       "price_score": 87.9,
-      "roi_score": 80.1,
+      "roi_score": 79.9,
       "value_for_money": 8.0,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+RAK+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+RAK+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Marrakech+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+RAK+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+RAK+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Marrakech+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "marrakech-morocco-fx-2026-12-24",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+3.1%)",
+          "id": "marrakech-morocco-fx-2026-12-25",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+2.9%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.776352+00:00",
+          "published_at": "2026-12-25T15:34:02.671656+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 4.0%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -2834,11 +2834,11 @@
       "seasonality": "Octubre–abril; evitar picos de lluvia regional.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 26045.30962,
-      "current_local_per_mxn": 1306.628444,
+      "current_local_per_usd": 25987.812739,
+      "current_local_per_mxn": 1307.149155,
       "historical_average_local_per_usd": 25500.0,
-      "fx_advantage_pct": 2.14,
-      "fx_score": 58.6,
+      "fx_advantage_pct": 1.91,
+      "fx_score": 57.7,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
       "volatility_annualized_pct": 2.5,
@@ -2851,85 +2851,85 @@
         },
         {
           "date": "2026-02-01",
-          "local_per_usd": 25600.553698,
+          "local_per_usd": 25595.326709,
           "modeled": true
         },
         {
           "date": "2026-03-01",
-          "local_per_usd": 25611.702311,
+          "local_per_usd": 25601.248333,
           "modeled": true
         },
         {
           "date": "2026-04-01",
-          "local_per_usd": 25603.240014,
+          "local_per_usd": 25587.559047,
           "modeled": true
         },
         {
           "date": "2026-05-01",
-          "local_per_usd": 25665.818105,
+          "local_per_usd": 25644.910148,
           "modeled": true
         },
         {
           "date": "2026-06-01",
-          "local_per_usd": 25779.123745,
+          "local_per_usd": 25752.988799,
           "modeled": true
         },
         {
           "date": "2026-07-01",
-          "local_per_usd": 25843.608344,
+          "local_per_usd": 25812.246409,
           "modeled": true
         },
         {
           "date": "2026-08-01",
-          "local_per_usd": 25835.981123,
+          "local_per_usd": 25799.392199,
           "modeled": true
         },
         {
           "date": "2026-09-01",
-          "local_per_usd": 25845.589003,
+          "local_per_usd": 25803.773089,
           "modeled": true
         },
         {
           "date": "2026-10-01",
-          "local_per_usd": 25934.857906,
+          "local_per_usd": 25887.815004,
           "modeled": true
         },
         {
           "date": "2026-11-01",
-          "local_per_usd": 26041.784303,
+          "local_per_usd": 25989.514412,
           "modeled": true
         },
         {
           "date": "2026-12-01",
-          "local_per_usd": 26045.30962,
+          "local_per_usd": 25987.812739,
           "modeled": true
         }
       ],
       "moderate_daily_mxn": 1288,
-      "luxury_daily_mxn": 4391,
-      "economy_flight_mxn": 24917,
-      "business_flight_mxn": 91693,
-      "moderate_total_7n_mxn": 33933,
-      "business_total_7n_mxn": 122430,
+      "luxury_daily_mxn": 4389,
+      "economy_flight_mxn": 24852,
+      "business_flight_mxn": 91454,
+      "moderate_total_7n_mxn": 33868,
+      "business_total_7n_mxn": 122177,
       "price_score": 90.1,
-      "roi_score": 79.6,
-      "value_for_money": 8.0,
+      "roi_score": 79.4,
+      "value_for_money": 7.9,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+HAN+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+HAN+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Han%C3%B3i+y+Vietnam+Central+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+HAN+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+HAN+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Han%C3%B3i+y+Vietnam+Central+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "hanoi-vietnam-fx-2026-12-24",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+2.1%)",
+          "id": "hanoi-vietnam-fx-2026-12-25",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+1.9%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.775722+00:00",
+          "published_at": "2026-12-25T15:34:02.670843+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 2.5%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -2970,11 +2970,11 @@
       "seasonality": "Mayo–octubre.",
       "cruise_provider": "Explora Journeys",
       "cruise_route": "Estambul–Atenas–Dubrovnik",
-      "current_local_per_usd": 0.936496,
-      "current_local_per_mxn": 0.046982,
+      "current_local_per_usd": 0.934272,
+      "current_local_per_mxn": 0.046993,
       "historical_average_local_per_usd": 0.871845,
-      "fx_advantage_pct": 7.42,
-      "fx_score": 79.7,
+      "fx_advantage_pct": 7.16,
+      "fx_score": 78.6,
       "traffic_light": "green",
       "traffic_label": "Oportunidad cambiaria",
       "volatility_annualized_pct": 5.52,
@@ -3125,32 +3125,32 @@
           "local_per_usd": 0.93502
         }
       ],
-      "moderate_daily_mxn": 7237,
-      "luxury_daily_mxn": 17073,
-      "economy_flight_mxn": 20930,
-      "business_flight_mxn": 77740,
-      "moderate_total_7n_mxn": 71589,
-      "business_total_7n_mxn": 197251,
-      "price_score": 48.2,
-      "roi_score": 79.0,
+      "moderate_daily_mxn": 7236,
+      "luxury_daily_mxn": 17069,
+      "economy_flight_mxn": 20875,
+      "business_flight_mxn": 77537,
+      "moderate_total_7n_mxn": 71527,
+      "business_total_7n_mxn": 197020,
+      "price_score": 48.3,
+      "roi_score": 78.8,
       "value_for_money": 7.9,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Explora+I+Mediterr%C3%A1neo+Oriental+2027-03-24+through+2027-03-31",
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+IST+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Explora+I+Mediterr%C3%A1neo+Oriental+2027-03-25+through+2027-04-01",
         "cruise_search": "https://www.google.com/search?q=Explora+Journeys+Explora+I+Mediterr%C3%A1neo+Oriental+2026+cruise"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cruise-explora-east-med-fx-2026-12-24",
-          "headline": "USD conserva una ventaja estimada de 7.4% frente a la referencia",
+          "id": "cruise-explora-east-med-fx-2026-12-25",
+          "headline": "USD conserva una ventaja estimada de 7.2% frente a la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.778111+00:00",
+          "published_at": "2026-12-25T15:34:02.673863+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo green; volatilidad anualizada estimada 5.5%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -3166,6 +3166,227 @@
         }
       ],
       "rank": 16
+    },
+    {
+      "id": "cruise-japan-korea",
+      "city": "Crucero Japón y Corea",
+      "country": "Japón–Corea del Sur",
+      "currency": "JPY",
+      "airport": "NRT",
+      "kind": "cruise",
+      "tags": [
+        "crucero",
+        "cultura",
+        "gastronomía"
+      ],
+      "quality_score": 95,
+      "connectivity_score": 88,
+      "proximity_score": 45,
+      "moderate_daily_usd": 220,
+      "luxury_daily_usd": 570,
+      "economy_flight_usd": 1100,
+      "business_flight_usd": 4300,
+      "route_summary": "MEX–NRT/ICN y embarque",
+      "why_value": "Aprovecha yen y won competitivos con transporte marítimo integrado.",
+      "seasonality": "Abril–mayo y septiembre–noviembre.",
+      "cruise_provider": "Celebrity / Royal Caribbean",
+      "cruise_route": "Yokohama–Busan–Nagasaki",
+      "current_local_per_usd": 161.934861,
+      "current_local_per_mxn": 8.145088,
+      "historical_average_local_per_usd": 158.657336,
+      "fx_advantage_pct": 2.07,
+      "fx_score": 58.3,
+      "traffic_light": "amber",
+      "traffic_label": "Neutral / vigilar",
+      "volatility_annualized_pct": 7.33,
+      "history_status": "live_frankfurter",
+      "fx_trend": [
+        {
+          "date": "2026-01-13",
+          "local_per_usd": 158.85
+        },
+        {
+          "date": "2026-01-22",
+          "local_per_usd": 158.79
+        },
+        {
+          "date": "2026-02-02",
+          "local_per_usd": 155.06
+        },
+        {
+          "date": "2026-02-11",
+          "local_per_usd": 153.61
+        },
+        {
+          "date": "2026-02-20",
+          "local_per_usd": 155.21
+        },
+        {
+          "date": "2026-03-03",
+          "local_per_usd": 157.66
+        },
+        {
+          "date": "2026-03-12",
+          "local_per_usd": 158.86
+        },
+        {
+          "date": "2026-03-23",
+          "local_per_usd": 158.55
+        },
+        {
+          "date": "2026-04-01",
+          "local_per_usd": 158.32
+        },
+        {
+          "date": "2026-04-14",
+          "local_per_usd": 158.85
+        },
+        {
+          "date": "2026-04-23",
+          "local_per_usd": 159.48
+        },
+        {
+          "date": "2026-05-05",
+          "local_per_usd": 157.81
+        },
+        {
+          "date": "2026-05-14",
+          "local_per_usd": 157.95
+        },
+        {
+          "date": "2026-05-25",
+          "local_per_usd": 158.93
+        },
+        {
+          "date": "2026-06-03",
+          "local_per_usd": 159.86
+        },
+        {
+          "date": "2026-06-12",
+          "local_per_usd": 160.2
+        },
+        {
+          "date": "2026-06-23",
+          "local_per_usd": 161.53
+        },
+        {
+          "date": "2026-07-02",
+          "local_per_usd": 161.58
+        },
+        {
+          "date": "2026-07-13",
+          "local_per_usd": 162.14
+        },
+        {
+          "date": "2026-07-22",
+          "local_per_usd": 163.07
+        },
+        {
+          "date": "2026-07-31",
+          "local_per_usd": 160.24
+        },
+        {
+          "date": "2026-08-11",
+          "local_per_usd": 159.2
+        },
+        {
+          "date": "2026-08-20",
+          "local_per_usd": 158.76
+        },
+        {
+          "date": "2026-08-31",
+          "local_per_usd": 159.73
+        },
+        {
+          "date": "2026-09-09",
+          "local_per_usd": 153.27
+        },
+        {
+          "date": "2026-09-18",
+          "local_per_usd": 157.89
+        },
+        {
+          "date": "2026-09-29",
+          "local_per_usd": 157.12
+        },
+        {
+          "date": "2026-10-08",
+          "local_per_usd": 158.28
+        },
+        {
+          "date": "2026-10-19",
+          "local_per_usd": 158.24
+        },
+        {
+          "date": "2026-10-28",
+          "local_per_usd": 157.96
+        },
+        {
+          "date": "2026-11-06",
+          "local_per_usd": 158.33
+        },
+        {
+          "date": "2026-11-17",
+          "local_per_usd": 159.3
+        },
+        {
+          "date": "2026-11-26",
+          "local_per_usd": 159.26
+        },
+        {
+          "date": "2026-12-07",
+          "local_per_usd": 160.43
+        },
+        {
+          "date": "2026-12-16",
+          "local_per_usd": 162.01
+        },
+        {
+          "date": "2026-12-24",
+          "local_per_usd": 161.95
+        }
+      ],
+      "moderate_daily_mxn": 4285,
+      "luxury_daily_mxn": 11103,
+      "economy_flight_mxn": 21869,
+      "business_flight_mxn": 85490,
+      "moderate_total_7n_mxn": 51864,
+      "business_total_7n_mxn": 163211,
+      "price_score": 70.2,
+      "roi_score": 78.7,
+      "value_for_money": 7.9,
+      "google_travel": {
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Jap%C3%B3n+y+Corea+2027-03-25+through+2027-04-01",
+        "cruise_search": "https://www.google.com/search?q=Celebrity+%2F+Royal+Caribbean+Crucero+Jap%C3%B3n+y+Corea+2026+cruise"
+      },
+      "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
+      "news": [
+        {
+          "id": "cruise-japan-korea-fx-2026-12-25",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+2.1%)",
+          "source": "Viajes ASC FX Monitor",
+          "impact": "low",
+          "category": "Mercado cambiario",
+          "published_at": "2026-12-25T15:34:02.673643+00:00",
+          "url": "https://open.er-api.com/v6/latest/USD",
+          "summary": "Semáforo amber; volatilidad anualizada estimada 7.3%. La señal no confirma una tarifa aérea u hotelera."
+        },
+        {
+          "id": "cruise-japan-korea-context-1",
+          "headline": "Yen débil y won más firme crean una oportunidad cambiaria mixta",
+          "source": "Reuters / Bank of Korea",
+          "impact": "medium",
+          "category": "Cruceros / FX",
+          "published_at": "2026-08-05T12:00:00Z",
+          "url": "https://www.reuters.com/world/asia-pacific/us-dollar-retain-strength-yen-intervention-no-game-changer-2026-08-05/",
+          "summary": "Japón conserva ventaja, mientras Corea puede encarecerse si el won continúa apreciándose."
+        }
+      ],
+      "rank": 17
     },
     {
       "id": "kuala-lumpur-malaysia",
@@ -3191,11 +3412,11 @@
       "seasonality": "Febrero–agosto, según patrón de lluvias.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 4.169958,
-      "current_local_per_mxn": 0.209196,
+      "current_local_per_usd": 4.158757,
+      "current_local_per_mxn": 0.209179,
       "historical_average_local_per_usd": 4.037537,
-      "fx_advantage_pct": 3.28,
-      "fx_score": 63.1,
+      "fx_advantage_pct": 3.0,
+      "fx_score": 62.0,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
       "volatility_annualized_pct": 5.22,
@@ -3348,29 +3569,29 @@
       ],
       "moderate_daily_mxn": 1467,
       "luxury_daily_mxn": 4729,
-      "economy_flight_mxn": 24917,
-      "business_flight_mxn": 89699,
-      "moderate_total_7n_mxn": 35186,
-      "business_total_7n_mxn": 122802,
-      "price_score": 88.7,
-      "roi_score": 79.0,
+      "economy_flight_mxn": 24852,
+      "business_flight_mxn": 89466,
+      "moderate_total_7n_mxn": 35121,
+      "business_total_7n_mxn": 122569,
+      "price_score": 88.8,
+      "roi_score": 78.7,
       "value_for_money": 7.9,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+KUL+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+KUL+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Kuala+Lumpur+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+KUL+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+KUL+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Kuala+Lumpur+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "kuala-lumpur-malaysia-fx-2026-12-24",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+3.3%)",
+          "id": "kuala-lumpur-malaysia-fx-2026-12-25",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+3.0%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.776890+00:00",
+          "published_at": "2026-12-25T15:34:02.672305+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 5.2%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -3383,227 +3604,6 @@
           "published_at": "2026-07-31T10:00:00Z",
           "url": "https://www.bnm.gov.my/monetary-stability",
           "summary": "La hotelería conserva valor, pero una moneda más firme eleva el gasto local en USD."
-        }
-      ],
-      "rank": 17
-    },
-    {
-      "id": "cruise-japan-korea",
-      "city": "Crucero Japón y Corea",
-      "country": "Japón–Corea del Sur",
-      "currency": "JPY",
-      "airport": "NRT",
-      "kind": "cruise",
-      "tags": [
-        "crucero",
-        "cultura",
-        "gastronomía"
-      ],
-      "quality_score": 95,
-      "connectivity_score": 88,
-      "proximity_score": 45,
-      "moderate_daily_usd": 220,
-      "luxury_daily_usd": 570,
-      "economy_flight_usd": 1100,
-      "business_flight_usd": 4300,
-      "route_summary": "MEX–NRT/ICN y embarque",
-      "why_value": "Aprovecha yen y won competitivos con transporte marítimo integrado.",
-      "seasonality": "Abril–mayo y septiembre–noviembre.",
-      "cruise_provider": "Celebrity / Royal Caribbean",
-      "cruise_route": "Yokohama–Busan–Nagasaki",
-      "current_local_per_usd": 161.81486,
-      "current_local_per_mxn": 8.117849,
-      "historical_average_local_per_usd": 158.657336,
-      "fx_advantage_pct": 1.99,
-      "fx_score": 58.0,
-      "traffic_light": "amber",
-      "traffic_label": "Neutral / vigilar",
-      "volatility_annualized_pct": 7.33,
-      "history_status": "live_frankfurter",
-      "fx_trend": [
-        {
-          "date": "2026-01-13",
-          "local_per_usd": 158.85
-        },
-        {
-          "date": "2026-01-22",
-          "local_per_usd": 158.79
-        },
-        {
-          "date": "2026-02-02",
-          "local_per_usd": 155.06
-        },
-        {
-          "date": "2026-02-11",
-          "local_per_usd": 153.61
-        },
-        {
-          "date": "2026-02-20",
-          "local_per_usd": 155.21
-        },
-        {
-          "date": "2026-03-03",
-          "local_per_usd": 157.66
-        },
-        {
-          "date": "2026-03-12",
-          "local_per_usd": 158.86
-        },
-        {
-          "date": "2026-03-23",
-          "local_per_usd": 158.55
-        },
-        {
-          "date": "2026-04-01",
-          "local_per_usd": 158.32
-        },
-        {
-          "date": "2026-04-14",
-          "local_per_usd": 158.85
-        },
-        {
-          "date": "2026-04-23",
-          "local_per_usd": 159.48
-        },
-        {
-          "date": "2026-05-05",
-          "local_per_usd": 157.81
-        },
-        {
-          "date": "2026-05-14",
-          "local_per_usd": 157.95
-        },
-        {
-          "date": "2026-05-25",
-          "local_per_usd": 158.93
-        },
-        {
-          "date": "2026-06-03",
-          "local_per_usd": 159.86
-        },
-        {
-          "date": "2026-06-12",
-          "local_per_usd": 160.2
-        },
-        {
-          "date": "2026-06-23",
-          "local_per_usd": 161.53
-        },
-        {
-          "date": "2026-07-02",
-          "local_per_usd": 161.58
-        },
-        {
-          "date": "2026-07-13",
-          "local_per_usd": 162.14
-        },
-        {
-          "date": "2026-07-22",
-          "local_per_usd": 163.07
-        },
-        {
-          "date": "2026-07-31",
-          "local_per_usd": 160.24
-        },
-        {
-          "date": "2026-08-11",
-          "local_per_usd": 159.2
-        },
-        {
-          "date": "2026-08-20",
-          "local_per_usd": 158.76
-        },
-        {
-          "date": "2026-08-31",
-          "local_per_usd": 159.73
-        },
-        {
-          "date": "2026-09-09",
-          "local_per_usd": 153.27
-        },
-        {
-          "date": "2026-09-18",
-          "local_per_usd": 157.89
-        },
-        {
-          "date": "2026-09-29",
-          "local_per_usd": 157.12
-        },
-        {
-          "date": "2026-10-08",
-          "local_per_usd": 158.28
-        },
-        {
-          "date": "2026-10-19",
-          "local_per_usd": 158.24
-        },
-        {
-          "date": "2026-10-28",
-          "local_per_usd": 157.96
-        },
-        {
-          "date": "2026-11-06",
-          "local_per_usd": 158.33
-        },
-        {
-          "date": "2026-11-17",
-          "local_per_usd": 159.3
-        },
-        {
-          "date": "2026-11-26",
-          "local_per_usd": 159.26
-        },
-        {
-          "date": "2026-12-07",
-          "local_per_usd": 160.43
-        },
-        {
-          "date": "2026-12-16",
-          "local_per_usd": 162.01
-        },
-        {
-          "date": "2026-12-24",
-          "local_per_usd": 161.95
-        }
-      ],
-      "moderate_daily_mxn": 4300,
-      "luxury_daily_mxn": 11140,
-      "economy_flight_mxn": 21927,
-      "business_flight_mxn": 85713,
-      "moderate_total_7n_mxn": 52027,
-      "business_total_7n_mxn": 163693,
-      "price_score": 70.0,
-      "roi_score": 78.6,
-      "value_for_money": 7.9,
-      "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+NRT+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Jap%C3%B3n+y+Corea+2027-03-24+through+2027-03-31",
-        "cruise_search": "https://www.google.com/search?q=Celebrity+%2F+Royal+Caribbean+Crucero+Jap%C3%B3n+y+Corea+2026+cruise"
-      },
-      "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
-      "news": [
-        {
-          "id": "cruise-japan-korea-fx-2026-12-24",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+2.0%)",
-          "source": "Viajes ASC FX Monitor",
-          "impact": "low",
-          "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.777938+00:00",
-          "url": "https://open.er-api.com/v6/latest/USD",
-          "summary": "Semáforo amber; volatilidad anualizada estimada 7.3%. La señal no confirma una tarifa aérea u hotelera."
-        },
-        {
-          "id": "cruise-japan-korea-context-1",
-          "headline": "Yen débil y won más firme crean una oportunidad cambiaria mixta",
-          "source": "Reuters / Bank of Korea",
-          "impact": "medium",
-          "category": "Cruceros / FX",
-          "published_at": "2026-08-05T12:00:00Z",
-          "url": "https://www.reuters.com/world/asia-pacific/us-dollar-retain-strength-yen-intervention-no-game-changer-2026-08-05/",
-          "summary": "Japón conserva ventaja, mientras Corea puede encarecerse si el won continúa apreciándose."
         }
       ],
       "rank": 18
@@ -3632,11 +3632,11 @@
       "seasonality": "Noviembre–marzo.",
       "cruise_provider": "Royal Caribbean / Celebrity",
       "cruise_route": "Singapur–Penang–Phuket–Vietnam",
-      "current_local_per_usd": 1.301187,
-      "current_local_per_mxn": 0.065277,
+      "current_local_per_usd": 1.299118,
+      "current_local_per_mxn": 0.065344,
       "historical_average_local_per_usd": 1.280928,
-      "fx_advantage_pct": 1.58,
-      "fx_score": 56.3,
+      "fx_advantage_pct": 1.42,
+      "fx_score": 55.7,
       "traffic_light": "amber",
       "traffic_label": "Neutral / vigilar",
       "volatility_annualized_pct": 3.39,
@@ -3787,32 +3787,32 @@
           "local_per_usd": 1.2991
         }
       ],
-      "moderate_daily_mxn": 3826,
-      "luxury_daily_mxn": 9419,
-      "economy_flight_mxn": 24917,
-      "business_flight_mxn": 91693,
-      "moderate_total_7n_mxn": 51699,
-      "business_total_7n_mxn": 157626,
-      "price_score": 70.3,
-      "roi_score": 75.5,
+      "moderate_daily_mxn": 3823,
+      "luxury_daily_mxn": 9409,
+      "economy_flight_mxn": 24852,
+      "business_flight_mxn": 91454,
+      "moderate_total_7n_mxn": 51613,
+      "business_total_7n_mxn": 157317,
+      "price_score": 70.4,
+      "roi_score": 75.4,
       "value_for_money": 7.5,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+SIN+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+SIN+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Sudeste+Asi%C3%A1tico+2027-03-24+through+2027-03-31",
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+SIN+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+SIN+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Crucero+Sudeste+Asi%C3%A1tico+2027-03-25+through+2027-04-01",
         "cruise_search": "https://www.google.com/search?q=Royal+Caribbean+%2F+Celebrity+Crucero+Sudeste+Asi%C3%A1tico+2026+cruise"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "cruise-southeast-asia-fx-2026-12-24",
-          "headline": "El tipo de cambio se mantiene en zona neutral (+1.6%)",
+          "id": "cruise-southeast-asia-fx-2026-12-25",
+          "headline": "El tipo de cambio se mantiene en zona neutral (+1.4%)",
           "source": "Viajes ASC FX Monitor",
           "impact": "low",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.777580+00:00",
+          "published_at": "2026-12-25T15:34:02.673188+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo amber; volatilidad anualizada estimada 3.4%. La señal no confirma una tarifa aérea u hotelera."
         },
@@ -3853,11 +3853,11 @@
       "seasonality": "Abril–mayo y septiembre–noviembre.",
       "cruise_provider": null,
       "cruise_route": null,
-      "current_local_per_usd": 1338.187166,
-      "current_local_per_mxn": 67.133524,
+      "current_local_per_usd": 1334.691173,
+      "current_local_per_mxn": 67.133023,
       "historical_average_local_per_usd": 1431.737645,
-      "fx_advantage_pct": -6.53,
-      "fx_score": 23.9,
+      "fx_advantage_pct": -6.78,
+      "fx_score": 22.9,
       "traffic_light": "red",
       "traffic_label": "Moneda local fuerte",
       "volatility_annualized_pct": 9.37,
@@ -4010,29 +4010,29 @@
       ],
       "moderate_daily_mxn": 2175,
       "luxury_daily_mxn": 6931,
-      "economy_flight_mxn": 21927,
-      "business_flight_mxn": 85713,
-      "moderate_total_7n_mxn": 37152,
-      "business_total_7n_mxn": 134230,
-      "price_score": 86.5,
-      "roi_score": 74.4,
+      "economy_flight_mxn": 21869,
+      "business_flight_mxn": 85490,
+      "moderate_total_7n_mxn": 37094,
+      "business_total_7n_mxn": 134007,
+      "price_score": 86.6,
+      "roi_score": 74.2,
       "value_for_money": 7.4,
       "google_travel": {
-        "default_start": "2027-03-24",
-        "default_end": "2027-03-31",
-        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ICN+2027-03-24+through+2027-03-31+economy",
-        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ICN+2027-03-24+through+2027-03-31+business+class",
-        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Se%C3%BAl+2027-03-24+through+2027-03-31"
+        "default_start": "2027-03-25",
+        "default_end": "2027-04-01",
+        "google_flights_economy": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ICN+2027-03-25+through+2027-04-01+economy",
+        "google_flights_business": "https://www.google.com/travel/flights?q=Flights+from+MEX+to+ICN+2027-03-25+through+2027-04-01+business+class",
+        "google_hotels": "https://www.google.com/travel/search?q=Hotels+in+Se%C3%BAl+2027-03-25+through+2027-04-01"
       },
       "estimation_note": "Modelo comparativo; verificar inventario y precio final en los enlaces de búsqueda.",
       "news": [
         {
-          "id": "seoul-korea-fx-2026-12-24",
-          "headline": "La moneda local cotiza 6.5% más fuerte que la referencia",
+          "id": "seoul-korea-fx-2026-12-25",
+          "headline": "La moneda local cotiza 6.8% más fuerte que la referencia",
           "source": "Viajes ASC FX Monitor",
           "impact": "medium",
           "category": "Mercado cambiario",
-          "published_at": "2026-12-24T23:59:01.776097+00:00",
+          "published_at": "2026-12-25T15:34:02.671307+00:00",
           "url": "https://open.er-api.com/v6/latest/USD",
           "summary": "Semáforo red; volatilidad anualizada estimada 9.4%. La señal no confirma una tarifa aérea u hotelera."
         },
