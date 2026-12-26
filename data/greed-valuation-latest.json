@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "timestamp": "2026-12-25T19:00:56.594Z",
+  "timestamp": "2026-12-26T06:40:05.577Z",
   "timezone": "America/Mexico_City",
   "methodology_version": "AGCI-GV-v1.2",
   "status": "greed_valuation_live",
@@ -24,9 +24,9 @@
     "interpretation": "Greed 65/100 (Greed) y Valuation 88/100 (Extreme Valuation). Cobertura verificable: Greed 65%, Valuation 55%. Régimen: Recovery. Señal de matriz: Wait / Price discipline."
   },
   "changes": {
-    "greed_1d": 4,
+    "greed_1d": 0,
     "greed_7d": 41,
-    "greed_30d": 50,
+    "greed_30d": 52,
     "valuation_1d": null,
     "valuation_7d": null,
     "valuation_30d": null
@@ -60,8 +60,8 @@
       "normalized_score": 95,
       "source": "Cboe Global Markets — VIX",
       "asOf": "2026-12-24",
-      "freshness": "DAILY",
-      "freshness_score": 100,
+      "freshness": "RECENT",
+      "freshness_score": 90,
       "confidence": 90,
       "source_quality": 95
     },
@@ -71,8 +71,8 @@
       "normalized_score": 100,
       "source": "Cboe Global Markets — VIX / VIX3M",
       "asOf": "2026-12-24",
-      "freshness": "DAILY",
-      "freshness_score": 100,
+      "freshness": "RECENT",
+      "freshness_score": 90,
       "confidence": 88,
       "source_quality": 96
     },
