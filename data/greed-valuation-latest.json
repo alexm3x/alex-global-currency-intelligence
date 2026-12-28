@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "timestamp": "2026-12-27T22:39:42.792Z",
+  "timestamp": "2026-12-28T07:24:16.521Z",
   "timezone": "America/Mexico_City",
   "methodology_version": "AGCI-GV-v1.2",
   "status": "greed_valuation_live",
@@ -11,7 +11,7 @@
     "valuation_label": "Extreme Valuation",
     "regime": "Recovery",
     "opportunity": null,
-    "confidence": 72,
+    "confidence": 70,
     "coverage": {
       "greed": 0.65,
       "valuation": 0.55
@@ -25,8 +25,8 @@
   },
   "changes": {
     "greed_1d": 0,
-    "greed_7d": 41,
-    "greed_30d": 47,
+    "greed_7d": 15,
+    "greed_30d": 45,
     "valuation_1d": null,
     "valuation_7d": null,
     "valuation_30d": null
@@ -39,7 +39,7 @@
       "source": "Federal Reserve / FRED — SP500",
       "asOf": "2026-12-23",
       "freshness": "RECENT",
-      "freshness_score": 90,
+      "freshness_score": 75,
       "confidence": 90,
       "source_quality": 95
     },
@@ -50,7 +50,7 @@
       "source": "Federal Reserve / FRED — SP500, DJIA, NASDAQCOM",
       "asOf": "2026-12-23",
       "freshness": "RECENT",
-      "freshness_score": 90,
+      "freshness_score": 75,
       "confidence": 82,
       "source_quality": 92
     },
@@ -83,7 +83,7 @@
       "source": "Federal Reserve / FRED — ICE BofA US High Yield OAS",
       "asOf": "2026-12-23",
       "freshness": "RECENT",
-      "freshness_score": 90,
+      "freshness_score": 75,
       "confidence": 92,
       "source_quality": 96
     }
