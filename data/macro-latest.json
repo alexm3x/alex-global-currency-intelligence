@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:23:50.644Z",
+  "generatedAt": "2026-12-30T07:07:55.142Z",
   "overallStatus": "degraded",
   "providers": {
     "worldBank": {
@@ -8,7 +8,7 @@
       "data": {
         "provider": "World Bank — World Development Indicators",
         "homepage": "https://data.worldbank.org/",
-        "retrievedAt": "2026-12-29T20:23:50.644Z",
+        "retrievedAt": "2026-12-30T07:07:55.142Z",
         "series": {
           "inflation": "FP.CPI.TOTL.ZG",
           "growth": "NY.GDP.MKTP.KD.ZG",
@@ -203,14 +203,14 @@
       "data": {
         "provider": "Cboe Global Markets",
         "homepage": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-        "retrievedAt": "2026-12-29T20:23:50.644Z",
+        "retrievedAt": "2026-12-30T07:07:55.142Z",
         "series": "VIX daily close",
         "risk": {
-          "vix": 15.43,
-          "period": "2026-12-28",
-          "average20": 20.32,
-          "percentile1y": 14.7,
-          "change20d": -6.42,
+          "vix": 15.55,
+          "period": "2026-12-29",
+          "average20": 20.01,
+          "percentile1y": 16.7,
+          "change20d": -3.53,
           "regime": "normal"
         }
       },
@@ -400,11 +400,11 @@
     }
   },
   "risk": {
-    "vix": 15.43,
-    "period": "2026-12-28",
-    "average20": 20.32,
-    "percentile1y": 14.7,
-    "change20d": -6.42,
+    "vix": 15.55,
+    "period": "2026-12-29",
+    "average20": 20.01,
+    "percentile1y": 16.7,
+    "change20d": -3.53,
     "regime": "normal"
   }
 }
