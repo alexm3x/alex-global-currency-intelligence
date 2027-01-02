@@ -1,7 +1,7 @@
 {
   "status": "partially-connected",
-  "generated_at": "2027-01-01T20:23:13.718Z",
-  "last_reviewed": "2027-01-01",
+  "generated_at": "2027-01-02T06:59:19.413Z",
+  "last_reviewed": "2027-01-02",
   "note": "El registro se genera automáticamente a partir de pruebas reales de extracción. El estado no se define manualmente.",
   "automation": {
     "engine": "GitHub Actions",
@@ -14,21 +14,21 @@
       "provider": "Twelve Data vía Cloudflare Worker",
       "frequency": "15–30 minutos en origen",
       "status": "Conectado",
-      "last_success": "2027-01-01T20:23:13.718Z"
+      "last_success": "2027-01-02T06:59:19.413Z"
     },
     {
       "category": "Noticias financieras",
       "provider": "GDELT y fuentes oficiales enlazadas",
       "frequency": "Periódica",
       "status": "Conectado",
-      "last_success": "2027-01-01T20:23:13.718Z"
+      "last_success": "2027-01-02T06:59:19.413Z"
     },
     {
       "category": "Inflación y crecimiento",
       "provider": "World Bank — WDI",
       "frequency": "Según publicación oficial",
       "status": "Conectado",
-      "last_success": "2027-01-01T20:23:13.718Z",
+      "last_success": "2027-01-02T06:59:19.413Z",
       "error": null
     },
     {
@@ -52,7 +52,7 @@
       "provider": "Cboe VIX — cálculo AGCI",
       "frequency": "Diaria",
       "status": "Conectado",
-      "last_success": "2027-01-01T20:23:13.718Z",
+      "last_success": "2027-01-02T06:59:19.413Z",
       "error": null
     }
   ]
